@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import CohortSankey from '../../components/CohortSankey.astro';
 import { loadTemporalEvidence } from '../../lib/temporal-data';
 import { loadVocabulary } from '../../lib/graph-data';
 import { typeTitle } from '../../lib/labels.mjs';
@@ -13,13 +14,16 @@ const { evidence } = Astro.props;
 const vocabulary = await loadVocabulary();
 ---
 
-<Base title="Temporal evidence — BAE Curation Knowledge Base" description="Explore dated concepts by time and an asserted grouping relation." wide>
-  <h1>Temporal evidence</h1>
+<Base title="Protocol & Cohort Timeline — PPMI Study Knowledge Base" description="Explore PPMI cohorts, protocols, and amendments over time." wide>
+  <h1>Protocol &amp; Cohort Timeline</h1>
   <p class="temporal-intro">
     This view uses <strong>{evidence.dateField.label}</strong> (<code>{evidence.dateField.path}</code>)
     and groups concepts by the asserted <strong>{evidence.grouping.label}</strong>{' '}
     relation (<code>{evidence.grouping.relation}</code>).
   </p>
+
+  <CohortSankey />
+
   <p class="temporal-method">
     Each month counts distinct dated concepts that have this relation to a concept in the bundle.
     Each group counts its linked dated concepts once. A concept linked to several groups appears

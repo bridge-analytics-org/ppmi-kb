@@ -1,0 +1,757 @@
+---
+import { href } from '../lib/lokf';
+
+/**
+ * Interactive Cohort-across-Protocol-Amendments Sankey diagram for the PPMI
+ * Timeline page. Tracks how PPMI's core participant cohorts evolve, branch,
+ * merge, and stratify across PPMI 1.0 (2010–2020) and PPMI 2.0 / Protocol 002
+ * (2020–2025) amendments.
+ */
+
+const STAGES = [
+  {
+    id: 's0',
+    label: 'PPMI 1.0 Original',
+    date: 'Apr 2010',
+    href: href('protocols/ppmi-1-0-clinical-protocol'),
+  },
+  {
+    id: 's1',
+    label: 'AM1–AM3',
+    date: '2010–2011',
+    href: href('amendments/ppmi1-amendment-03'),
+  },
+  {
+    id: 's2',
+    label: 'AM5–AM6',
+    date: '2012–2013',
+    href: href('amendments/ppmi1-amendment-05'),
+  },
+  {
+    id: 's3',
+    label: 'AM10–AM12',
+    date: '2015–2017',
+    href: href('amendments/ppmi1-amendment-12'),
+  },
+  {
+    id: 's4',
+    label: 'PPMI 2.0 (002)',
+    date: '2020–2021',
+    href: href('protocols/ppmi-clinical-protocol'),
+  },
+  {
+    id: 's5',
+    label: '002 AM3.2',
+    date: 'Jan 2023',
+    href: href('amendments/ppmi2-amendment-03-2'),
+  },
+  {
+    id: 's6',
+    label: '002 AM4 + CL',
+    date: '2024–2025',
+    href: href('amendments/ppmi2-amendment-04'),
+  },
+];
+
+const COHORT_COLORS: Record<string, { color: string; label: string }> = {
+  pd: { color: '#04545e', label: 'De Novo / PD' },
+  hc: { color: '#20b1a8', label: 'Healthy Control' },
+  swedd: { color: '#da7908', label: 'SWEDD' },
+  prodromal: { color: '#f7931e', label: 'Prodromal / At-Risk' },
+  genetic: { color: '#0e69be', label: 'Genetic (LRRK2/GBA/SNCA)' },
+};
+
+interface SNode {
+  id: string;
+  stage: number;
+  cohort: keyof typeof COHORT_COLORS;
+  label: string;
+  sublabel: string;
+  value: number;
+  detail: string;
+  links: { label: string; href: string }[];
+}
+
+interface SLink {
+  source: string;
+  target: string;
+  value: number;
+  cohort: keyof typeof COHORT_COLORS;
+  note: string;
+}
+
+const NODES: SNode[] = [
+  // Stage 0: PPMI 1.0 Original (Apr 2010)
+  {
+    id: 's0-pd', stage: 0, cohort: 'pd', label: 'De Novo PD', sublabel: 'Untreated early PD', value: 36,
+    detail: 'PPMI 1.0 Original (Apr 20, 2010) launched enrollment for newly diagnosed, untreated PD participants with confirmed dopaminergic deficit on DaTscan SPECT.',
+    links: [
+      { label: 'PPMI 1.0 Protocol', href: href('protocols/ppmi-1-0-clinical-protocol') },
+      { label: 'De Novo PD Cohort', href: href('cohorts/de-novo-pd') },
+    ],
+  },
+  {
+    id: 's0-hc', stage: 0, cohort: 'hc', label: 'Healthy Control', sublabel: 'Age/sex matched', value: 24,
+    detail: 'PPMI 1.0 Original (Apr 20, 2010) established age- and sex-matched Healthy Controls with normal neurological exams and normal DaTscan baselines.',
+    links: [
+      { label: 'Healthy Control Cohort', href: href('cohorts/healthy-control') },
+    ],
+  },
+
+  // Stage 1: AM1–AM3 (2010–2011)
+  {
+    id: 's1-pd', stage: 1, cohort: 'pd', label: 'De Novo PD', sublabel: 'Whole blood + DaTscan', value: 30,
+    detail: 'AM1 (Sep 2010) added whole blood sampling & Certificate of Confidentiality; AM2 (May 2011) clarified PD inclusion/exclusion criteria.',
+    links: [
+      { label: 'PPMI 1.0 AM1', href: href('amendments/ppmi1-amendment-01') },
+      { label: 'PPMI 1.0 AM2', href: href('amendments/ppmi1-amendment-02') },
+    ],
+  },
+  {
+    id: 's1-swedd', stage: 1, cohort: 'swedd', label: 'SWEDD', sublabel: 'Added in AM3', value: 10,
+    detail: 'AM3 (Jul 15, 2011) added a dedicated Schedule of Activities for SWEDD participants (clinically suspected PD with Scans Without Evidence of Dopaminergic Deficit).',
+    links: [
+      { label: 'PPMI 1.0 AM3', href: href('amendments/ppmi1-amendment-03') },
+      { label: 'SWEDD Cohort', href: href('cohorts/swedd') },
+    ],
+  },
+  {
+    id: 's1-hc', stage: 1, cohort: 'hc', label: 'Healthy Control', sublabel: 'Updated consents', value: 24,
+    detail: 'AM1–AM4 updated Healthy Control consents, whole blood biospecimen collection, and SOA tables.',
+    links: [
+      { label: 'PPMI 1.0 AM4', href: href('amendments/ppmi1-amendment-04') },
+    ],
+  },
+
+  // Stage 2: AM5–AM6 (2012–2013)
+  {
+    id: 's2-pd', stage: 2, cohort: 'pd', label: 'De Novo PD', sublabel: 'Longitudinal core', value: 30,
+    detail: 'De Novo PD continued longitudinal follow-up across AM5–AM6 alongside newly added prodromal and genetic arms.',
+    links: [{ label: 'De Novo PD Cohort', href: href('cohorts/de-novo-pd') }],
+  },
+  {
+    id: 's2-swedd', stage: 2, cohort: 'swedd', label: 'SWEDD', sublabel: 'Comparative arm', value: 10,
+    detail: 'SWEDD participants continued comparative clinical and imaging follow-up.',
+    links: [{ label: 'SWEDD Cohort', href: href('cohorts/swedd') }],
+  },
+  {
+    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Olfactory & RBD (AM5)', value: 22,
+    detail: 'AM5 (Nov 27, 2012) established the PPMI Olfactory and RBD Cores, launching longitudinal enrollment of at-risk prodromal participants (hyposmia & REM sleep behavior disorder).',
+    links: [
+      { label: 'PPMI 1.0 AM5', href: href('amendments/ppmi1-amendment-05') },
+      { label: 'Prodromal Cohort', href: href('cohorts/prodromal') },
+    ],
+  },
+  {
+    id: 's2-gen', stage: 2, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'GCC added (AM6)', value: 22,
+    detail: 'AM6 (May 29, 2013) added the PPMI Genetics Coordination Core, integrating manifesting and non-manifesting LRRK2, GBA, and SNCA mutation carriers.',
+    links: [
+      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
+      { label: 'Genetic Cohort', href: href('cohorts/genetic') },
+    ],
+  },
+  {
+    id: 's2-hc', stage: 2, cohort: 'hc', label: 'Healthy Control', sublabel: 'Longitudinal core', value: 24,
+    detail: 'Healthy Controls continued longitudinal clinical, CSF, blood, and imaging assessments.',
+    links: [{ label: 'Healthy Control Cohort', href: href('cohorts/healthy-control') }],
+  },
+
+  // Stage 3: AM10–AM12 (2015–2017)
+  {
+    id: 's3-pd', stage: 3, cohort: 'pd', label: 'De Novo PD', sublabel: 'Extended to 2020', value: 30,
+    detail: 'AM10 (Oct 2015) extended follow-up for PD and HC; AM11 (Apr 2016) added PBMC collection; AM12 (Jun 2017) extended planned trial completion to Sep 30, 2020.',
+    links: [
+      { label: 'PPMI 1.0 AM10', href: href('amendments/ppmi1-amendment-10') },
+      { label: 'PPMI 1.0 AM11', href: href('amendments/ppmi1-amendment-11') },
+      { label: 'PPMI 1.0 AM12', href: href('amendments/ppmi1-amendment-12') },
+    ],
+  },
+  {
+    id: 's3-swedd', stage: 3, cohort: 'swedd', label: 'SWEDD (Legacy)', sublabel: 'Enrollment closed', value: 6,
+    detail: 'SWEDD closed to new enrollment in late PPMI 1.0; remaining participants completed longitudinal follow-up before PPMI 2.0 transition.',
+    links: [{ label: 'SWEDD Cohort', href: href('cohorts/swedd') }],
+  },
+  {
+    id: 's3-prod', stage: 3, cohort: 'prodromal', label: 'Prodromal', sublabel: 'RBD & hyposmia', value: 22,
+    detail: 'Prodromal RBD and hyposmia cohorts continued longitudinal biomarker and imaging tracking through 2020.',
+    links: [{ label: 'Prodromal Cohort', href: href('cohorts/prodromal') }],
+  },
+  {
+    id: 's3-gen', stage: 3, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'Age criteria (AM12)', value: 22,
+    detail: 'AM12 (Jun 1, 2017) updated eligibility age criteria for the Unaffected Genetic Cohort and extended follow-up through 2020.',
+    links: [
+      { label: 'PPMI 1.0 AM12', href: href('amendments/ppmi1-amendment-12') },
+      { label: 'Genetic Cohort', href: href('cohorts/genetic') },
+    ],
+  },
+  {
+    id: 's3-hc', stage: 3, cohort: 'hc', label: 'Healthy Control', sublabel: 'Extended to 2020', value: 24,
+    detail: 'AM10 and AM12 extended longitudinal follow-up for Healthy Controls through Sep 30, 2020.',
+    links: [{ label: 'PPMI 1.0 AM10', href: href('amendments/ppmi1-amendment-10') }],
+  },
+
+  // Stage 4: PPMI 2.0 (Protocol 002, Apr 2020 – Feb 2021)
+  {
+    id: 's4-pd', stage: 4, cohort: 'pd', label: 'PD Cohort (002)', sublabel: 'Sporadic + Genetic PD', value: 42,
+    detail: 'PPMI 2.0 (Protocol 002, Apr 2020 → AM1 Jun 2020 → AM2 Feb 2021) unified De Novo PD and manifesting Genetic PD into the deeply phenotyped PD arm with expanded recruitment.',
+    links: [
+      { label: 'PPMI 2.0 Protocol (002)', href: href('protocols/ppmi-clinical-protocol') },
+      { label: 'PPMI 2.0 AM1', href: href('amendments/ppmi2-amendment-01') },
+      { label: 'PPMI 2.0 AM2', href: href('amendments/ppmi2-amendment-02') },
+    ],
+  },
+  {
+    id: 's4-prod', stage: 4, cohort: 'prodromal', label: 'Prodromal (002)', sublabel: 'At-Risk + Non-Manif. Gen', value: 40,
+    detail: 'PPMI 2.0 merged Prodromal (RBD/hyposmia) and non-manifesting Genetic carriers into an expanded Prodromal/At-Risk arm fed by PPMI Online & PPMI Remote screening.',
+    links: [
+      { label: 'PPMI Remote', href: href('studies/ppmi-remote') },
+      { label: 'PPMI Online (026)', href: href('studies/ppmi-online') },
+    ],
+  },
+  {
+    id: 's4-hc', stage: 4, cohort: 'hc', label: 'Healthy Control (002)', sublabel: 'Expanded controls', value: 24,
+    detail: 'Healthy Controls transitioned into PPMI 2.0 Protocol 002 with expanded recruitment and harmonized deep phenotyping.',
+    links: [{ label: 'Healthy Control Cohort', href: href('cohorts/healthy-control') }],
+  },
+
+  // Stage 5: PPMI 002 AM3.2 (Jan 2023)
+  {
+    id: 's5-pd', stage: 5, cohort: 'pd', label: 'PD (Yr 0–5 / 6+)', sublabel: 'Stratified SOAs', value: 42,
+    detail: 'AM3.2 (Jan 30, 2023) introduced cohort-stratified Year 0–5 and Year 6+ Schedules of Activities for PD participants.',
+    links: [
+      { label: 'PPMI 002 AM3.2', href: href('amendments/ppmi2-amendment-03-2') },
+    ],
+  },
+  {
+    id: 's5-prod', stage: 5, cohort: 'prodromal', label: 'Prodromal (Yr 0–5 / 6+)', sublabel: 'Stratified SOAs', value: 40,
+    detail: 'AM3.2 introduced separate Prodromal Year 0–5 and Year 6+ SOAs to support long-term phenoconversion tracking and imaging substudies (AV-133, DPA-714).',
+    links: [
+      { label: 'PPMI 002 AM3.2', href: href('amendments/ppmi2-amendment-03-2') },
+      { label: 'AV-133 Prodromal Substudy', href: href('substudies/av133-prodromal-imaging') },
+    ],
+  },
+  {
+    id: 's5-hc', stage: 5, cohort: 'hc', label: 'HC (Yr 0–5 / 6+)', sublabel: 'Stratified SOAs', value: 24,
+    detail: 'AM3.2 stratified Healthy Control visits into Year 0–5 and Year 6+ Schedules of Activities.',
+    links: [
+      { label: 'PPMI 002 AM3.2', href: href('amendments/ppmi2-amendment-03-2') },
+    ],
+  },
+
+  // Stage 6: PPMI 002 AM4 v3.0 + Clarifications (Jul 2024 – Dec 2025)
+  {
+    id: 's6-pd', stage: 6, cohort: 'pd', label: 'PD (AM4 + OOC)', sublabel: 'Yr 0–5, 6+ & OOC SOA', value: 42,
+    detail: 'AM4 v3.0 (Jul 23, 2024) + Clarification Letters (Dec 23, 2025) updated PD Year 0–5, Year 6+, and Out-of-Clinic (OOC) SOAs alongside 2025–2026 CRF packets.',
+    links: [
+      { label: 'PPMI 002 AM4', href: href('amendments/ppmi2-amendment-04') },
+      { label: 'AM4 Clarifications', href: href('amendments/ppmi2-am4-clarifications') },
+      { label: 'AM4 Schedules of Activities', href: href('documents/schedule-of-activities') },
+    ],
+  },
+  {
+    id: 's6-prod', stage: 6, cohort: 'prodromal', label: 'Prodromal (AM4 + P2P)', sublabel: 'Yr 0–5, 6+, OOC & P2P', value: 40,
+    detail: 'AM4 v3.0 + Clarifications updated Prodromal Year 0–5, Year 6+, and OOC SOAs while serving as the clinical feeder for the Path to Prevention (P2P 013) platform trial.',
+    links: [
+      { label: 'PPMI 002 AM4', href: href('amendments/ppmi2-amendment-04') },
+      { label: 'Path to Prevention (P2P)', href: href('studies/path-to-prevention') },
+    ],
+  },
+  {
+    id: 's6-hc', stage: 6, cohort: 'hc', label: 'HC (AM4 + OOC)', sublabel: 'Yr 0–5, 6+ & OOC SOA', value: 24,
+    detail: 'AM4 v3.0 + Clarifications updated Healthy Control Year 0–5, Year 6+, and Out-of-Clinic (OOC) Schedules of Activities.',
+    links: [
+      { label: 'AM4 Schedules of Activities', href: href('documents/schedule-of-activities') },
+    ],
+  },
+];
+
+const LINKS: SLink[] = [
+  // Stage 0 -> 1
+  { source: 's0-pd', target: 's1-pd', value: 30, cohort: 'pd', note: 'De Novo PD continues under AM1 (whole blood) & AM2 (eligibility refinements).' },
+  { source: 's0-pd', target: 's1-swedd', value: 6, cohort: 'swedd', note: 'Screened PD candidates with normal DaTscan branch into the SWEDD arm (SOA added in AM3, Jul 2011).' },
+  { source: 's0-hc', target: 's1-hc', value: 24, cohort: 'hc', note: 'Healthy Controls continue with updated AM1 consents and whole blood sampling.' },
+
+  // Stage 1 -> 2
+  { source: 's1-pd', target: 's2-pd', value: 30, cohort: 'pd', note: 'De Novo PD continues longitudinal visits through AM5–AM6.' },
+  { source: 's1-swedd', target: 's2-swedd', value: 10, cohort: 'swedd', note: 'SWEDD continues as comparative dopaminergic-intact cohort.' },
+  { source: 's1-hc', target: 's2-hc', value: 24, cohort: 'hc', note: 'Healthy Controls continue as longitudinal reference arm.' },
+
+  // Stage 2 -> 3
+  { source: 's2-pd', target: 's3-pd', value: 30, cohort: 'pd', note: 'AM10 extends PD longitudinal follow-up; AM11 adds PBMC; AM12 extends trial through Sep 2020.' },
+  { source: 's2-swedd', target: 's3-swedd', value: 6, cohort: 'swedd', note: 'SWEDD tapers as standalone enrollment closes; legacy subjects complete follow-up.' },
+  { source: 's2-prod', target: 's3-prod', value: 22, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia arm matures across AM7–AM12.' },
+  { source: 's2-gen', target: 's3-gen', value: 22, cohort: 'genetic', note: 'Genetic Cohort expands; AM12 (Jun 2017) updates Unaffected Genetic Cohort eligibility age.' },
+  { source: 's2-hc', target: 's3-hc', value: 24, cohort: 'hc', note: 'AM10 & AM12 extend Healthy Control follow-up through Sep 2020.' },
+
+  // Stage 3 -> 4 (PPMI 1.0 -> PPMI 2.0 Protocol 002)
+  { source: 's3-pd', target: 's4-pd', value: 30, cohort: 'pd', note: 'Continuing De Novo PD transitions into PPMI 2.0 Protocol 002 PD arm.' },
+  { source: 's3-gen', target: 's4-pd', value: 10, cohort: 'genetic', note: 'Manifesting Genetic PD carriers (LRRK2/GBA/SNCA) integrate into the PPMI 2.0 PD Cohort.' },
+  { source: 's3-gen', target: 's4-prod', value: 12, cohort: 'genetic', note: 'Non-manifesting Genetic carriers integrate into the PPMI 2.0 Prodromal / At-Risk Cohort.' },
+  { source: 's3-prod', target: 's4-prod', value: 22, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia participants transition into PPMI 2.0 expanded Prodromal arm (augmented by PPMI Remote & Online).' },
+  { source: 's3-hc', target: 's4-hc', value: 24, cohort: 'hc', note: 'Healthy Controls transition into PPMI 2.0 Protocol 002.' },
+
+  // Stage 4 -> 5 (PPMI 2.0 -> AM3.2)
+  { source: 's4-pd', target: 's5-pd', value: 42, cohort: 'pd', note: 'AM3.2 (Jan 2023) stratifies PD into Year 0–5 and Year 6+ Schedules of Activities.' },
+  { source: 's4-prod', target: 's5-prod', value: 40, cohort: 'prodromal', note: 'AM3.2 stratifies Prodromal into Year 0–5 and Year 6+ SOAs.' },
+  { source: 's4-hc', target: 's5-hc', value: 24, cohort: 'hc', note: 'AM3.2 stratifies Healthy Controls into Year 0–5 and Year 6+ SOAs.' },
+
+  // Stage 5 -> 6 (AM3.2 -> AM4 + Clarifications)
+  { source: 's5-pd', target: 's6-pd', value: 42, cohort: 'pd', note: 'AM4 v3.0 (Jul 2024) + Clarifications (Dec 2025) update PD Yr 0–5, Yr 6+, and add Out-of-Clinic (OOC) SOA.' },
+  { source: 's5-prod', target: 's6-prod', value: 40, cohort: 'prodromal', note: 'AM4 v3.0 + Clarifications update Prodromal SOAs, add OOC SOA, and bridge into Path to Prevention (P2P 013).' },
+  { source: 's5-hc', target: 's6-hc', value: 24, cohort: 'hc', note: 'AM4 v3.0 + Clarifications update Healthy Control Yr 0–5, Yr 6+, and OOC SOAs.' },
+];
+
+// Deterministic Sankey layout calculation at build time
+const SVG_W = 1080;
+const SVG_H = 430;
+const PAD_X = 24;
+const PAD_TOP = 54;
+const PAD_BOTTOM = 22;
+const NODE_W = 18;
+const NODE_GAP = 16;
+
+const numStages = STAGES.length;
+const colSpacing = (SVG_W - PAD_X * 2 - NODE_W) / (numStages - 1);
+
+// Compute max column total to set uniform vertical scale
+const stageTotals = STAGES.map((_, si) => {
+  const sn = NODES.filter((n) => n.stage === si);
+  return {
+    sumVal: sn.reduce((a, b) => a + b.value, 0),
+    count: sn.length,
+  };
+});
+const usableH = SVG_H - PAD_TOP - PAD_BOTTOM;
+const maxScale = Math.min(
+  ...stageTotals.map((st) => (usableH - Math.max(0, st.count - 1) * NODE_GAP) / Math.max(1, st.sumVal))
+);
+
+interface LaidNode extends SNode {
+  x: number;
+  y: number;
+  h: number;
+  color: string;
+  outOffset: number;
+  inOffset: number;
+}
+
+const nodeMap = new Map<string, LaidNode>();
+for (let si = 0; si < numStages; si++) {
+  const sn = NODES.filter((n) => n.stage === si);
+  const totalH = sn.reduce((a, b) => a + b.value * maxScale, 0) + Math.max(0, sn.length - 1) * NODE_GAP;
+  let curY = PAD_TOP + (usableH - totalH) / 2;
+  const x = PAD_X + si * colSpacing;
+  for (const n of sn) {
+    const h = Math.max(14, n.value * maxScale);
+    nodeMap.set(n.id, {
+      ...n,
+      x,
+      y: curY,
+      h,
+      color: COHORT_COLORS[n.cohort].color,
+      outOffset: 0,
+      inOffset: 0,
+    });
+    curY += h + NODE_GAP;
+  }
+}
+
+const laidNodes = Array.from(nodeMap.values());
+const laidLinks = LINKS.map((lk, idx) => {
+  const src = nodeMap.get(lk.source)!;
+  const tgt = nodeMap.get(lk.target)!;
+  const thickness = Math.max(3, lk.value * maxScale);
+  const y0 = src.y + src.outOffset + thickness / 2;
+  const y1 = tgt.y + tgt.inOffset + thickness / 2;
+  src.outOffset += thickness;
+  tgt.inOffset += thickness;
+  const x0 = src.x + NODE_W;
+  const x1 = tgt.x;
+  const cx = (x0 + x1) / 2;
+  const d = `M ${x0.toFixed(1)} ${y0.toFixed(1)} C ${cx.toFixed(1)} ${y0.toFixed(1)}, ${cx.toFixed(1)} ${y1.toFixed(1)}, ${x1.toFixed(1)} ${y1.toFixed(1)}`;
+  return {
+    ...lk,
+    idx,
+    d,
+    thickness,
+    color: COHORT_COLORS[lk.cohort].color,
+    srcLabel: src.label,
+    tgtLabel: tgt.label,
+    srcStage: STAGES[src.stage].label,
+    tgtStage: STAGES[tgt.stage].label,
+  };
+});
+
+const interactivePayload = JSON.stringify({
+  nodes: Object.fromEntries(
+    laidNodes.map((n) => [
+      n.id,
+      {
+        title: `${n.label} — ${STAGES[n.stage].label} (${STAGES[n.stage].date})`,
+        cohort: n.cohort,
+        cohortLabel: COHORT_COLORS[n.cohort].label,
+        color: n.color,
+        detail: n.detail,
+        links: n.links,
+      },
+    ])
+  ),
+  flows: Object.fromEntries(
+    laidLinks.map((l) => [
+      `f-${l.idx}`,
+      {
+        title: `${l.srcLabel} (${l.srcStage}) → ${l.tgtLabel} (${l.tgtStage})`,
+        cohort: l.cohort,
+        cohortLabel: COHORT_COLORS[l.cohort].label,
+        color: l.color,
+        detail: l.note,
+        links: [
+          ...(nodeMap.get(l.source)?.links ?? []).slice(0, 1),
+          ...(nodeMap.get(l.target)?.links ?? []).slice(0, 1),
+        ],
+      },
+    ])
+  ),
+});
+---
+
+<section class="sankey-section" aria-labelledby="cohort-sankey-heading">
+  <div class="sankey-header">
+    <div>
+      <h2 id="cohort-sankey-heading">Cohort evolution across protocol amendments (2010–2025)</h2>
+      <p class="sankey-subtitle">
+        Follow how PPMI participant cohorts emerged, branched, merged, and stratified from
+        <strong>PPMI 1.0 Original (2010)</strong> through <strong>PPMI 2.0 / Protocol 002 Amendment 4 + Clarification Letters (2025)</strong>.
+        Click any cohort filter, node, or flow ribbon to inspect protocol changes.
+      </p>
+    </div>
+    <div class="sankey-filters" role="group" aria-label="Filter by cohort">
+      <button type="button" class="sankey-pill is-active" data-cohort-filter="all">All cohorts</button>
+      {Object.entries(COHORT_COLORS).map(([key, meta]) => (
+        <button type="button" class="sankey-pill" data-cohort-filter={key}>
+          <span class="sankey-dot" style={`background:${meta.color}`}></span>
+          {meta.label}
+        </button>
+      ))}
+    </div>
+  </div>
+
+  <div class="sankey-scroll">
+    <svg
+      class="sankey-svg"
+      viewBox={`0 0 ${SVG_W} ${SVG_H}`}
+      role="img"
+      aria-label="Sankey chart tracing PPMI cohorts across protocol amendments from 2010 to 2025"
+    >
+      {/* Column stage headers */}
+      {STAGES.map((st, si) => {
+        const cx = PAD_X + si * colSpacing + NODE_W / 2;
+        const anchor = si === 0 ? 'start' : si === numStages - 1 ? 'end' : 'middle';
+        const tx = si === 0 ? PAD_X : si === numStages - 1 ? SVG_W - PAD_X : cx;
+        return (
+          <g class="sankey-stage">
+            <line x1={cx} y1={PAD_TOP - 8} x2={cx} y2={SVG_H - PAD_BOTTOM + 4} class="sankey-guide" />
+            <a href={st.href}>
+              <text x={tx} y="20" text-anchor={anchor} class="sankey-stage-title">{st.label}</text>
+              <text x={tx} y="35" text-anchor={anchor} class="sankey-stage-date">{st.date}</text>
+            </a>
+          </g>
+        );
+      })}
+
+      {/* Flow ribbons */}
+      <g class="sankey-links">
+        {laidLinks.map((lk) => (
+          <path
+            d={lk.d}
+            stroke={lk.color}
+            stroke-width={lk.thickness}
+            fill="none"
+            class="sankey-link"
+            data-flow-id={`f-${lk.idx}`}
+            data-cohort={lk.cohort}
+            tabindex="0"
+          >
+            <title>{`${lk.srcLabel} (${lk.srcStage}) → ${lk.tgtLabel} (${lk.tgtStage}): ${lk.note}`}</title>
+          </path>
+        ))}
+      </g>
+
+      {/* Nodes */}
+      <g class="sankey-nodes">
+        {laidNodes.map((n) => {
+          const isLast = n.stage === numStages - 1;
+          const labelX = isLast ? n.x - 7 : n.x + NODE_W + 7;
+          const anchor = isLast ? 'end' : 'start';
+          const midY = n.y + n.h / 2;
+          return (
+            <g class="sankey-node" data-node-id={n.id} data-cohort={n.cohort} tabindex="0">
+              <rect
+                x={n.x}
+                y={n.y}
+                width={NODE_W}
+                height={n.h}
+                rx="4"
+                fill={n.color}
+                class="sankey-rect"
+              />
+              <text x={labelX} y={midY - 3} text-anchor={anchor} class="sankey-node-label">{n.label}</text>
+              <text x={labelX} y={midY + 10} text-anchor={anchor} class="sankey-node-sub">{n.sublabel}</text>
+              <title>{`${n.label} (${STAGES[n.stage].label}): ${n.detail}`}</title>
+            </g>
+          );
+        })}
+      </g>
+    </svg>
+  </div>
+
+  <div class="sankey-detail" id="sankey-detail" aria-live="polite">
+    <div class="sankey-detail-bar" style="background:#04545e"></div>
+    <div class="sankey-detail-body">
+      <strong class="sankey-detail-title">Select a cohort node or flow ribbon above</strong>
+      <p class="sankey-detail-text">
+        Hover or click any stage block or transition ribbon to see the exact protocol amendment, date, and cohort changes, or use the cohort filter buttons to trace a single arm from 2010 to 2025.
+      </p>
+      <div class="sankey-detail-links"></div>
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="sankey-data" set:html={interactivePayload}></script>
+<script>
+  const section = document.querySelector('.sankey-section');
+  const raw = document.getElementById('sankey-data')?.textContent;
+  if (section && raw) {
+    const data = JSON.parse(raw);
+    const pills = section.querySelectorAll<HTMLButtonElement>('[data-cohort-filter]');
+    const nodes = section.querySelectorAll<SVGGElement>('.sankey-node');
+    const links = section.querySelectorAll<SVGPathElement>('.sankey-link');
+    const detailBar = section.querySelector<HTMLElement>('.sankey-detail-bar');
+    const detailTitle = section.querySelector<HTMLElement>('.sankey-detail-title');
+    const detailText = section.querySelector<HTMLElement>('.sankey-detail-text');
+    const detailLinks = section.querySelector<HTMLElement>('.sankey-detail-links');
+
+    function showDetail(item: { title: string; color: string; detail: string; links?: { label: string; href: string }[] }) {
+      if (!item || !detailTitle || !detailText || !detailLinks || !detailBar) return;
+      detailBar.style.background = item.color;
+      detailTitle.textContent = item.title;
+      detailText.textContent = item.detail;
+      detailLinks.innerHTML = '';
+      for (const lk of item.links ?? []) {
+        const a = document.createElement('a');
+        a.href = lk.href;
+        a.textContent = `${lk.label} →`;
+        detailLinks.appendChild(a);
+      }
+    }
+
+    function applyFilter(cohort: string) {
+      pills.forEach((p) => p.classList.toggle('is-active', p.dataset.cohortFilter === cohort));
+      nodes.forEach((n) => {
+        const match = cohort === 'all' || n.dataset.cohort === cohort;
+        n.classList.toggle('is-dimmed', !match);
+      });
+      links.forEach((l) => {
+        const match = cohort === 'all' || l.dataset.cohort === cohort;
+        l.classList.toggle('is-dimmed', !match);
+        l.classList.toggle('is-highlighted', cohort !== 'all' && match);
+      });
+    }
+
+    pills.forEach((p) => {
+      p.addEventListener('click', () => applyFilter(p.dataset.cohortFilter || 'all'));
+    });
+
+    nodes.forEach((n) => {
+      const id = n.dataset.nodeId;
+      if (!id) return;
+      const activate = () => showDetail(data.nodes[id]);
+      n.addEventListener('mouseenter', activate);
+      n.addEventListener('focus', activate);
+      n.addEventListener('click', activate);
+    });
+
+    links.forEach((l) => {
+      const id = l.dataset.flowId;
+      if (!id) return;
+      const activate = () => showDetail(data.flows[id]);
+      l.addEventListener('mouseenter', activate);
+      l.addEventListener('focus', activate);
+      l.addEventListener('click', activate);
+    });
+  }
+</script>
+
+<style>
+  .sankey-section {
+    margin: 1.5rem 0 2.4rem;
+    padding: 1.35rem 1.45rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+  .sankey-header {
+    display: flex;
+    flex-direction: column;
+    gap: .85rem;
+    margin-bottom: 1rem;
+  }
+  .sankey-header h2 {
+    margin: 0 0 .35rem;
+    font-size: 1.35rem;
+  }
+  .sankey-header h2::before {
+    display: none;
+  }
+  .sankey-subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: .9rem;
+    max-width: 78ch;
+  }
+  .sankey-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+  }
+  .sankey-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font: inherit;
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: .28rem .72rem;
+    cursor: pointer;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .sankey-pill:hover {
+    border-color: var(--accent);
+  }
+  .sankey-pill.is-active {
+    background: var(--accent-ink);
+    color: #fff;
+    border-color: var(--accent-ink);
+  }
+  .sankey-dot {
+    width: .58rem;
+    height: .58rem;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .sankey-scroll {
+    overflow-x: auto;
+    padding-bottom: .4rem;
+  }
+  .sankey-svg {
+    width: 100%;
+    min-width: 820px;
+    height: auto;
+    display: block;
+    font-family: var(--font);
+  }
+  .sankey-guide {
+    stroke: var(--border);
+    stroke-width: 1;
+    stroke-dasharray: 3 4;
+  }
+  .sankey-stage-title {
+    fill: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .sankey-stage-date {
+    fill: var(--muted);
+    font-size: 10.5px;
+  }
+  .sankey-stage a:hover .sankey-stage-title {
+    fill: var(--accent-ink);
+    text-decoration: underline;
+  }
+  .sankey-link {
+    stroke-opacity: 0.34;
+    cursor: pointer;
+    transition: stroke-opacity .18s;
+  }
+  .sankey-link:hover,
+  .sankey-link:focus,
+  .sankey-link.is-highlighted {
+    stroke-opacity: 0.72;
+    outline: none;
+  }
+  .sankey-link.is-dimmed {
+    stroke-opacity: 0.07;
+  }
+  .sankey-node {
+    cursor: pointer;
+    transition: opacity .18s;
+  }
+  .sankey-node:focus {
+    outline: none;
+  }
+  .sankey-node:hover .sankey-rect,
+  .sankey-node:focus .sankey-rect {
+    filter: brightness(1.1);
+    stroke: var(--text);
+    stroke-width: 1.5;
+  }
+  .sankey-node.is-dimmed {
+    opacity: 0.22;
+  }
+  .sankey-node-label {
+    fill: var(--text);
+    font-size: 11px;
+    font-weight: 600;
+    pointer-events: none;
+  }
+  .sankey-node-sub {
+    fill: var(--muted);
+    font-size: 9.5px;
+    pointer-events: none;
+  }
+  .sankey-detail {
+    display: flex;
+    gap: .85rem;
+    margin-top: .85rem;
+    padding: .85rem 1rem;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: .88rem;
+  }
+  .sankey-detail-bar {
+    width: 4px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+  .sankey-detail-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .sankey-detail-title {
+    display: block;
+    color: var(--text);
+    margin-bottom: .2rem;
+  }
+  .sankey-detail-text {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .sankey-detail-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: .45rem;
+    font-size: .84rem;
+    font-weight: 500;
+  }
+  .sankey-detail-links:empty {
+    display: none;
+  }
+</style>
