@@ -1,29 +1,10 @@
-# Knowledge Base Change Log
+# Knowledge Base Changelog
 
 ## 2026-11-23
 
-- Initial knowledge base scaffolding initialized using LOKF (Linked Open Knowledge Format) 0.11.0 toolkit and Astro static site architecture.
-- Authored core study concepts:
-  - `studies/ppmi-clinical.md`: Core clinical study (NCT01141023)
-  - `studies/ppmi-online.md`: PPMI Online remote survey platform
-- Authored substudies:
-  - `substudies/digital-health.md`: Digital Health / Verily StudyWatch
-  - `substudies/pathology.md`: Post-Mortem brain donation substudy
-  - `substudies/spect-datscan.md`: DaTscan SPECT imaging program
-- Authored participant cohorts:
-  - `cohorts/de-novo-pd.md`: De Novo PD
-  - `cohorts/prodromal.md`: Prodromal / At-Risk
-  - `cohorts/healthy-control.md`: Healthy Controls
-  - `cohorts/swedd.md`: SWEDD
-  - `cohorts/genetic.md`: LRRK2 / GBA / SNCA genetic cohort
-- Authored master protocols & amendments tracking evolution over time:
-  - `protocols/ppmi-clinical-protocol.md`: Master clinical protocol
-  - `protocols/ppmi-online-protocol.md`: Remote online protocol
-  - `amendments/amendment-01.md`: Study optimization & early washout clarification
-  - `amendments/amendment-05.md`: Genetic cohort incorporation
-  - `amendments/amendment-10.md`: Formal prodromal RBD & olfactory expansion
-  - `amendments/amendment-13.md`: PPMI 2.0 clinical expansion, SAA assays, skin biopsy, and wearables
-- Authored operational governance documents:
-  - `documents/schedule-of-activities.md`: Master SOA
-  - `documents/manual-of-operations.md`: Clinical Site MOP
-- Configured LinkML domain schema `schema/ppmi.yaml` and enabled temporal timeline navigation for protocols and amendments over time.
+- Pulled 279 primary source documents (170.71 MB) from `ppmi-info.org` across Research Documents & SOPs, Other PPMI Program Protocols, Sub-Studies, Path to Prevention, and the Archive (including the 3 dynamic JSON table feeds).
+- Modeled the complete **PPMI 1.0 (2010–2020)** clinical protocol and all **12 formal amendments** (`ppmi1-amendment-01` through `ppmi1-amendment-12`) with exact dates and primary-source Summaries of Changes.
+- Modeled **PPMI 2.0 (Protocol 002, 2020–present)** and its full amendment lineage (`AM1`, `AM2/PA2`, `AM3.2`, `AM4 v3.0`, and `AM4 Protocol Clarification Letters`).
+- Added **Other PPMI Program Protocols** (`PPMI Remote`, `PPMI FOUND`, `PPMI Online 026`, `Path to Prevention P2P 013`).
+- Added all **23 official Sub-Studies** from `/study-design/sub-studies` alongside Pathology Core and DaTscan SPECT (25 substudies total).
+- Added comprehensive **Governance & Operational Manuals** (Schedules of Activities, Clinical Operations Manual v10.0, Biologics Manual Aug 2026, PathCore Manual, Genetics Manual, Cell Lines MOP & Processing Maps, MRI & SPECT Imaging Manuals, and Use Agreements/Policies).

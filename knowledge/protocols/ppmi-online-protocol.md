@@ -1,25 +1,35 @@
 ---
 id: https://bridge-analytics-org.github.io/ppmi-kb/protocols/ppmi-online-protocol
 type: Protocol
-title: PPMI Online Remote Protocol
+title: "PPMI Online Protocol (PPMI 026)"
 description: >-
-  The regulatory protocol governing the digital, web-based consent, survey
-  administration, remote olfactory testing, and genetic screening workflow for
-  PPMI Online participants.
+  Protocol governing PPMI Online (PPMI 026) global participant-reported outcomes,
+  digital assessments, and longitudinal online Schedule of Activities.
+status: stable
+version: "Final v1.0 (4Expansion, Oct 2024)"
+effective_date: "2024-10-25"
+approval_date: "2024-10-25"
 appliesToStudy:
   - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-online
-version: "Version 2.0"
-effective_date: "2021-04-15"
-approval_date: "2021-04-01"
-status: stable
+tags:
+  - protocol
+  - online
+  - ppmi-026
 ---
 
-# PPMI Online Remote Protocol
+# PPMI Online Protocol (PPMI 026)
 
-The **PPMI Online Protocol** establishes regulatory and privacy procedures for decentralized electronic informed consent (e-Consent), participant registry management, and longitudinal digital surveys.
+Governs the [PPMI Online Study](../studies/ppmi-online.md) (`PPMI 026`), superseding the initial April 5, 2021 PPMI Online protocol.
 
-## Key Protocol Sections
+## Current Source Documents
 
-- **Electronic Consent (e-Consent)**: Compliant with 21 CFR Part 11 and international data privacy regulations (GDPR/HIPAA).
-- **Survey Cadence**: Biannual self-reported medical history, environmental exposure questionnaires, motor symptom assessments, and cognitive testing.
-- **At-Home Biosample Logistics**: Chain of custody and dispatch protocols for mail-in olfactory screening tests and DNA saliva kits.
+- [PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)](https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20(4).pdf)
+- [PPMI Online Schedule of Activities v1 (Feb 7, 2025)](https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_SOA_V1_07Feb2025_en_US.xlsx)
+- [PPMI Online Participant Reported Outcomes (PROs) v6.0 (Apr 14, 2023)](https://www.ppmi-info.org/sites/default/files/docs/v6.0_IMPLEMENTED_PPMI%20Online%20PROs_14Apr2023.pdf)
+- [PPMI Online Assessments v3 Final (Jun 6, 2025)](https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_Assessments_V3_final_06Jun2025_en_US%20(1).docx)
+
+## Archived Prior Versions
+
+- [PPMI Online Protocol (Apr 5, 2021)](https://www.ppmi-info.org/sites/default/files/docs/PPMI_Online_Protocol_5Apr2021_FE.pdf)
+- [PPMI Online SoA (Dec 2023)](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Online_SoA_Dec2023.pdf)
+- [PPMI Online SoA v6.0 (Feb 16, 2023)](https://www.ppmi-info.org/sites/default/files/docs/6.0_PPMI%20Online%20SoA_16Feb2023.pdf)

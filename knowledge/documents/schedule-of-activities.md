@@ -1,31 +1,31 @@
 ---
 id: https://bridge-analytics-org.github.io/ppmi-kb/documents/schedule-of-activities
 type: StudyDocument
-title: PPMI Master Schedule of Activities (SOA)
-description: >-
-  The matrix defining clinical evaluations, imaging, biofluid collections,
-  and digital health tasks performed at screening, baseline, 3-month, 6-month,
-  and annual visits across all PPMI cohorts.
+title: "PPMI 002 Schedules of Activities (SOA)"
+description: "Cohort-stratified visit-by-visit assessment matrices for PPMI Clinical Protocol 002 Amendment 4 across PD, Prodromal, Healthy Control (Year 0–5 and Year 6+), and Out-of-Clinic visits."
+status: stable
+document_type: "SOA"
+version: "AM4 (Sep–Nov 2024)"
+release_date: "2024-11-18"
 appliesToProtocol:
   - https://bridge-analytics-org.github.io/ppmi-kb/protocols/ppmi-clinical-protocol
-document_type: Schedule of Activities
-version: "Version 14.0"
-release_date: "2020-07-15"
-status: stable
+appliesToStudy:
+  - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
+tags:
+  - document
+  - governance
 ---
 
-# PPMI Master Schedule of Activities (SOA)
+# PPMI 002 Schedules of Activities (SOA)
 
-The **Schedule of Activities (SOA)** details the mandatory and optional procedures across the participant visit continuum.
+Cohort-stratified visit-by-visit assessment matrices for PPMI Clinical Protocol 002 Amendment 4 across PD, Prodromal, Healthy Control (Year 0–5 and Year 6+), and Out-of-Clinic visits.
 
-## Visit Cadence Summary
+## Source Documents
 
-| Visit Code | Timing | Core Assessments | Imaging | Biospecimens |
-|---|---|---|---|---|
-| **SC** | Screening | Consent, Eligibility, MDS-UPDRS, MoCA | DaTscan (FP-CIT) | Blood, DNA |
-| **BL** | Baseline | Full Motor & Non-Motor, Cognitive Battery | Brain MRI | Serum, Plasma, CSF, Skin Biopsy |
-| **V01** | Month 3 | Safety & Symptom Check, Medication Log | - | Blood |
-| **V02** | Month 6 | Motor Exam, Safety Review | - | Blood |
-| **V04** | Year 1 | Complete Motor, Non-Motor, Cognitive Battery | DaTscan | Blood, CSF |
-| **V06** | Year 2 | Complete Annual Evaluation | DaTscan | Blood, CSF |
-| **V08+** | Annual (Y3+) | Long-term follow-up cadence | Repeat at Y4, Y8 | Annual Blood, Bi-annual CSF |
+- [PD SOA Year 0–5 (AM4, Sep 30, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD_SOA_Yr0to5_AM4_30Sep2024.pdf)
+- [PD SOA Year 6+ (AM4, Nov 18, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD_SOA_Yr6+_AM4_18Nov2024.pdf)
+- [Prodromal SOA Year 0–5 (AM4, Sep 30, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Prodromal_SOA_Yr0to5_AM4_30Sep2024.pdf)
+- [Prodromal SOA Year 6+ (AM4, Nov 18, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Prodromal_SOA_Yr6+_AM4_18Nov2024.pdf)
+- [Healthy Control SOA Year 0–5 (AM4, Sep 30, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_HC_SOA_Yr0to5_AM4_30Sep2024.pdf)
+- [Healthy Control SOA Year 6+ (AM4, Nov 18, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_HC_SOA_Yr6+_AM4_18Nov2024.pdf)
+- [Out-of-Clinic (OOC) SOA (AM4, Sep 30, 2024)](https://www.ppmi-info.org/sites/default/files/docs/PPMI002_SOA_OOC_AM4_30Sep2024.pdf)

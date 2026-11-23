@@ -1,26 +1,31 @@
 ---
 id: https://bridge-analytics-org.github.io/ppmi-kb/documents/manual-of-operations
 type: StudyDocument
-title: PPMI Manual of Operations (MOP)
-description: >-
-  Detailed operational handbook for participating clinical sites, providing
-  standard operating procedures for visit scheduling, regulatory compliance,
-  data entry, and quality assurance.
+title: "PPMI Clinical Study Operations Manual"
+description: "Master Clinical Study Operations Manual (v10.0 + Summary of Changes) detailing site procedures, clinical scale administration, data entry, and study conduct, superseding v6.0–v9.0 and PPMI 2.0 General Operations Manual."
+status: stable
+document_type: "MOP"
+version: "v10.0"
+release_date: "2025-10-01"
 appliesToProtocol:
   - https://bridge-analytics-org.github.io/ppmi-kb/protocols/ppmi-clinical-protocol
-document_type: Manual of Operations
-version: "Version 14.0"
-release_date: "2020-07-15"
-status: stable
+appliesToStudy:
+  - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
+tags:
+  - document
+  - governance
 ---
 
-# PPMI Manual of Operations (MOP)
+# PPMI Clinical Study Operations Manual
 
-The **PPMI Manual of Operations (MOP)** operationalizes protocol requirements for clinical site coordinators, study nurses, and investigators.
+Master Clinical Study Operations Manual (v10.0 + Summary of Changes) detailing site procedures, clinical scale administration, data entry, and study conduct, superseding v6.0–v9.0 and PPMI 2.0 General Operations Manual.
 
-## Sections
+## Source Documents
 
-1. **Study Startup & Site Readiness**: Regulatory submissions, site initiation visits (SIV), staff training certification.
-2. **Participant Recruitment & Retention**: Ethical recruitment materials, consent procedures, visit reminder schedules.
-3. **Electronic Data Capture (EDC)**: Data entry timelines, query resolution protocols, and source document verification guidelines.
-4. **Biospecimen & Imaging Operations**: Coordination with central biofluid and imaging repositories.
+- [Clinical Study Operations Manual v10.0](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v10.0_24.pdf)
+- [Operations Manual v10.0 Summary of Changes](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Operations%20Manual%20Summary%20of%20Changes_v10.0.pdf)
+- [Archived v9.0 (Jul 30, 2025)](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v9.0_30Jul2025_Final.pdf)
+- [Archived v8.2 (Jan 28, 2025)](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v8.2_28Jan2025.pdf)
+- [Archived v7.0 (Sep 13, 2023)](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v7._13Sep2023_final.pdf)
+- [Archived v6.0 (Feb 23, 2023)](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v6.0_23Feb2023.pdf)
+- [Archived May 2021 Manual](https://www.ppmi-info.org/sites/default/files/docs/PPMI_Clinical_Study_Operations_Manual_May_2021.pdf)

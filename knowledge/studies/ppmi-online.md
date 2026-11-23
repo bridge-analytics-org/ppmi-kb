@@ -1,25 +1,34 @@
 ---
 id: https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-online
 type: Study
-title: PPMI Online Platform
+title: "PPMI Online Study (PPMI 026)"
 description: >-
-  A web-based remote platform designed to screen, recruit, and follow tens of
-  thousands of participants with and without Parkinson's disease, serving as a
-  broad funnel for prodromal identification and remote longitudinal tracking.
-phase: PPMI Remote / Digital
-start_date: "2021-04-01"
-sponsor: The Michael J. Fox Foundation for Parkinson's Research
+  Global online study collecting longitudinal participant-reported health
+  information from up to 500,000 people with and without Parkinson's disease
+  to identify risk and predictive factors for PD.
+status: stable
+phase: "PPMI 2.0 Global Digital Platform"
+start_date: "2021-04-05"
+sponsor: "The Michael J. Fox Foundation for Parkinson's Research"
 hasProtocol:
   - https://bridge-analytics-org.github.io/ppmi-kb/protocols/ppmi-online-protocol
-status: stable
+tags:
+  - study
+  - online
+  - ppmi-026
 ---
 
-# PPMI Online Platform
+# PPMI Online Study (PPMI 026)
 
-**PPMI Online** is the digital recruitment and longitudinal survey arm of the Parkinson's Progression Markers Initiative. It broadens participant reach beyond clinical trial sites, engaging diverse individuals with Parkinson's, individuals with risk factors (e.g., REM sleep behavior disorder, first-degree relatives, known genetic mutations, or hyposmia), and healthy controls.
+**Principal Investigators**: Caroline M. Tanner, MD, Ph.D. & Ken Marek, MD  
+**Status**: Recruiting  
+**Target Population**: People with and without Parkinson's disease globally (target enrollment up to 500,000 participants).  
+**Citation**: Caroline M. Tanner, Ken Marek (2025). *Parkinson's Progression Markers Initiative Online Study (PPMI Online Study)*. protocols.io `https://dx.doi.org/10.17504/protocols.io.q26g718y9gwz/v2`
 
-## Platform Features
+## Objective
 
-- **Decentralized Recruitment**: Participants complete online questionnaires and cognitive assessments from home.
-- **At-Risk Screening**: Identifies participants with high prodromal probability for in-clinic invitation and deep phenotyping.
-- **At-Home Biosampling**: Facilitates remote specimen collection (e.g., mail-in smell tests [UPSIT] and saliva/genetic collection kits).
+Collect longitudinal participant-reported health outcomes (PROs) from people with and without PD to better understand risk and predictive factors for Parkinson's disease and serve as a digital funnel into [PPMI Clinical](./ppmi-clinical.md).
+
+## Governing Protocol
+
+- [PPMI Online Protocol (PPMI 026)](../protocols/ppmi-online-protocol.md)

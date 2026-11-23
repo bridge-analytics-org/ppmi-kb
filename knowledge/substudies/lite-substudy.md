@@ -1,0 +1,33 @@
+---
+id: https://bridge-analytics-org.github.io/ppmi-kb/substudies/lite-substudy
+type: Substudy
+title: "PPMI 027 LITE Substudy"
+description: "The overall aim of the LITE study is to identify critical biological markers for LRRK2-driven PD. The LITE study objectives are:"
+status: stable
+study_status: "Recruiting"
+start_date: "2025"
+substudyOf:
+  - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
+tags:
+  - substudy
+  - ppmi
+---
+
+# PPMI 027 LITE Substudy
+
+**Official Study Title**: The MJFF LRRK2 Investigative Therapeutics Exchange (LITE) Study
+**Status**: Recruiting
+
+## Objective
+
+The overall aim of the LITE study is to identify critical biological markers for LRRK2-driven PD. The LITE study objectives are:
+
+## Study Population
+
+Approximately 1000 participants globally, with a goal of 200 participants in the U.S.. All participants will be recruited from individuals already enrolled in the PPMI Clinical (002) study who meet the eligibility criteria for this study.
+
+## Source Protocols, CRFs, and Surveys
+
+- [027_LITE Protocol_V2.0_26Aug2025_en_US](https://www.ppmi-info.org/sites/default/files/docs/027_LITE%20Protocol_V2.0_26Aug2025_en_US%20(1).pdf)
+
+Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).

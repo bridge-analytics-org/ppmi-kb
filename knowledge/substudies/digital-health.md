@@ -1,24 +1,34 @@
 ---
 id: https://bridge-analytics-org.github.io/ppmi-kb/substudies/digital-health
 type: Substudy
-title: PPMI Digital Health Substudy
-description: >-
-  A specialized substudy capturing continuous, objective physiological,
-  motor, and behavioral data using wearable sensors (Verily StudyWatch) and
-  mobile smartphone assessments.
+title: "PPMI 006 Digital Health Substudy"
+description: "The primary objective of this study is to assess features of Parkinson’s disease using a smartphone digital application, with goals including:"
+status: stable
+study_status: "Active"
+start_date: "2024"
 substudyOf:
   - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
-study_status: Active
-start_date: "2018-09-01"
-status: stable
+tags:
+  - substudy
+  - ppmi
 ---
 
-# PPMI Digital Health Substudy
+# PPMI 006 Digital Health Substudy
 
-The **Digital Health Substudy** evaluates whether continuous sensor monitoring and high-frequency active smartphone tasks can detect subtle motor fluctuations, autonomic changes, and sleep disturbances earlier and more reliably than standard intermittent in-clinic clinical scales (such as MDS-UPDRS).
+**Official Study Title**: Assessing Motor and Non-Motor Features of Parkinson’s Disease Using the Roche PD Mobile Application (PPMI Digital Study)
+**Status**: Active
+**Principal Investigator**: Kenneth Marek, MD
 
-## Key Components
+## Objective
 
-- **Verily StudyWatch**: Worn continuously by participating subjects to measure photoplethysmography (PPG), triaxial accelerometry, skin conductance, and ambient environmental data.
-- **Mobile Smartphone Assessments**: Daily or weekly structured micro-tasks testing tremor, tapping rhythmicity, voice acoustics, and gait balance.
-- **Clinical Correlation**: Sensor endpoints are benchmarked against DaTscan imaging, CSF biomarker profiles, and longitudinal motor symptom progression.
+The primary objective of this study is to assess features of Parkinson’s disease using a smartphone digital application, with goals including:
+
+## Study Population
+
+This study will include people with and without Parkinson’s disease who are also participating in PPMI.
+
+## Source Protocols, CRFs, and Surveys
+
+- [DPPMI006 Digital Protocol V2](https://www.ppmi-info.org/sites/default/files/docs/PPMI006%20Digital_Protocol_V2_02Oct2024_en_US.pdf)
+
+Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).
