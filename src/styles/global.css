@@ -1,19 +1,20 @@
 :root {
-  /* Bridge Analytics brand palette: Deep Purple (#271e61), Deep Teal (#007b91), Bridge Blue (#0058a0) */
-  --bg: #f8fafc;
+  /* PPMI (ppmi-info.org) brand palette: Deep Teal (#04545e), PPMI Teal (#20b1a8), PPMI Orange (#f7931e) */
+  --bg: #f8f9fa;
   --surface: #ffffff;
-  --surface-2: #edf2f5;
-  --text: #1e2832;
-  --muted: #516170;
-  --border: #d7e0e6;
-  --accent: #007b91;
-  --accent-2: #271e61;
-  --accent-ink: #0058a0;
-  --accent-soft: #e6f2f4;
-  --grad: linear-gradient(90deg, #271e61, #007b91);
-  --shadow-sm: 0 1px 3px rgba(39, 30, 97, 0.06);
-  --shadow-md: 0 6px 20px rgba(39, 30, 97, 0.08);
-  --shadow-lg: 0 18px 40px rgba(39, 30, 97, 0.12);
+  --surface-2: #edf4f4;
+  --text: #212529;
+  --muted: #52606d;
+  --border: #d8e2e2;
+  --accent: #20b1a8;
+  --accent-2: #f7931e;
+  --accent-ink: #04545e;
+  --accent-soft: #e6f6f5;
+  --grad: linear-gradient(90deg, #04545e, #18867f);
+  --brand-ribbon: linear-gradient(90deg, #04545e 0%, #20b1a8 65%, #f7931e 100%);
+  --shadow-sm: 0 1px 3px rgba(4, 84, 94, 0.06);
+  --shadow-md: 0 6px 20px rgba(4, 84, 94, 0.08);
+  --shadow-lg: 0 18px 40px rgba(4, 84, 94, 0.12);
   --max: 46rem;
   --wide: 66rem;
   --radius: 14px;
@@ -24,18 +25,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* Bridge Analytics Environment (BAE) dark palette: Midnight Purple (#110e28), Deep Surface (#1a163a), Turquoise (#00bfbc), Sky Blue (#6bb8e8) */
-    --bg: #110e28;
-    --surface: #1a163a;
-    --surface-2: #241f4d;
-    --text: #eef1fa;
-    --muted: #9fa4cf;
-    --border: #2e285d;
-    --accent: #00bfbc;
-    --accent-2: #6bb8e8;
-    --accent-ink: #6bb8e8;
-    --accent-soft: #1d2547;
-    --grad: linear-gradient(90deg, #3d3184, #00bfbc);
+    /* PPMI dark palette: Deep Charcoal-Teal (#0e1719), PPMI Teal (#20b1a8), PPMI Orange (#f7931e) */
+    --bg: #0e1719;
+    --surface: #152225;
+    --surface-2: #1d2e32;
+    --text: #eef4f4;
+    --muted: #9db2b5;
+    --border: #273e43;
+    --accent: #20b1a8;
+    --accent-2: #f7931e;
+    --accent-ink: #4fd1c9;
+    --accent-soft: #143235;
+    --grad: linear-gradient(90deg, #0e6f73, #20b1a8);
+    --brand-ribbon: linear-gradient(90deg, #04545e 0%, #20b1a8 65%, #f7931e 100%);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
     --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.45);
     --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.55);
@@ -84,7 +86,7 @@ h2 { font-size: 1.6rem; margin: 2.2rem 0 0.7em; position: relative; }
 h2::before {
   content: "";
   position: absolute; left: -0.9rem; top: 0.15em;
-  width: 4px; height: 1.05em; border-radius: 4px; background: var(--grad);
+  width: 4px; height: 1.05em; border-radius: 4px; background: var(--brand-ribbon);
 }
 h3 { font-size: 1.2rem; margin: 1.7rem 0 0.4em; }
 
@@ -126,7 +128,7 @@ th, td { border: 1px solid var(--border); padding: 0.4rem 0.7rem; text-align: le
 th { background: var(--surface-2); }
 
 /* Top accent strip + sticky header */
-.topbar { height: 4px; background: var(--grad); }
+.topbar { height: 4px; background: var(--brand-ribbon); }
 .site-header {
   position: sticky; top: 0; z-index: 20;
   display: flex; align-items: center; justify-content: space-between;
@@ -192,7 +194,7 @@ th { background: var(--surface-2); }
 }
 .card::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
-  background: var(--grad); opacity: 0; transition: opacity 0.16s;
+  background: var(--brand-ribbon); opacity: 0; transition: opacity 0.16s;
 }
 .card:hover {
   text-decoration: none; transform: translateY(-4px);

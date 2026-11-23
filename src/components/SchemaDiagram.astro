@@ -28,11 +28,11 @@ for (const section of document.querySelectorAll<HTMLElement>('.schema-diagram'))
   const status = section.querySelector<HTMLElement>('[data-status]')!;
   const theme = getComputedStyle(document.documentElement);
   const val = (name: string, fallback: string) => theme.getPropertyValue(name).trim() || fallback;
-  const nodeColor = val('--accent', '#007b91');
-  const selectedColor = val('--accent-2', '#271e61');
-  const labelColor = val('--text', '#1e2832');
+  const nodeColor = val('--accent', '#20b1a8');
+  const selectedColor = val('--accent-2', '#f7931e');
+  const labelColor = val('--text', '#212529');
   const surfaceColor = val('--surface', '#ffffff');
-  const edgeColor = val('--muted', '#516170');
+  const edgeColor = val('--muted', '#52606d');
   let cy: any;
   function render(name: string) {
     const scoped = schemaScope(graph, name);
