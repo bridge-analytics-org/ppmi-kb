@@ -16,7 +16,7 @@ import remarkStripLeadingTitle from './remark-strip-leading-title.mjs';
 // Update `site` with the value from:
 // `gh api repos/bridge-analytics-org/ppmi-kb/pages -q .html_url`
 export default defineConfig({
-  site: 'https://bridge-analytics-org.github.io',
+  site: 'https://refactored-adventure-68rk363.pages.github.io',
   base: '/',
   prerenderConflictBehavior: existsSync('lokf.views.yaml') ? 'error' : 'warn',
   markdown: {
