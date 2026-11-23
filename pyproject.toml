@@ -1,0 +1,6 @@
+# Read by the lokf toolkit (0.9.0 and later). Every `lokf` command that reads
+# the bundle (validate, convert, query, serve, export, the MCP server) uses
+# this domain schema when no --schema is passed. The path is relative to this
+# file. The toolkit itself is pinned in the justfile.
+[tool.lokf]
+schema = "schema/ppmi.yaml"

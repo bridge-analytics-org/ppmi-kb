@@ -1,0 +1,29 @@
+name: validate
+
+# The same gate as `just check`: validate the bundle against LOKF and
+# schema/baecur.yaml, then build the site. Keep the lokf pin in step with the
+# justfile, pages.yml and scripts/export-graph.mjs.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+      - name: Validate the bundle
+        run: uvx --from 'lokf[build,shacl]==0.11.0' lokf validate knowledge --check-refs --check-ids --shacl
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Build the site
+        run: npm run build
+      - name: Run site tests
+        run: npm test

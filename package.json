@@ -1,0 +1,24 @@
+{
+  "name": "ppmi-kb",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "predev": "node scripts/export-graph.mjs",
+    "dev": "node scripts/dev.mjs",
+    "prebuild": "node scripts/export-graph.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.2.4",
+    "astro": "^7.2.6",
+    "cytoscape": "^3.30.0",
+    "cytoscape-fcose": "^2.2.0",
+    "mermaid": "^12.3.0"
+  }
+}

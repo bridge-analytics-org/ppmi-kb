@@ -1,0 +1,115 @@
+version: "1"
+views:
+  - id: protocols
+    title: Protocols & Amendments Over Time
+    description: >-
+      Master protocols and formal amendments governing PPMI and its substudies,
+      tracing protocol versions, approval dates, effective dates, and changes.
+    roots:
+      type: Protocol
+    placement: before_text
+    index:
+      layout: table
+      columns:
+        - field: title
+          label: Protocol
+        - field: version
+          label: Version
+        - field: effective_date
+          label: Effective date
+        - relation:
+            out: appliesToStudy
+            type: Study
+          label: Study
+    sections:
+      - id: amendments
+        title: Protocol Amendments
+        path:
+          - in: amendmentOf
+            type: ProtocolAmendment
+        display:
+          layout: table
+          columns:
+            - field: title
+              label: Amendment
+            - field: amendment_number
+              label: Amendment #
+            - field: approval_date
+              label: IRB Approval
+            - field: effective_date
+              label: Effective date
+            - field: summary_of_changes
+              label: Summary of changes
+      - id: documents
+        title: Associated Study Documents
+        path:
+          - in: appliesToProtocol
+            type: StudyDocument
+        display:
+          layout: table
+          columns:
+            - field: title
+              label: Document
+            - field: document_type
+              label: Type
+            - field: version
+              label: Version
+            - field: release_date
+              label: Release date
+
+  - id: substudies
+    title: Substudies & Specialized Protocols
+    description: >-
+      Companion, embedded, and remote substudies under the PPMI umbrella
+      (e.g., PPMI Online, Digital Health / Wearables, Pathology, Imaging).
+    roots:
+      type: Substudy
+    placement: before_text
+    index:
+      layout: table
+      columns:
+        - field: title
+          label: Substudy
+        - field: study_status
+          label: Status
+        - field: start_date
+          label: Start date
+        - relation:
+            out: substudyOf
+            type: Study
+          label: Parent study
+    sections:
+      - id: substudy-protocols
+        title: Governing Protocols
+        path:
+          - in: appliesToSubstudy
+            type: Protocol
+        display:
+          layout: table
+          columns:
+            - field: title
+              label: Protocol
+            - field: version
+              label: Version
+            - field: effective_date
+              label: Effective date
+
+  - id: cohorts
+    title: Participant Cohorts & Arms
+    description: >-
+      Target cohorts enrolled in PPMI (De Novo Parkinson's, Prodromal / At-Risk,
+      Healthy Controls, SWEDD, Genetic Cohort).
+    roots:
+      type: Cohort
+    placement: before_text
+    index:
+      layout: table
+      columns:
+        - field: title
+          label: Cohort
+        - field: target_enrollment
+          label: Target enrollment
+        - relation:
+            out: appliesToStudy
+            type: Study
+          label: Study

@@ -1,0 +1,337 @@
+id: https://bridge-analytics-org.github.io/ppmi-kb/schema
+name: ppmi
+title: PPMI Study Knowledge Base Schema (ppmi)
+description: >-
+  The domain schema of the PPMI Study Knowledge Base. It imports the LOKF
+  core (lokf.yaml) and defines the clinical research and operational concepts
+  needed to track study-level information about the Parkinson's Progression
+  Markers Initiative (PPMI), its substudies, cohorts, protocols, and
+  protocol amendments over time.
+license: https://creativecommons.org/licenses/by/4.0/
+version: 0.1.0
+
+prefixes:
+  ppmi: https://bridge-analytics-org.github.io/ppmi-kb/schema/
+  lokf: https://w3id.org/lokf/
+  linkml: https://w3id.org/linkml/
+  schema: http://schema.org/
+  dcterms: http://purl.org/dc/terms/
+  prov: http://www.w3.org/ns/prov#
+
+default_prefix: ppmi
+default_range: string
+
+imports:
+  - linkml:types
+  - lokf
+
+classes:
+  Study:
+    is_a: Concept
+    class_uri: ppmi:Study
+    title: Study
+    description: >-
+      A top-level clinical research study or major umbrella initiative,
+      such as PPMI overall or major longitudinal phases (e.g., PPMI Original /
+      Foundational, PPMI Extension, PPMI 2.0 / Clinical Expansion).
+    slots:
+      - phase
+      - start_date
+      - end_date
+      - sponsor
+      - clinicaltrials_gov_id
+      - hasSubstudy
+      - hasCohort
+      - hasProtocol
+
+  Substudy:
+    is_a: Concept
+    class_uri: ppmi:Substudy
+    title: Substudy
+    description: >-
+      A specialized, embedded, or companion substudy under the PPMI umbrella,
+      such as PPMI Online, Digital Health / Verily StudyWatch Substudy,
+      Pathology / Post-Mortem Substudy, or Specialized Imaging substudies.
+    slots:
+      - substudyOf
+      - study_status
+      - start_date
+      - end_date
+      - hasProtocol
+
+  Cohort:
+    is_a: Concept
+    class_uri: ppmi:Cohort
+    title: Cohort
+    description: >-
+      A distinct participant group or study arm enrolled within PPMI or its
+      substudies, such as De Novo Parkinson's, Prodromal / At-Risk,
+      Healthy Controls, SWEDD, or Genetic Cohort.
+    slots:
+      - appliesToStudy
+      - target_enrollment
+
+  Protocol:
+    is_a: Concept
+    class_uri: ppmi:Protocol
+    title: Protocol
+    description: >-
+      A clinical trial protocol specification governing PPMI or a substudy,
+      serving as the regulatory and operational baseline for clinical visits,
+      eligibility, and scientific procedures.
+    slots:
+      - appliesToStudy
+      - appliesToSubstudy
+      - version
+      - effective_date
+      - approval_date
+      - hasAmendment
+      - latestAmendment
+      - supersedes
+      - supersededBy
+
+  ProtocolAmendment:
+    is_a: Concept
+    class_uri: ppmi:ProtocolAmendment
+    title: Protocol Amendment
+    description: >-
+      A formal amendment to a PPMI protocol over time, detailing modifications
+      to study design, inclusion/exclusion criteria, schedule of activities,
+      safety monitoring, or operational procedures.
+    slots:
+      - amendmentOf
+      - amendment_number
+      - approval_date
+      - effective_date
+      - supersedes
+      - supersededBy
+      - appliesToStudy
+      - appliesToSubstudy
+      - appliesToCohort
+      - summary_of_changes
+      - rationale
+
+  StudyDocument:
+    is_a: Concept
+    class_uri: ppmi:StudyDocument
+    title: Study Document
+    description: >-
+      A key operational or governance document accompanying PPMI protocols,
+      such as a Schedule of Activities (SOA), Manual of Operations (MOP),
+      Case Report Forms (CRF), or Biospecimen Manual.
+    slots:
+      - document_type
+      - version
+      - release_date
+      - appliesToProtocol
+      - appliesToStudy
+
+  AssessmentSchedule:
+    is_a: Concept
+    class_uri: ppmi:AssessmentSchedule
+    title: Assessment Schedule
+    description: >-
+      The schedule of clinical, imaging, biofluid, and digital assessments
+      performed across study visits.
+    slots:
+      - appliesToProtocol
+      - visit_schedule
+
+slots:
+  # --- Relations -------------------------------------------------------------
+  amendmentOf:
+    title: Amendment of
+    description: The parent protocol that this amendment modifies.
+    range: Protocol
+    multivalued: true
+    slot_uri: ppmi:amendmentOf
+    annotations:
+      inverse_title: Protocol amendments
+
+  hasAmendment:
+    title: Has amendment
+    description: Amendments associated with this protocol.
+    range: ProtocolAmendment
+    multivalued: true
+    slot_uri: ppmi:hasAmendment
+    annotations:
+      inverse_title: Protocol
+
+  latestAmendment:
+    title: Latest amendment
+    description: The most recent approved amendment for this protocol.
+    range: ProtocolAmendment
+    multivalued: false
+    slot_uri: ppmi:latestAmendment
+
+  substudyOf:
+    title: Substudy of
+    description: The parent study that this substudy operates under.
+    range: Study
+    multivalued: true
+    slot_uri: ppmi:substudyOf
+    annotations:
+      inverse_title: Substudies
+
+  hasSubstudy:
+    title: Has substudy
+    description: Substudies conducted under this parent study.
+    range: Substudy
+    multivalued: true
+    slot_uri: ppmi:hasSubstudy
+    annotations:
+      inverse_title: Parent study
+
+  appliesToStudy:
+    title: Applies to study
+    description: The study or study phase to which this protocol, amendment, or cohort applies.
+    range: Study
+    multivalued: true
+    slot_uri: ppmi:appliesToStudy
+    annotations:
+      inverse_title: Associated protocols, amendments, and cohorts
+
+  appliesToSubstudy:
+    title: Applies to substudy
+    description: The substudy to which this protocol or amendment applies.
+    range: Substudy
+    multivalued: true
+    slot_uri: ppmi:appliesToSubstudy
+    annotations:
+      inverse_title: Associated substudy documents and amendments
+
+  appliesToCohort:
+    title: Applies to cohort
+    description: The specific cohort impacted by this protocol amendment.
+    range: Cohort
+    multivalued: true
+    slot_uri: ppmi:appliesToCohort
+    annotations:
+      inverse_title: Cohort amendments
+
+  appliesToProtocol:
+    title: Applies to protocol
+    description: The protocol governed or accompanied by this document or schedule.
+    range: Protocol
+    multivalued: true
+    slot_uri: ppmi:appliesToProtocol
+    annotations:
+      inverse_title: Documents and schedules
+
+  hasProtocol:
+    title: Has protocol
+    description: Protocols associated with this study or substudy.
+    range: Protocol
+    multivalued: true
+    slot_uri: ppmi:hasProtocol
+    annotations:
+      inverse_title: Governing entity
+
+  hasCohort:
+    title: Has cohort
+    description: Cohorts enrolled under this study.
+    range: Cohort
+    multivalued: true
+    slot_uri: ppmi:hasCohort
+    annotations:
+      inverse_title: Study
+
+  supersedes:
+    title: Supersedes
+    description: The prior version or amendment that this document supersedes.
+    range: Concept
+    multivalued: true
+    slot_uri: prov:wasDerivedFrom
+    annotations:
+      inverse_title: Superseded by
+
+  supersededBy:
+    title: Superseded by
+    description: The newer version or amendment that supersedes this document.
+    range: Concept
+    multivalued: true
+    slot_uri: ppmi:supersededBy
+    annotations:
+      inverse_title: Supersedes
+
+  # --- Attributes ------------------------------------------------------------
+  phase:
+    title: Study phase
+    description: The phase or iteration of the study (e.g., Phase 1, PPMI 2.0).
+    range: string
+
+  start_date:
+    title: Start date
+    description: Study or substudy initiation date (YYYY-MM-DD or YYYY-MM).
+    range: string
+    slot_uri: schema:startDate
+
+  end_date:
+    title: End date
+    description: Completion or projected end date (YYYY-MM-DD or YYYY-MM).
+    range: string
+    slot_uri: schema:endDate
+
+  sponsor:
+    title: Sponsor
+    description: The primary sponsoring organization.
+    range: string
+    slot_uri: schema:sponsor
+
+  clinicaltrials_gov_id:
+    title: ClinicalTrials.gov ID
+    description: ClinicalTrials.gov identifier (e.g., NCT01141023).
+    range: string
+
+  study_status:
+    title: Status
+    description: Current operational status (e.g., Active, Enrolling, Completed).
+    range: string
+
+  target_enrollment:
+    title: Target enrollment
+    description: The planned target number of participants.
+    range: integer
+
+  effective_date:
+    title: Effective date
+    description: The date when a protocol or amendment became effective.
+    range: string
+    slot_uri: schema:validFrom
+
+  approval_date:
+    title: Approval date
+    description: The IRB/regulatory approval date.
+    range: string
+    slot_uri: schema:datePublished
+
+  release_date:
+    title: Release date
+    description: The publication or release date of the document.
+    range: string
+    slot_uri: schema:datePublished
+
+  amendment_number:
+    title: Amendment number
+    description: The formal amendment designation number.
+    range: string
+
+  summary_of_changes:
+    title: Summary of changes
+    description: High-level overview of modifications introduced.
+    range: string
+
+  rationale:
+    title: Rationale
+    description: Scientific, operational, or regulatory rationale for the amendment.
+    range: string
+
+  document_type:
+    title: Document type
+    description: Type of study document (e.g., SOA, MOP, CRF, Biospecimen SOP).
+    range: string
+
+  visit_schedule:
+    title: Visit schedule
+    description: Summary of visit intervals and cadence.
+    range: string

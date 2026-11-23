@@ -1,0 +1,112 @@
+---
+import '../styles/global.css';
+import siteConfig from '../../site.config.mjs';
+import { href } from '../lib/lokf';
+import { loadTemporalEvidence } from '../lib/temporal-data';
+
+interface Props {
+  title: string;
+  description?: string;
+  jsonld?: unknown;
+  wide?: boolean;
+}
+const { title, description, jsonld, wide } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const nav = [
+  { href: href('/'), label: 'Home' },
+  { href: href('/search'), label: 'Search' },
+  { href: href('/graph'), label: 'Graph' },
+];
+if (await loadTemporalEvidence()) nav.push({ href: href('/temporal/evidence'), label: 'Timeline' });
+if (siteConfig.schemaBrowser === true) nav.push({ href: href('/schema'), label: 'Schema' });
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const isActive = (h: string) => (h.replace(/\/$/, '') || '/') === path || (h === href('/schema') && path.startsWith(h + '/'));
+const graphs = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
+const jsonScript = (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:type" content="website" />
+    <meta name="generator" content="Astro + LOKF" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    {graphs.map((g) => (
+      <script type="application/ld+json" set:html={jsonScript(g)} />
+    ))}
+  </head>
+  <body>
+    <div class="topbar" aria-hidden="true"></div>
+    <header class="site-header">
+      <a href={href('/')} class="brand">PPMI Study Knowledge Base</a>
+      <nav>
+        {nav.map((n) => (
+          <a href={n.href} aria-current={isActive(n.href) ? 'page' : undefined}>{n.label}</a>
+        ))}
+      </nav>
+      <form class="site-search" role="search" action={href('/search')} method="get">
+        <label class="sr-only" for="site-query">Search this knowledge base</label>
+        <input id="site-query" name="q" type="search" placeholder="Search concepts…" autocomplete="off" />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+    <main class={wide ? 'container wide' : 'container'}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>
+        A <a href="https://lokf.nolan-nichols.com/">LOKF</a> knowledge base —
+        the same markdown is a queryable graph:
+        <a href={href('/graph')}>browser</a> ·
+        <a href={href('/graph.json')}>graph.json</a> ·
+        <a href={href('/graph.jsonld')}>graph.jsonld</a>
+      </p>
+    </footer>
+    <script>
+      // Draw ```mermaid blocks as diagrams, as GitHub does. astro.config.mjs
+      // excludes them from syntax highlighting, so each arrives as a plain
+      // <pre><code class="language-mermaid">. Mermaid is loaded only on pages
+      // that have one; if a diagram fails to render, its source stays visible.
+      const blocks = [...document.querySelectorAll<HTMLElement>('pre > code.language-mermaid')].map(
+        (code) => code.parentElement as HTMLElement,
+      );
+      if (blocks.length) {
+        const { default: mermaid } = await import('mermaid');
+        const dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'default' });
+        const nodes: HTMLElement[] = [];
+        for (const pre of blocks) {
+          const div = document.createElement('div');
+          div.className = 'mermaid';
+          div.textContent = pre.textContent ?? '';
+          div.dataset.source = div.textContent;
+          pre.replaceWith(div);
+          nodes.push(div);
+        }
+        try {
+          await mermaid.run({ nodes, suppressErrors: true });
+        } finally {
+          for (const div of nodes) {
+            if (!div.querySelector('svg')) {
+              const pre = document.createElement('pre');
+              pre.textContent = div.dataset.source ?? '';
+              div.replaceWith(pre);
+            }
+          }
+        }
+      }
+    </script>
+  </body>
+</html>

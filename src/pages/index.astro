@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadViews } from '../lib/view-data';
+import { indexPath } from '../lib/view-navigation';
+import { loadBundle, hrefOf, titleOf, href } from '../lib/lokf';
+import { getCollection, render } from 'astro:content';
+import { loadTemporalEvidence } from '../lib/temporal-data';
+import { loadVocabulary } from '../lib/graph-data';
+import { typeTitle } from '../lib/labels.mjs';
+
+const { concepts } = await loadBundle();
+const index = (await getCollection('editorial'))[0];
+const editorial = index ? await render(index) : undefined;
+const temporal = await loadTemporalEvidence();
+const { views } = await loadViews();
+if (views.length && editorial?.headings.some(h => h.slug === 'all-concepts')) {
+  throw new Error('View directory fragment #all-concepts collides with a heading in knowledge/index.md');
+}
+const vocabulary = await loadVocabulary();
+
+// Study types first, in logical hierarchy; any other type follows.
+const TYPE_LABEL: [string, string][] = [
+  ['Study', 'Studies & Phases'],
+  ['Substudy', 'Substudies & Companion Initiatives'],
+  ['Cohort', 'Participant Cohorts'],
+  ['Protocol', 'Protocols'],
+  ['ProtocolAmendment', 'Protocol Amendments'],
+  ['StudyDocument', 'Study Governance & Operational Documents'],
+  ['AssessmentSchedule', 'Assessment Schedules'],
+  ['Explanation', 'Explanations & Overviews'],
+];
+const present = new Set(concepts.map((c) => c.data.type));
+const known = TYPE_LABEL.filter(([t]) => present.has(t));
+const others = [...present].filter((t) => !TYPE_LABEL.some(([k]) => k === t)).sort();
+const sections = [...known, ...others.map((t): [string, string] => [t, typeTitle(vocabulary, t)])];
+
+const rankOf = (c: (typeof concepts)[number]) => (c.data as Record<string, unknown>).rank;
+const byType = (t: string) =>
+  concepts
+    .filter((c) => c.data.type === t)
+    .sort((a, b) => {
+      const ra = rankOf(a), rb = rankOf(b);
+      if (typeof ra === 'number' && typeof rb === 'number') return ra - rb;
+      return titleOf(a).localeCompare(titleOf(b));
+    });
+---
+
+<Base title={index?.data.title ?? 'PPMI Study Knowledge Base'} description={index?.data.description ?? 'A LOKF knowledge base of PPMI study information, protocols, and amendments over time.'} wide>
+  <h1>{index?.data.title ?? 'PPMI Study Knowledge Base'}</h1>
+  {views.length > 0 && <nav aria-label="Browse this knowledge base">
+    <div class="grid">
+      {views.map(view => <a class="card" href={href(indexPath(view) + '/')}>
+        <h2>{view.title}</h2>
+        <p>{view.description}</p>
+      </a>)}
+    </div>
+    <a href="#all-concepts">All concepts ↓</a>
+  </nav>}
+  {editorial ? <article class="editorial"><editorial.Content /></article> : (
+    <p class="tagline">A <a href="https://lokf.nolan-nichols.com/">LOKF</a> knowledge base for PPMI study-level information, protocols, and amendments over time.</p>
+  )}
+  <div class="lede-links">
+    {temporal && <a href={href('/temporal/evidence')}>Explore protocols & amendments over time →</a>}
+    <a href={href('/search')}>Search concepts →</a>
+    <a href={href('/graph')}>Explore the graph →</a>
+    <a href={href('/graph.jsonld')}>JSON-LD</a>
+  </div>
+
+  <h2 id={views.length ? 'all-concepts' : undefined}>Browse concepts</h2>
+  {sections.map(([t, label]) => (
+    <>
+      <h2>{label}</h2>
+      <div class="grid">
+        {byType(t).map((c) => (
+          <a class="card" href={hrefOf(c)}>
+            <h3>{titleOf(c)}</h3>
+            {c.data.description && <p>{c.data.description}</p>}
+          </a>
+        ))}
+      </div>
+    </>
+  ))}
+</Base>
