@@ -23,15 +23,15 @@ const STAGES = [
   },
   {
     id: 's2',
-    label: 'AM5–AM6',
-    date: '2012–2013',
+    label: 'AM5',
+    date: 'Nov 2012',
     href: href('amendments/ppmi1-amendment-05'),
   },
   {
     id: 's3',
-    label: 'AM10–AM12',
-    date: '2015–2017',
-    href: href('amendments/ppmi1-amendment-12'),
+    label: 'AM6–AM12',
+    date: '2013–2017',
+    href: href('amendments/ppmi1-amendment-06'),
   },
   {
     id: 's4',
@@ -126,10 +126,10 @@ const NODES: SNode[] = [
     ],
   },
 
-  // Stage 2: AM5–AM6 (2012–2013)
+  // Stage 2: AM5 (Nov 2012) — Prodromal launched with Hyposmia, RBD, and/or LRRK2
   {
     id: 's2-pd', stage: 2, cohort: 'pd', label: 'De Novo PD', sublabel: 'Longitudinal core', value: 30,
-    detail: 'De Novo PD continued longitudinal follow-up across AM5–AM6 alongside newly added prodromal and genetic arms.',
+    detail: 'De Novo PD continued longitudinal follow-up in AM5 alongside the newly launched Prodromal cohort.',
     links: [{ label: 'De Novo PD Cohort', href: href('cohorts/de-novo-pd') }],
   },
   {
@@ -138,19 +138,10 @@ const NODES: SNode[] = [
     links: [{ label: 'SWEDD Cohort', href: href('cohorts/swedd') }],
   },
   {
-    id: 's2-gen', stage: 2, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'GCC added (AM6)', value: 24,
-    detail: 'AM6 (May 29, 2013) added the PPMI Genetics Coordination Core and spun unaffected LRRK2 carriers out of Prodromal into a dedicated Genetic Cohort (manifest PD ≤7 yr, treated allowed; unaffected LRRK2/SNCA/GBA carriers).',
-    links: [
-      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
-      { label: 'Genetic Cohort', href: href('cohorts/genetic') },
-    ],
-  },
-  {
-    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Hyposmia & RBD', value: 24,
-    detail: 'AM5 (Nov 27, 2012) launched Prodromal with hyposmia, RBD, and/or LRRK2 + DaTscan; six months later AM6 (May 29, 2013) moved unaffected genetic carriers to the Genetic Cohort and focused Prodromal on hyposmia and/or RBD + DaTscan.',
+    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Hyposmia, RBD, LRRK2', value: 34,
+    detail: 'AM5 (Nov 27, 2012) established the PPMI Olfactory and RBD Cores and launched Prodromal enrolling individuals with hyposmia, RBD, and/or non-manifesting LRRK2 mutation + DaTscan eligibility.',
     links: [
       { label: 'PPMI 1.0 AM5', href: href('amendments/ppmi1-amendment-05') },
-      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
       { label: 'Prodromal Cohort', href: href('cohorts/prodromal') },
     ],
   },
@@ -160,7 +151,7 @@ const NODES: SNode[] = [
     links: [{ label: 'Healthy Control Cohort', href: href('cohorts/healthy-control') }],
   },
 
-  // Stage 3: AM10–AM12 (2015–2017)
+  // Stage 3: AM6–AM12 (2013–2017) — Genetic Cohort split out (AM6) & follow-up extended (AM10–AM12)
   {
     id: 's3-pd', stage: 3, cohort: 'pd', label: 'De Novo PD', sublabel: 'Extended to 2020', value: 30,
     detail: 'AM10 (Oct 2015) extended follow-up for PD and HC; AM11 (Apr 2016) added PBMC collection; AM12 (Jun 2017) extended planned trial completion to Sep 30, 2020.',
@@ -176,17 +167,21 @@ const NODES: SNode[] = [
     links: [{ label: 'SWEDD Cohort', href: href('cohorts/swedd') }],
   },
   {
-    id: 's3-gen', stage: 3, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'Age criteria (AM12)', value: 24,
-    detail: 'AM12 (Jun 1, 2017) updated eligibility age criteria for the Unaffected Genetic Cohort and extended follow-up through 2020.',
+    id: 's3-gen', stage: 3, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'GCC (AM6) → AM12', value: 24,
+    detail: 'AM6 (May 29, 2013) added the Genetics Coordination Core and moved non-manifesting LRRK2 carriers out of Prodromal into a dedicated Genetic Cohort (manifest PD ≤7 yr, treated allowed; unaffected LRRK2/SNCA/GBA carriers). AM12 (Jun 2017) updated Unaffected Genetic eligibility age.',
     links: [
+      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
       { label: 'PPMI 1.0 AM12', href: href('amendments/ppmi1-amendment-12') },
       { label: 'Genetic Cohort', href: href('cohorts/genetic') },
     ],
   },
   {
-    id: 's3-prod', stage: 3, cohort: 'prodromal', label: 'Prodromal', sublabel: 'RBD & hyposmia', value: 24,
-    detail: 'Prodromal RBD and hyposmia cohorts continued longitudinal biomarker and imaging tracking through 2020.',
-    links: [{ label: 'Prodromal Cohort', href: href('cohorts/prodromal') }],
+    id: 's3-prod', stage: 3, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Hyposmia & RBD only', value: 24,
+    detail: 'From AM6 (May 29, 2013) through AM12 (Jun 2017), Prodromal focused specifically on hyposmia and/or RBD + DaTscan eligibility after unaffected genetic carriers moved to the Genetic Cohort.',
+    links: [
+      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
+      { label: 'Prodromal Cohort', href: href('cohorts/prodromal') },
+    ],
   },
   {
     id: 's3-hc', stage: 3, cohort: 'hc', label: 'Healthy Control', sublabel: 'Extended to 2020', value: 24,
@@ -281,11 +276,11 @@ const LINKS: SLink[] = [
   { source: 's1-swedd', target: 's2-swedd', value: 12, cohort: 'swedd', note: 'SWEDD continues as comparative dopaminergic-intact cohort.' },
   { source: 's1-hc', target: 's2-hc', value: 24, cohort: 'hc', note: 'Healthy Controls continue as longitudinal reference arm.' },
 
-  // Stage 2 -> 3
+  // Stage 2 -> 3 (AM5 -> AM6–AM12: non-manifesting LRRK2 carriers branch from Prodromal into Genetic Cohort)
   { source: 's2-pd', target: 's3-pd', value: 30, cohort: 'pd', note: 'AM10 extends PD longitudinal follow-up; AM11 adds PBMC; AM12 extends trial through Sep 2020.' },
   { source: 's2-swedd', target: 's3-swedd', value: 12, cohort: 'swedd', note: 'SWEDD tapers as standalone enrollment closes; legacy subjects complete follow-up.' },
-  { source: 's2-gen', target: 's3-gen', value: 24, cohort: 'genetic', note: 'Genetic Cohort expands; AM12 (Jun 2017) updates Unaffected Genetic Cohort eligibility age.' },
-  { source: 's2-prod', target: 's3-prod', value: 24, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia arm matures across AM7–AM12.' },
+  { source: 's2-prod', target: 's3-gen', value: 10, cohort: 'genetic', note: 'AM6 (May 29, 2013) spins non-manifesting LRRK2 carriers out of Prodromal into the newly created Genetic Cohort (alongside manifest Genetic PD & SNCA/GBA carriers).' },
+  { source: 's2-prod', target: 's3-prod', value: 24, cohort: 'prodromal', note: 'From AM6 through AM12, Prodromal continues focused on hyposmia and/or RBD + DaTscan eligibility.' },
   { source: 's2-hc', target: 's3-hc', value: 24, cohort: 'hc', note: 'AM10 & AM12 extend Healthy Control follow-up through Sep 2020.' },
 
   // Stage 3 -> 4 (PPMI 1.0 -> PPMI 2.0 Protocol 002) — zero crossings!
