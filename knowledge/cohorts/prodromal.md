@@ -3,21 +3,30 @@ id: https://bridge-analytics-org.github.io/ppmi-kb/cohorts/prodromal
 type: Cohort
 title: Prodromal Parkinson's Disease Cohort
 description: >-
-  Participants exhibiting early clinical or non-motor risk factors (isolated
-  REM sleep behavior disorder, severe hyposmia, or autonomic dysfunction)
-  prior to the onset of overt motor Parkinson's disease.
+  Participants without a clinical diagnosis of PD who carry validated non-motor,
+  genetic, imaging, or biologic risk markers (hyposmia/UPSIT, RBD, pathogenic
+  variants, DaTscan deficit, or α-synuclein SAA positivity) prior to motor PD.
 appliesToStudy:
   - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
-target_enrollment: 1000
+target_enrollment: 2000
 status: stable
 ---
 
 # Prodromal Parkinson's Disease Cohort
 
-The **Prodromal Cohort** tracks individuals who do not meet clinical criteria for motor Parkinson's disease but present with validated non-motor markers predictive of alpha-synucleinopathy.
+The **Prodromal Cohort** tracks individuals who do not meet clinical criteria for motor Parkinson's disease (or dementia) but present with validated clinical, genetic, imaging, or biologic risk markers predictive of alpha-synucleinopathy and phenoconversion.
 
-## Phenotypes & Enrichment
+## Evolution of Eligibility Criteria Across Protocol Amendments
 
-- **Polysomnography-Confirmed RBD**: Idiopathic REM Sleep Behavior Disorder confirmed via overnight clinical polysomnography.
-- **Hyposmia**: University of Pennsylvania Smell Identification Test (UPSIT) score below the 10th percentile for age and sex.
-- **DaTscan Stratification**: Monitored for progressive striatal dopaminergic decline and clinical phenoconversion to manifest PD or dementia with Lewy bodies (DLB).
+| Protocol Era | Key Eligibility Criteria | Gating Biomarker |
+| :--- | :--- | :--- |
+| **[PPMI 1.0 AM5](../amendments/ppmi1-amendment-05.md)** (Nov 27, 2012) | Launched Prodromal enrolling **hyposmia, RBD, and/or *LRRK2* mutation** carriers (Section 4.2.7, p. 10). | Screening DaTscan (Imaging Core) |
+| **[PPMI 1.0 AM6](../amendments/ppmi1-amendment-06.md) → [AM12](../amendments/ppmi1-amendment-12.md)** (May 2013 – Jun 2017) | Spun unaffected genetic carriers out into the dedicated [Genetic Cohort](./genetic.md); narrowed Prodromal specifically to **hyposmia and/or RBD** (p. 12). | Screening DaTscan (Imaging Core) |
+| **[PPMI 2.0 Original](../protocols/ppmi-clinical-protocol.md)** (Apr 8, 2020) | Re-unified non-manifesting genetic carriers (*LRRK2*, *GBA*, *SNCA*, *Parkin*, *PINK1*) alongside hyposmia & RBD via the [PPMI Online](../studies/ppmi-online.md) → [PPMI Remote](../studies/ppmi-remote.md) screening funnel; age **≥60** (≥30 for *SNCA*/rare variants; Section 7.5.1, pp. 16–17). | Screening DaTscan (~75% DAT deficit; ~25% without deficit selected from reduced-normal DAT or high-risk RBD/genetic) |
+| **[PPMI 002 AM4 v3.0](../amendments/ppmi2-amendment-04.md)** (Jul 23, 2024) | Shifted to biologic staging (NSD-ISS): centrally determined **UPSIT** olfaction eligibility; lowered general age floor to **≥40** (≥30 for *SNCA*/rare variants); excludes PD meds within 60 days except low-dose RLS therapy (Section 7.8.1, pp. 15–16). | **α-Synuclein SAA status** (CSF, blood, skin, or other validated measure) |
+
+## Phenotypes & Downstream Substudies
+
+- **Hyposmia (UPSIT)**: Centrally determined University of Pennsylvania Smell Identification Test eligibility, increasingly recruited remotely via [PPMI Remote](../studies/ppmi-remote.md).
+- **REM Sleep Behavior Disorder (RBD)**: Polysomnography-confirmed idiopathic RBD tracked for dopaminergic decline and phenoconversion.
+- **Biologic & Interventional Bridge**: Prodromal participants serve as the primary feeder into specialized PET imaging substudies (e.g., [AV-133 Prodromal Imaging](../substudies/av133-prodromal-imaging.md), [Dual PET AV-133 Prodromal](../substudies/dual-pet-av133-prodromal.md)) and the [Path to Prevention (P2P 013)](../studies/path-to-prevention.md) platform trial.

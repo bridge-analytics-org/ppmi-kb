@@ -3,9 +3,9 @@ id: https://bridge-analytics-org.github.io/ppmi-kb/cohorts/de-novo-pd
 type: Cohort
 title: De Novo Parkinson's Disease Cohort
 description: >-
-  Early-stage, untreated participants with idiopathic Parkinson's disease,
-  enrolled within two years of diagnosis and confirmed to exhibit dopamine
-  transporter deficit on screening DaTscan.
+  Early-stage, untreated participants with idiopathic/sporadic Parkinson's
+  disease enrolled within 2 years of diagnosis, not expected to require PD
+  medication for at least 6 months, with confirmed DaTscan deficit.
 appliesToStudy:
   - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
 target_enrollment: 500
@@ -14,11 +14,20 @@ status: stable
 
 # De Novo Parkinson's Disease Cohort
 
-The **De Novo Parkinson's Disease Cohort** constitutes the primary early-stage disease population in PPMI. Participants are enrolled prior to the initiation of any dopaminergic therapy (levodopa, dopamine agonists, or MAO-B inhibitors).
+The **De Novo (Sporadic) Parkinson's Disease Cohort** constitutes the foundational early-stage disease population in PPMI. From the original 2010 protocol through PPMI 2.0 Amendment 4, sporadic PD enrollment has consistently required **both** recent diagnosis (≤2 years) **and** untreated (*de novo*) status at Baseline.
 
-## Key Criteria
+## Primary-Source Eligibility Criteria
 
-- **Diagnosis**: Recent clinical diagnosis of PD (within 2 years of baseline).
-- **Treatment Status**: Levodopa and dopamine-agonist naive at study entry.
-- **Dopaminergic Deficit**: Documented asymmetric striatal dopamine transporter binding deficit on visual read and quantitative SBR of baseline DaTscan.
-- **Stage**: Hoehn & Yahr Stage I or II.
+### PPMI 1.0 Original Protocol (Study 001, Apr 20, 2010 — Section 4.2.1–4.2.2, p. 19)
+- **Diagnosis Duration**: Clinical diagnosis of Parkinson's disease for **2 years or less** at Screening (4.2.1.2).
+- **Motor Signs**: At least two of resting tremor, bradykinesia, or rigidity (must include resting tremor or bradykinesia), OR asymmetric resting tremor or asymmetric bradykinesia (4.2.1.1).
+- **Disease Stage & Age**: Hoehn & Yahr stage **I or II** (4.2.1.3); age **≥30 years** at time of PD diagnosis (4.2.1.5).
+- **Untreated (*De Novo*) Requirement**:
+  - Not expected to require PD medication within at least **6 months** from Baseline (4.2.1.4).
+  - **Excluded** if currently taking levodopa, dopamine agonists, MAO-B inhibitors, amantadine, or other PD medication (4.2.2.2).
+  - **Excluded** if having taken any of those medications within **60 days** of Baseline (4.2.2.3), or having taken levodopa/dopamine agonists for more than **60 days total** prior to Baseline (4.2.2.4).
+- **Dopaminergic Deficit**: Confirmation from Imaging Core that screening DaTscan is consistent with dopamine transporter deficit (4.2.1.6).
+
+### Continuity into PPMI 2.0 (Protocol 002, AM4 v3.0, Jul 23, 2024 — p. 14)
+- **PD Sporadic** retains the strict **≤2 years since diagnosis**, **not expected to require PD medication within 6 months**, and **untreated** requirements (with a narrow medical-monitor exception for low-dose restless legs syndrome treatment).
+- In contrast, **Genetic PD**, **PD Normosmic**, and **PD Normosmic LRRK2** arms in PPMI 1.0 AM6+ and PPMI 2.0 allow treated PD participants diagnosed **≤7 years** prior to Screening (see [Genetic Cohort](./genetic.md)).
