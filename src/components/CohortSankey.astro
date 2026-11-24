@@ -139,17 +139,18 @@ const NODES: SNode[] = [
   },
   {
     id: 's2-gen', stage: 2, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'GCC added (AM6)', value: 24,
-    detail: 'AM6 (May 29, 2013) added the PPMI Genetics Coordination Core, integrating manifesting (≤7 yr PD, treated allowed) and non-manifesting LRRK2, GBA, and SNCA mutation carriers.',
+    detail: 'AM6 (May 29, 2013) added the PPMI Genetics Coordination Core and spun unaffected LRRK2 carriers out of Prodromal into a dedicated Genetic Cohort (manifest PD ≤7 yr, treated allowed; unaffected LRRK2/SNCA/GBA carriers).',
     links: [
       { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
       { label: 'Genetic Cohort', href: href('cohorts/genetic') },
     ],
   },
   {
-    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Olfactory & RBD (AM5)', value: 24,
-    detail: 'AM5 (Nov 27, 2012) established the PPMI Olfactory and RBD Cores, launching longitudinal enrollment of at-risk prodromal participants (hyposmia & REM sleep behavior disorder).',
+    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Hyposmia & RBD', value: 24,
+    detail: 'AM5 (Nov 27, 2012) launched Prodromal with hyposmia, RBD, and/or LRRK2 + DaTscan; six months later AM6 (May 29, 2013) moved unaffected genetic carriers to the Genetic Cohort and focused Prodromal on hyposmia and/or RBD + DaTscan.',
     links: [
       { label: 'PPMI 1.0 AM5', href: href('amendments/ppmi1-amendment-05') },
+      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
       { label: 'Prodromal Cohort', href: href('cohorts/prodromal') },
     ],
   },
@@ -252,10 +253,11 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's6-prod', stage: 6, cohort: 'prodromal', label: 'Prodromal + P2P', sublabel: 'Yr 0–5, 6+, OOC, P2P', value: 36,
-    detail: 'AM4 v3.0 + Clarifications updated Prodromal Year 0–5, Year 6+, and OOC SOAs while serving as the clinical feeder for the Path to Prevention (P2P 013) platform trial.',
+    id: 's6-prod', stage: 6, cohort: 'prodromal', label: 'Prodromal + P2P', sublabel: 'UPSIT + SAA, OOC, P2P', value: 36,
+    detail: 'AM4 v3.0 (Jul 23, 2024) shifted Prodromal eligibility to centrally determined UPSIT olfaction + α-synuclein SAA status (age ≥40; ≥30 for SNCA/rare variants), added OOC SOA, and feeds into Path to Prevention (P2P 013).',
     links: [
       { label: 'PPMI 002 AM4', href: href('amendments/ppmi2-amendment-04') },
+      { label: 'Prodromal Cohort', href: href('cohorts/prodromal') },
       { label: 'Path to Prevention (P2P)', href: href('studies/path-to-prevention') },
     ],
   },
