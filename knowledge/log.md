@@ -1,5 +1,11 @@
 # Knowledge Base Changelog
 
+## 2026-11-24
+
+- Modeled full primary-source content from **Operations Manuals & Specimen Processing Maps** (live + archive) and **Data & Biospecimen Use Agreements & Policies** (live + 11 archived revisions).
+- Added dedicated concepts for [PPMI Biospecimen Processing Maps Manual](./documents/specimen-processing-maps.md) (with all 16 specimen-specific processing maps), [PPMI Data Use Agreement](./documents/data-use-agreement.md) (v5.0 Apr 2026 including Clause 3 AI tool restrictions), [PPMI Biospecimen Use Agreement](./documents/biospecimen-use-agreement.md), [PPMI Cell Line Use Agreement](./documents/cell-lines-use-agreement.md), and [PPMI Publication Policy](./documents/publication-policy.md).
+- Enriched [PPMI Clinical Study Operations Manual](./documents/manual-of-operations.md) (v10.0 Feb 24, 2026 Summary of Changes), [PPMI Biologics Manual](./documents/biologics-manual.md) (Feb & Aug 2026 Log of Changes), and [MRI](./documents/mri-imaging-manual.md) / [SPECT](./documents/spect-imaging-manual.md) Procedure Manuals (Final v1.0 Jan 22, 2025).
+
 ## 2026-11-23
 
 - Pulled 279 primary source documents (170.71 MB) from `ppmi-info.org` across Research Documents & SOPs, Other PPMI Program Protocols, Sub-Studies, Path to Prevention, and the Archive (including the 3 dynamic JSON table feeds).
