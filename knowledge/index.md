@@ -101,12 +101,17 @@ Every concept in `knowledge/` is authored as human-readable Markdown with typed 
 
 ## Governance & Operational Documents
 
-* [PPMI 002 Schedules of Activities (SOA)](./documents/schedule-of-activities.md) — SOA (AM4 (Sep–Nov 2024))
-* [PPMI Clinical Study Operations Manual](./documents/manual-of-operations.md) — MOP (v10.0)
-* [PPMI Biologics Manual](./documents/biologics-manual.md) — Biospecimen SOP (Aug 2026)
-* [PPMI PathCore Operations Manual](./documents/pathology-manual.md) — Pathology SOP (2022-12-12)
-* [PPMI Genetics Operations Manual](./documents/genetics-manual.md) — Genetics SOP (2022-03-18)
-* [PPMI Cell Lines MOP & Biospecimen Processing Maps](./documents/cell-lines-mop.md) — Biospecimen SOP (v1.0)
-* [PPMI 002 MRI Imaging Manual](./documents/mri-imaging-manual.md) — Imaging SOP (v1.0 (Jan 2025))
-* [PPMI 002/004 SPECT Imaging Manual](./documents/spect-imaging-manual.md) — Imaging SOP (v1.0 (Jan 2025))
-* [PPMI Data, Biospecimen & Publication Policies](./documents/use-agreements-and-policies.md) — Governance Policy (Current)
+* [PPMI 002 Schedules of Activities (SOA)](./documents/schedule-of-activities.md) — SOA (AM4, Sep–Nov 2024)
+* [PPMI Clinical Study Operations Manual](./documents/manual-of-operations.md) — MOP (v10.0, Feb 24, 2026)
+* [PPMI Biologics Manual](./documents/biologics-manual.md) — Biospecimen SOP (August 2026)
+* [PPMI Biospecimen Processing Maps Manual](./documents/specimen-processing-maps.md) — Biospecimen SOP (v1.0 + 16 archived specimen maps)
+* [PPMI PathCore Operations Manual](./documents/pathology-manual.md) — Pathology SOP (Dec 12, 2022)
+* [PPMI Genetics Operations Manual](./documents/genetics-manual.md) — Genetics SOP (Mar 18, 2022)
+* [PPMI Cell Lines MOP & Biospecimen Processing Maps](./documents/cell-lines-mop.md) — Biospecimen SOP (Current + Archive)
+* [PPMI 002 MRI Imaging Procedure Manual](./documents/mri-imaging-manual.md) — Imaging SOP (Final v1.0, Jan 22, 2025)
+* [PPMI 002/004 SPECT Imaging Procedure Manual](./documents/spect-imaging-manual.md) — Imaging SOP (Final v1.0, Jan 22, 2025)
+* [PPMI Data, Biospecimen & Publication Policies (Overview)](./documents/use-agreements-and-policies.md) — Governance Policy Suite
+* [PPMI Data Use Agreement](./documents/data-use-agreement.md) — Governance Policy (Version 5.0, Apr 2026 — includes AI tool restrictions)
+* [PPMI Biospecimen Use Agreement](./documents/biospecimen-use-agreement.md) — Governance Policy (Revised Sep 2020 + 2010–2019 archives)
+* [PPMI Cell Line Use Agreement](./documents/cell-lines-use-agreement.md) — Governance Policy (Sep 2020 + 2016–2018 archives)
+* [PPMI Publication Policy](./documents/publication-policy.md) — Governance Policy (Sep 2024 + 2017–2019 archives)
