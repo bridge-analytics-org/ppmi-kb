@@ -53,12 +53,13 @@ const STAGES = [
   },
 ];
 
-const COHORT_COLORS: Record<string, { color: string; label: string }> = {
-  pd: { color: '#04545e', label: 'De Novo / PD' },
-  hc: { color: '#20b1a8', label: 'Healthy Control' },
-  swedd: { color: '#da7908', label: 'SWEDD' },
-  prodromal: { color: '#f7931e', label: 'Prodromal / At-Risk' },
-  genetic: { color: '#0e69be', label: 'Genetic (LRRK2/GBA/SNCA)' },
+// High-contrast PPMI brand colors paired with white text inside node blocks
+const COHORT_COLORS: Record<string, { color: string; ribbon: string; label: string }> = {
+  pd: { color: '#04545e', ribbon: '#04545e', label: 'De Novo / PD' },
+  hc: { color: '#16847d', ribbon: '#20b1a8', label: 'Healthy Control' },
+  swedd: { color: '#b56200', ribbon: '#da7908', label: 'SWEDD' },
+  prodromal: { color: '#d47400', ribbon: '#f7931e', label: 'Prodromal / At-Risk' },
+  genetic: { color: '#0e69be', ribbon: '#0e69be', label: 'Genetic (LRRK2/GBA/SNCA)' },
 };
 
 interface SNode {
@@ -80,11 +81,13 @@ interface SLink {
   note: string;
 }
 
+// Ordered top-to-bottom within each stage to eliminate ribbon crossings:
+// De Novo PD -> SWEDD -> Genetic -> Prodromal -> Healthy Control
 const NODES: SNode[] = [
   // Stage 0: PPMI 1.0 Original (Apr 2010)
   {
-    id: 's0-pd', stage: 0, cohort: 'pd', label: 'De Novo PD', sublabel: 'Untreated early PD', value: 36,
-    detail: 'PPMI 1.0 Original (Apr 20, 2010) launched enrollment for newly diagnosed, untreated PD participants with confirmed dopaminergic deficit on DaTscan SPECT.',
+    id: 's0-pd', stage: 0, cohort: 'pd', label: 'De Novo PD', sublabel: '≤2 yr, untreated', value: 36,
+    detail: 'PPMI 1.0 Original (Apr 20, 2010) launched enrollment for newly diagnosed (≤2 years), untreated PD participants with confirmed dopaminergic deficit on DaTscan SPECT.',
     links: [
       { label: 'PPMI 1.0 Protocol', href: href('protocols/ppmi-1-0-clinical-protocol') },
       { label: 'De Novo PD Cohort', href: href('cohorts/de-novo-pd') },
@@ -100,7 +103,7 @@ const NODES: SNode[] = [
 
   // Stage 1: AM1–AM3 (2010–2011)
   {
-    id: 's1-pd', stage: 1, cohort: 'pd', label: 'De Novo PD', sublabel: 'Whole blood + DaTscan', value: 30,
+    id: 's1-pd', stage: 1, cohort: 'pd', label: 'De Novo PD', sublabel: 'Whole blood + AM2', value: 30,
     detail: 'AM1 (Sep 2010) added whole blood sampling & Certificate of Confidentiality; AM2 (May 2011) clarified PD inclusion/exclusion criteria.',
     links: [
       { label: 'PPMI 1.0 AM1', href: href('amendments/ppmi1-amendment-01') },
@@ -108,7 +111,7 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's1-swedd', stage: 1, cohort: 'swedd', label: 'SWEDD', sublabel: 'Added in AM3', value: 10,
+    id: 's1-swedd', stage: 1, cohort: 'swedd', label: 'SWEDD', sublabel: 'Added in AM3', value: 12,
     detail: 'AM3 (Jul 15, 2011) added a dedicated Schedule of Activities for SWEDD participants (clinically suspected PD with Scans Without Evidence of Dopaminergic Deficit).',
     links: [
       { label: 'PPMI 1.0 AM3', href: href('amendments/ppmi1-amendment-03') },
@@ -130,24 +133,24 @@ const NODES: SNode[] = [
     links: [{ label: 'De Novo PD Cohort', href: href('cohorts/de-novo-pd') }],
   },
   {
-    id: 's2-swedd', stage: 2, cohort: 'swedd', label: 'SWEDD', sublabel: 'Comparative arm', value: 10,
+    id: 's2-swedd', stage: 2, cohort: 'swedd', label: 'SWEDD', sublabel: 'Comparative arm', value: 12,
     detail: 'SWEDD participants continued comparative clinical and imaging follow-up.',
     links: [{ label: 'SWEDD Cohort', href: href('cohorts/swedd') }],
   },
   {
-    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Olfactory & RBD (AM5)', value: 22,
+    id: 's2-gen', stage: 2, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'GCC added (AM6)', value: 24,
+    detail: 'AM6 (May 29, 2013) added the PPMI Genetics Coordination Core, integrating manifesting (≤7 yr PD, treated allowed) and non-manifesting LRRK2, GBA, and SNCA mutation carriers.',
+    links: [
+      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
+      { label: 'Genetic Cohort', href: href('cohorts/genetic') },
+    ],
+  },
+  {
+    id: 's2-prod', stage: 2, cohort: 'prodromal', label: 'Prodromal', sublabel: 'Olfactory & RBD (AM5)', value: 24,
     detail: 'AM5 (Nov 27, 2012) established the PPMI Olfactory and RBD Cores, launching longitudinal enrollment of at-risk prodromal participants (hyposmia & REM sleep behavior disorder).',
     links: [
       { label: 'PPMI 1.0 AM5', href: href('amendments/ppmi1-amendment-05') },
       { label: 'Prodromal Cohort', href: href('cohorts/prodromal') },
-    ],
-  },
-  {
-    id: 's2-gen', stage: 2, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'GCC added (AM6)', value: 22,
-    detail: 'AM6 (May 29, 2013) added the PPMI Genetics Coordination Core, integrating manifesting and non-manifesting LRRK2, GBA, and SNCA mutation carriers.',
-    links: [
-      { label: 'PPMI 1.0 AM6', href: href('amendments/ppmi1-amendment-06') },
-      { label: 'Genetic Cohort', href: href('cohorts/genetic') },
     ],
   },
   {
@@ -167,22 +170,22 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's3-swedd', stage: 3, cohort: 'swedd', label: 'SWEDD (Legacy)', sublabel: 'Enrollment closed', value: 6,
+    id: 's3-swedd', stage: 3, cohort: 'swedd', label: 'SWEDD (Legacy)', sublabel: 'Enrollment closed', value: 12,
     detail: 'SWEDD closed to new enrollment in late PPMI 1.0; remaining participants completed longitudinal follow-up before PPMI 2.0 transition.',
     links: [{ label: 'SWEDD Cohort', href: href('cohorts/swedd') }],
   },
   {
-    id: 's3-prod', stage: 3, cohort: 'prodromal', label: 'Prodromal', sublabel: 'RBD & hyposmia', value: 22,
-    detail: 'Prodromal RBD and hyposmia cohorts continued longitudinal biomarker and imaging tracking through 2020.',
-    links: [{ label: 'Prodromal Cohort', href: href('cohorts/prodromal') }],
-  },
-  {
-    id: 's3-gen', stage: 3, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'Age criteria (AM12)', value: 22,
+    id: 's3-gen', stage: 3, cohort: 'genetic', label: 'Genetic Cohort', sublabel: 'Age criteria (AM12)', value: 24,
     detail: 'AM12 (Jun 1, 2017) updated eligibility age criteria for the Unaffected Genetic Cohort and extended follow-up through 2020.',
     links: [
       { label: 'PPMI 1.0 AM12', href: href('amendments/ppmi1-amendment-12') },
       { label: 'Genetic Cohort', href: href('cohorts/genetic') },
     ],
+  },
+  {
+    id: 's3-prod', stage: 3, cohort: 'prodromal', label: 'Prodromal', sublabel: 'RBD & hyposmia', value: 24,
+    detail: 'Prodromal RBD and hyposmia cohorts continued longitudinal biomarker and imaging tracking through 2020.',
+    links: [{ label: 'Prodromal Cohort', href: href('cohorts/prodromal') }],
   },
   {
     id: 's3-hc', stage: 3, cohort: 'hc', label: 'Healthy Control', sublabel: 'Extended to 2020', value: 24,
@@ -201,7 +204,7 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's4-prod', stage: 4, cohort: 'prodromal', label: 'Prodromal (002)', sublabel: 'At-Risk + Non-Manif. Gen', value: 40,
+    id: 's4-prod', stage: 4, cohort: 'prodromal', label: 'Prodromal (002)', sublabel: 'At-Risk + Non-Manif.', value: 36,
     detail: 'PPMI 2.0 merged Prodromal (RBD/hyposmia) and non-manifesting Genetic carriers into an expanded Prodromal/At-Risk arm fed by PPMI Online & PPMI Remote screening.',
     links: [
       { label: 'PPMI Remote', href: href('studies/ppmi-remote') },
@@ -209,7 +212,7 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's4-hc', stage: 4, cohort: 'hc', label: 'Healthy Control (002)', sublabel: 'Expanded controls', value: 24,
+    id: 's4-hc', stage: 4, cohort: 'hc', label: 'Healthy Control', sublabel: 'Expanded controls', value: 24,
     detail: 'Healthy Controls transitioned into PPMI 2.0 Protocol 002 with expanded recruitment and harmonized deep phenotyping.',
     links: [{ label: 'Healthy Control Cohort', href: href('cohorts/healthy-control') }],
   },
@@ -223,7 +226,7 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's5-prod', stage: 5, cohort: 'prodromal', label: 'Prodromal (Yr 0–5 / 6+)', sublabel: 'Stratified SOAs', value: 40,
+    id: 's5-prod', stage: 5, cohort: 'prodromal', label: 'Prodromal (0–5/6+)', sublabel: 'Stratified SOAs', value: 36,
     detail: 'AM3.2 introduced separate Prodromal Year 0–5 and Year 6+ SOAs to support long-term phenoconversion tracking and imaging substudies (AV-133, DPA-714).',
     links: [
       { label: 'PPMI 002 AM3.2', href: href('amendments/ppmi2-amendment-03-2') },
@@ -240,7 +243,7 @@ const NODES: SNode[] = [
 
   // Stage 6: PPMI 002 AM4 v3.0 + Clarifications (Jul 2024 – Dec 2025)
   {
-    id: 's6-pd', stage: 6, cohort: 'pd', label: 'PD (AM4 + OOC)', sublabel: 'Yr 0–5, 6+ & OOC SOA', value: 42,
+    id: 's6-pd', stage: 6, cohort: 'pd', label: 'PD (AM4 + OOC)', sublabel: 'Yr 0–5, 6+ & OOC', value: 42,
     detail: 'AM4 v3.0 (Jul 23, 2024) + Clarification Letters (Dec 23, 2025) updated PD Year 0–5, Year 6+, and Out-of-Clinic (OOC) SOAs alongside 2025–2026 CRF packets.',
     links: [
       { label: 'PPMI 002 AM4', href: href('amendments/ppmi2-amendment-04') },
@@ -249,7 +252,7 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's6-prod', stage: 6, cohort: 'prodromal', label: 'Prodromal (AM4 + P2P)', sublabel: 'Yr 0–5, 6+, OOC & P2P', value: 40,
+    id: 's6-prod', stage: 6, cohort: 'prodromal', label: 'Prodromal + P2P', sublabel: 'Yr 0–5, 6+, OOC, P2P', value: 36,
     detail: 'AM4 v3.0 + Clarifications updated Prodromal Year 0–5, Year 6+, and OOC SOAs while serving as the clinical feeder for the Path to Prevention (P2P 013) platform trial.',
     links: [
       { label: 'PPMI 002 AM4', href: href('amendments/ppmi2-amendment-04') },
@@ -257,7 +260,7 @@ const NODES: SNode[] = [
     ],
   },
   {
-    id: 's6-hc', stage: 6, cohort: 'hc', label: 'HC (AM4 + OOC)', sublabel: 'Yr 0–5, 6+ & OOC SOA', value: 24,
+    id: 's6-hc', stage: 6, cohort: 'hc', label: 'HC (AM4 + OOC)', sublabel: 'Yr 0–5, 6+ & OOC', value: 24,
     detail: 'AM4 v3.0 + Clarifications updated Healthy Control Year 0–5, Year 6+, and Out-of-Clinic (OOC) Schedules of Activities.',
     links: [
       { label: 'AM4 Schedules of Activities', href: href('documents/schedule-of-activities') },
@@ -273,108 +276,131 @@ const LINKS: SLink[] = [
 
   // Stage 1 -> 2
   { source: 's1-pd', target: 's2-pd', value: 30, cohort: 'pd', note: 'De Novo PD continues longitudinal visits through AM5–AM6.' },
-  { source: 's1-swedd', target: 's2-swedd', value: 10, cohort: 'swedd', note: 'SWEDD continues as comparative dopaminergic-intact cohort.' },
+  { source: 's1-swedd', target: 's2-swedd', value: 12, cohort: 'swedd', note: 'SWEDD continues as comparative dopaminergic-intact cohort.' },
   { source: 's1-hc', target: 's2-hc', value: 24, cohort: 'hc', note: 'Healthy Controls continue as longitudinal reference arm.' },
 
   // Stage 2 -> 3
   { source: 's2-pd', target: 's3-pd', value: 30, cohort: 'pd', note: 'AM10 extends PD longitudinal follow-up; AM11 adds PBMC; AM12 extends trial through Sep 2020.' },
-  { source: 's2-swedd', target: 's3-swedd', value: 6, cohort: 'swedd', note: 'SWEDD tapers as standalone enrollment closes; legacy subjects complete follow-up.' },
-  { source: 's2-prod', target: 's3-prod', value: 22, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia arm matures across AM7–AM12.' },
-  { source: 's2-gen', target: 's3-gen', value: 22, cohort: 'genetic', note: 'Genetic Cohort expands; AM12 (Jun 2017) updates Unaffected Genetic Cohort eligibility age.' },
+  { source: 's2-swedd', target: 's3-swedd', value: 12, cohort: 'swedd', note: 'SWEDD tapers as standalone enrollment closes; legacy subjects complete follow-up.' },
+  { source: 's2-gen', target: 's3-gen', value: 24, cohort: 'genetic', note: 'Genetic Cohort expands; AM12 (Jun 2017) updates Unaffected Genetic Cohort eligibility age.' },
+  { source: 's2-prod', target: 's3-prod', value: 24, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia arm matures across AM7–AM12.' },
   { source: 's2-hc', target: 's3-hc', value: 24, cohort: 'hc', note: 'AM10 & AM12 extend Healthy Control follow-up through Sep 2020.' },
 
-  // Stage 3 -> 4 (PPMI 1.0 -> PPMI 2.0 Protocol 002)
+  // Stage 3 -> 4 (PPMI 1.0 -> PPMI 2.0 Protocol 002) — zero crossings!
   { source: 's3-pd', target: 's4-pd', value: 30, cohort: 'pd', note: 'Continuing De Novo PD transitions into PPMI 2.0 Protocol 002 PD arm.' },
-  { source: 's3-gen', target: 's4-pd', value: 10, cohort: 'genetic', note: 'Manifesting Genetic PD carriers (LRRK2/GBA/SNCA) integrate into the PPMI 2.0 PD Cohort.' },
+  { source: 's3-gen', target: 's4-pd', value: 12, cohort: 'genetic', note: 'Manifesting Genetic PD carriers (LRRK2/GBA/SNCA) integrate into the PPMI 2.0 PD Cohort.' },
   { source: 's3-gen', target: 's4-prod', value: 12, cohort: 'genetic', note: 'Non-manifesting Genetic carriers integrate into the PPMI 2.0 Prodromal / At-Risk Cohort.' },
-  { source: 's3-prod', target: 's4-prod', value: 22, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia participants transition into PPMI 2.0 expanded Prodromal arm (augmented by PPMI Remote & Online).' },
+  { source: 's3-prod', target: 's4-prod', value: 24, cohort: 'prodromal', note: 'Prodromal RBD & hyposmia participants transition into PPMI 2.0 expanded Prodromal arm (augmented by PPMI Remote & Online).' },
   { source: 's3-hc', target: 's4-hc', value: 24, cohort: 'hc', note: 'Healthy Controls transition into PPMI 2.0 Protocol 002.' },
 
   // Stage 4 -> 5 (PPMI 2.0 -> AM3.2)
   { source: 's4-pd', target: 's5-pd', value: 42, cohort: 'pd', note: 'AM3.2 (Jan 2023) stratifies PD into Year 0–5 and Year 6+ Schedules of Activities.' },
-  { source: 's4-prod', target: 's5-prod', value: 40, cohort: 'prodromal', note: 'AM3.2 stratifies Prodromal into Year 0–5 and Year 6+ SOAs.' },
+  { source: 's4-prod', target: 's5-prod', value: 36, cohort: 'prodromal', note: 'AM3.2 stratifies Prodromal into Year 0–5 and Year 6+ SOAs.' },
   { source: 's4-hc', target: 's5-hc', value: 24, cohort: 'hc', note: 'AM3.2 stratifies Healthy Controls into Year 0–5 and Year 6+ SOAs.' },
 
   // Stage 5 -> 6 (AM3.2 -> AM4 + Clarifications)
   { source: 's5-pd', target: 's6-pd', value: 42, cohort: 'pd', note: 'AM4 v3.0 (Jul 2024) + Clarifications (Dec 2025) update PD Yr 0–5, Yr 6+, and add Out-of-Clinic (OOC) SOA.' },
-  { source: 's5-prod', target: 's6-prod', value: 40, cohort: 'prodromal', note: 'AM4 v3.0 + Clarifications update Prodromal SOAs, add OOC SOA, and bridge into Path to Prevention (P2P 013).' },
+  { source: 's5-prod', target: 's6-prod', value: 36, cohort: 'prodromal', note: 'AM4 v3.0 + Clarifications update Prodromal SOAs, add OOC SOA, and bridge into Path to Prevention (P2P 013).' },
   { source: 's5-hc', target: 's6-hc', value: 24, cohort: 'hc', note: 'AM4 v3.0 + Clarifications update Healthy Control Yr 0–5, Yr 6+, and OOC SOAs.' },
 ];
 
-// Deterministic Sankey layout calculation at build time
-const SVG_W = 1080;
-const SVG_H = 430;
-const PAD_X = 24;
-const PAD_TOP = 54;
-const PAD_BOTTOM = 22;
-const NODE_W = 18;
-const NODE_GAP = 16;
-
+// Deterministic Sankey layout with wide pill-block nodes so labels live cleanly
+// inside each node block and can never collide with adjacent columns or ribbons.
 const numStages = STAGES.length;
-const colSpacing = (SVG_W - PAD_X * 2 - NODE_W) / (numStages - 1);
+const PAD_X = 16;
+const PAD_TOP = 54;
+const PAD_BOTTOM = 18;
+const NODE_W = 136;
+const COL_GAP = 46;
+const NODE_GAP = 14;
+const MIN_NODE_H = 42;
+const SCALE = 2.6;
 
-// Compute max column total to set uniform vertical scale
-const stageTotals = STAGES.map((_, si) => {
+const SVG_W = PAD_X * 2 + numStages * NODE_W + (numStages - 1) * COL_GAP;
+
+// Compute exact column heights using MIN_NODE_H
+const colHeights = STAGES.map((_, si) => {
   const sn = NODES.filter((n) => n.stage === si);
-  return {
-    sumVal: sn.reduce((a, b) => a + b.value, 0),
-    count: sn.length,
-  };
+  const sumH = sn.reduce((acc, n) => acc + Math.max(MIN_NODE_H, n.value * SCALE), 0);
+  return sumH + Math.max(0, sn.length - 1) * NODE_GAP;
 });
-const usableH = SVG_H - PAD_TOP - PAD_BOTTOM;
-const maxScale = Math.min(
-  ...stageTotals.map((st) => (usableH - Math.max(0, st.count - 1) * NODE_GAP) / Math.max(1, st.sumVal))
-);
+const maxColH = Math.max(...colHeights);
+const SVG_H = Math.ceil(PAD_TOP + maxColH + PAD_BOTTOM);
 
 interface LaidNode extends SNode {
   x: number;
   y: number;
   h: number;
   color: string;
-  outOffset: number;
-  inOffset: number;
+  outSum: number;
+  inSum: number;
+  outCursor: number;
+  inCursor: number;
 }
 
 const nodeMap = new Map<string, LaidNode>();
 for (let si = 0; si < numStages; si++) {
   const sn = NODES.filter((n) => n.stage === si);
-  const totalH = sn.reduce((a, b) => a + b.value * maxScale, 0) + Math.max(0, sn.length - 1) * NODE_GAP;
-  let curY = PAD_TOP + (usableH - totalH) / 2;
-  const x = PAD_X + si * colSpacing;
+  const colH = colHeights[si];
+  let curY = PAD_TOP + (maxColH - colH) / 2;
+  const x = PAD_X + si * (NODE_W + COL_GAP);
   for (const n of sn) {
-    const h = Math.max(14, n.value * maxScale);
+    const h = Math.max(MIN_NODE_H, n.value * SCALE);
     nodeMap.set(n.id, {
       ...n,
       x,
       y: curY,
       h,
       color: COHORT_COLORS[n.cohort].color,
-      outOffset: 0,
-      inOffset: 0,
+      outSum: 0,
+      inSum: 0,
+      outCursor: 0,
+      inCursor: 0,
     });
     curY += h + NODE_GAP;
   }
 }
 
+for (const lk of LINKS) {
+  nodeMap.get(lk.source)!.outSum += lk.value;
+  nodeMap.get(lk.target)!.inSum += lk.value;
+}
+
 const laidNodes = Array.from(nodeMap.values());
+
+// Build true filled-polygon Sankey ribbons aligned flush with node heights
 const laidLinks = LINKS.map((lk, idx) => {
   const src = nodeMap.get(lk.source)!;
   const tgt = nodeMap.get(lk.target)!;
-  const thickness = Math.max(3, lk.value * maxScale);
-  const y0 = src.y + src.outOffset + thickness / 2;
-  const y1 = tgt.y + tgt.inOffset + thickness / 2;
-  src.outOffset += thickness;
-  tgt.inOffset += thickness;
+
+  const srcThick = src.h * (lk.value / Math.max(src.value, src.outSum));
+  const tgtThick = tgt.h * (lk.value / Math.max(tgt.value, tgt.inSum));
+
+  const y0Top = src.y + src.outCursor;
+  const y0Bot = y0Top + srcThick;
+  src.outCursor += srcThick;
+
+  const y1Top = tgt.y + tgt.inCursor;
+  const y1Bot = y1Top + tgtThick;
+  tgt.inCursor += tgtThick;
+
   const x0 = src.x + NODE_W;
   const x1 = tgt.x;
   const cx = (x0 + x1) / 2;
-  const d = `M ${x0.toFixed(1)} ${y0.toFixed(1)} C ${cx.toFixed(1)} ${y0.toFixed(1)}, ${cx.toFixed(1)} ${y1.toFixed(1)}, ${x1.toFixed(1)} ${y1.toFixed(1)}`;
+
+  const d = [
+    `M ${x0.toFixed(1)} ${y0Top.toFixed(1)}`,
+    `C ${cx.toFixed(1)} ${y0Top.toFixed(1)}, ${cx.toFixed(1)} ${y1Top.toFixed(1)}, ${x1.toFixed(1)} ${y1Top.toFixed(1)}`,
+    `L ${x1.toFixed(1)} ${y1Bot.toFixed(1)}`,
+    `C ${cx.toFixed(1)} ${y1Bot.toFixed(1)}, ${cx.toFixed(1)} ${y0Bot.toFixed(1)}, ${x0.toFixed(1)} ${y0Bot.toFixed(1)}`,
+    'Z',
+  ].join(' ');
+
   return {
     ...lk,
     idx,
     d,
-    thickness,
-    color: COHORT_COLORS[lk.cohort].color,
+    color: COHORT_COLORS[lk.cohort].ribbon,
     srcLabel: src.label,
     tgtLabel: tgt.label,
     srcStage: STAGES[src.stage].label,
@@ -422,7 +448,7 @@ const interactivePayload = JSON.stringify({
       <p class="sankey-subtitle">
         Follow how PPMI participant cohorts emerged, branched, merged, and stratified from
         <strong>PPMI 1.0 Original (2010)</strong> through <strong>PPMI 2.0 / Protocol 002 Amendment 4 + Clarification Letters (2025)</strong>.
-        Click any cohort filter, node, or flow ribbon to inspect protocol changes.
+        Click any cohort filter, stage block, or flow ribbon to inspect protocol changes.
       </p>
     </div>
     <div class="sankey-filters" role="group" aria-label="Filter by cohort">
@@ -445,28 +471,24 @@ const interactivePayload = JSON.stringify({
     >
       {/* Column stage headers */}
       {STAGES.map((st, si) => {
-        const cx = PAD_X + si * colSpacing + NODE_W / 2;
-        const anchor = si === 0 ? 'start' : si === numStages - 1 ? 'end' : 'middle';
-        const tx = si === 0 ? PAD_X : si === numStages - 1 ? SVG_W - PAD_X : cx;
+        const cx = PAD_X + si * (NODE_W + COL_GAP) + NODE_W / 2;
         return (
           <g class="sankey-stage">
             <line x1={cx} y1={PAD_TOP - 8} x2={cx} y2={SVG_H - PAD_BOTTOM + 4} class="sankey-guide" />
             <a href={st.href}>
-              <text x={tx} y="20" text-anchor={anchor} class="sankey-stage-title">{st.label}</text>
-              <text x={tx} y="35" text-anchor={anchor} class="sankey-stage-date">{st.date}</text>
+              <text x={cx} y="20" text-anchor="middle" class="sankey-stage-title">{st.label}</text>
+              <text x={cx} y="35" text-anchor="middle" class="sankey-stage-date">{st.date}</text>
             </a>
           </g>
         );
       })}
 
-      {/* Flow ribbons */}
+      {/* Filled Sankey flow ribbons */}
       <g class="sankey-links">
         {laidLinks.map((lk) => (
           <path
             d={lk.d}
-            stroke={lk.color}
-            stroke-width={lk.thickness}
-            fill="none"
+            fill={lk.color}
             class="sankey-link"
             data-flow-id={`f-${lk.idx}`}
             data-cohort={lk.cohort}
@@ -477,12 +499,10 @@ const interactivePayload = JSON.stringify({
         ))}
       </g>
 
-      {/* Nodes */}
+      {/* Wide rounded node blocks with centered high-contrast labels */}
       <g class="sankey-nodes">
         {laidNodes.map((n) => {
-          const isLast = n.stage === numStages - 1;
-          const labelX = isLast ? n.x - 7 : n.x + NODE_W + 7;
-          const anchor = isLast ? 'end' : 'start';
+          const cx = n.x + NODE_W / 2;
           const midY = n.y + n.h / 2;
           return (
             <g class="sankey-node" data-node-id={n.id} data-cohort={n.cohort} tabindex="0">
@@ -491,12 +511,12 @@ const interactivePayload = JSON.stringify({
                 y={n.y}
                 width={NODE_W}
                 height={n.h}
-                rx="4"
+                rx="8"
                 fill={n.color}
                 class="sankey-rect"
               />
-              <text x={labelX} y={midY - 3} text-anchor={anchor} class="sankey-node-label">{n.label}</text>
-              <text x={labelX} y={midY + 10} text-anchor={anchor} class="sankey-node-sub">{n.sublabel}</text>
+              <text x={cx} y={midY - 3} text-anchor="middle" class="sankey-node-label">{n.label}</text>
+              <text x={cx} y={midY + 11} text-anchor="middle" class="sankey-node-sub">{n.sublabel}</text>
               <title>{`${n.label} (${STAGES[n.stage].label}): ${n.detail}`}</title>
             </g>
           );
@@ -508,7 +528,7 @@ const interactivePayload = JSON.stringify({
   <div class="sankey-detail" id="sankey-detail" aria-live="polite">
     <div class="sankey-detail-bar" style="background:#04545e"></div>
     <div class="sankey-detail-body">
-      <strong class="sankey-detail-title">Select a cohort node or flow ribbon above</strong>
+      <strong class="sankey-detail-title">Select a cohort block or flow ribbon above</strong>
       <p class="sankey-detail-text">
         Hover or click any stage block or transition ribbon to see the exact protocol amendment, date, and cohort changes, or use the cohort filter buttons to trace a single arm from 2010 to 2025.
       </p>
@@ -634,9 +654,9 @@ const interactivePayload = JSON.stringify({
     border-color: var(--accent);
   }
   .sankey-pill.is-active {
-    background: var(--accent-ink);
+    background: #04545e;
     color: #fff;
-    border-color: var(--accent-ink);
+    border-color: #20b1a8;
   }
   .sankey-dot {
     width: .58rem;
@@ -650,7 +670,7 @@ const interactivePayload = JSON.stringify({
   }
   .sankey-svg {
     width: 100%;
-    min-width: 820px;
+    min-width: 960px;
     height: auto;
     display: block;
     font-family: var(--font);
@@ -669,23 +689,26 @@ const interactivePayload = JSON.stringify({
     fill: var(--muted);
     font-size: 10.5px;
   }
+  .sankey-stage a {
+    text-decoration: none;
+  }
   .sankey-stage a:hover .sankey-stage-title {
     fill: var(--accent-ink);
     text-decoration: underline;
   }
   .sankey-link {
-    stroke-opacity: 0.34;
+    fill-opacity: 0.34;
     cursor: pointer;
-    transition: stroke-opacity .18s;
+    transition: fill-opacity .18s;
   }
   .sankey-link:hover,
   .sankey-link:focus,
   .sankey-link.is-highlighted {
-    stroke-opacity: 0.72;
+    fill-opacity: 0.7;
     outline: none;
   }
   .sankey-link.is-dimmed {
-    stroke-opacity: 0.07;
+    fill-opacity: 0.07;
   }
   .sankey-node {
     cursor: pointer;
@@ -694,23 +717,27 @@ const interactivePayload = JSON.stringify({
   .sankey-node:focus {
     outline: none;
   }
+  .sankey-rect {
+    stroke: rgba(255, 255, 255, 0.22);
+    stroke-width: 1;
+  }
   .sankey-node:hover .sankey-rect,
   .sankey-node:focus .sankey-rect {
-    filter: brightness(1.1);
+    filter: brightness(1.08);
     stroke: var(--text);
-    stroke-width: 1.5;
+    stroke-width: 1.8;
   }
   .sankey-node.is-dimmed {
     opacity: 0.22;
   }
   .sankey-node-label {
-    fill: var(--text);
-    font-size: 11px;
-    font-weight: 600;
+    fill: #ffffff;
+    font-size: 11.5px;
+    font-weight: 700;
     pointer-events: none;
   }
   .sankey-node-sub {
-    fill: var(--muted);
+    fill: rgba(255, 255, 255, 0.88);
     font-size: 9.5px;
     pointer-events: none;
   }
