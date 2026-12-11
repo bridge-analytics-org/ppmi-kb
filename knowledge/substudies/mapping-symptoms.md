@@ -31,6 +31,6 @@ This study includes people with and without prodromal PD/DLB who are also partic
 
 - [020_Symptom Map_example](https://www.ppmi-info.org/sites/default/files/docs/020_Symptom%20Map_example.pdf)
 - [PPMI020_Mapping Symptoms_survey](https://www.ppmi-info.org/sites/default/files/docs/PPMI020_Mapping%20Symptoms_survey.docx)
-- [PPMI020_PPMI Mapping Symptoms Protocol v1.0_22Mar2024](https://www.ppmi-info.org/sites/default/files/docs/PPMI020_PPMI%20Mapping%20Symptoms%20Protocol%20v1.0_22Mar2024%20(1).pdf)
+- [PPMI020_PPMI Mapping Symptoms Protocol v1.0_22Mar2024](https://www.ppmi-info.org/sites/default/files/docs/PPMI020_PPMI%20Mapping%20Symptoms%20Protocol%20v1.0_22Mar2024%20%281%29.pdf)
 
 Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).

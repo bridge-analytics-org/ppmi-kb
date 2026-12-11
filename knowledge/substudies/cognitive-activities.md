@@ -29,9 +29,9 @@ This study will include people with and without PD who are also participating in
 
 ## Source Protocols, CRFs, and Surveys
 
-- [018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final](https://www.ppmi-info.org/sites/default/files/docs/018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final%20(4).docx)
-- [018_Questionnaire1_US_v1.0_11July2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/018_Questionnaire1_US_v1.0_11July2024_en_US%20(6).docx)
-- [018_Session Follow-up Survey_US_v4.0_en_US_12-Dec-2024_Final clean](https://www.ppmi-info.org/sites/default/files/docs/018_Session%20Follow-up%20Survey_US_v4.0_en_US_12-Dec-2024_Final%20clean%20(5).docx)
-- [Protocol_PPMI018_Cognitive Activities_v1.0_08March2024_Final](https://www.ppmi-info.org/sites/default/files/docs/Protocol_PPMI018_Cognitive%20Activities_v1.0_08March2024_Final%20(5).pdf)
+- [018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final](https://www.ppmi-info.org/sites/default/files/docs/018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final%20%284%29.docx)
+- [018_Questionnaire1_US_v1.0_11July2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/018_Questionnaire1_US_v1.0_11July2024_en_US%20%286%29.docx)
+- [018_Session Follow-up Survey_US_v4.0_en_US_12-Dec-2024_Final clean](https://www.ppmi-info.org/sites/default/files/docs/018_Session%20Follow-up%20Survey_US_v4.0_en_US_12-Dec-2024_Final%20clean%20%285%29.docx)
+- [Protocol_PPMI018_Cognitive Activities_v1.0_08March2024_Final](https://www.ppmi-info.org/sites/default/files/docs/Protocol_PPMI018_Cognitive%20Activities_v1.0_08March2024_Final%20%285%29.pdf)
 
 Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).

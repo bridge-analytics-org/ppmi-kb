@@ -23,10 +23,10 @@ Governs the [PPMI Online Study](../studies/ppmi-online.md) (`PPMI 026`), superse
 
 ## Current Source Documents
 
-- [PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)](https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20(4).pdf)
+- [PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)](https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf)
 - [PPMI Online Schedule of Activities v1 (Feb 7, 2025)](https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_SOA_V1_07Feb2025_en_US.xlsx)
 - [PPMI Online Participant Reported Outcomes (PROs) v6.0 (Apr 14, 2023)](https://www.ppmi-info.org/sites/default/files/docs/v6.0_IMPLEMENTED_PPMI%20Online%20PROs_14Apr2023.pdf)
-- [PPMI Online Assessments v3 Final (Jun 6, 2025)](https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_Assessments_V3_final_06Jun2025_en_US%20(1).docx)
+- [PPMI Online Assessments v3 Final (Jun 6, 2025)](https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_Assessments_V3_final_06Jun2025_en_US%20%281%29.docx)
 
 ## Archived Prior Versions
 

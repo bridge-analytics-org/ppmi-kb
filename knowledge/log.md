@@ -1,5 +1,12 @@
 # Knowledge Base Changelog
 
+## 2026-12-11
+
+- Audited all 75 Markdown files, 212 external URLs, and 56 source-backed concepts against local PDFs in `sources/ppmi-info/`:
+  - Percent-encoded unescaped parentheses (`%28`/`%29`) across 7 files so all 19 affected `ppmi-info.org` PDF/DOCX links render properly in Markdown/Astro and resolve with HTTP 200.
+  - Annotated 5 upstream-404 `022_*` links in [PPMI 022 Randomized Disclosure Assessment (RaD-PD)](./substudies/rad-pd-disclosure.md) (confirmed 404 on live `ppmi-info.org/study-design/sub-studies`).
+  - Corrected signed protocol cover-page dates on [PPMI 1.0 AM6](./amendments/ppmi1-amendment-06.md) (`2013-05-28`, SOC May 29, 2013), [PPMI 1.0 AM7](./amendments/ppmi1-amendment-07.md) (`2013-10-14`, SOC Oct 15, 2013 + cleaned truncated bullet), and [Cell Lines MOP & Processing Maps](./documents/cell-lines-mop.md) (`2021-10-21`).
+
 ## 2026-11-24
 
 - Modeled full primary-source content from **Operations Manuals & Specimen Processing Maps** (live + archive) and **Data & Biospecimen Use Agreements & Policies** (live + 11 archived revisions).

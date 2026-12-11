@@ -21,10 +21,12 @@ tags:
 
 ## Source Protocols, CRFs, and Surveys
 
-- [022_ConcernsForPDSurvey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_ConcernsForPDSurvey_V1_13June2024_en_US.docx)
-- [022_HealthBehaviorSurvey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_HealthBehaviorSurvey_V1_13June2024_en_US.docx)
-- [022_HIQ Survey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_HIQ%20Survey_V1_13June2024_en_US.docx)
-- [022_PerspectivesOnFutureSurvey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_PerspectivesOnFutureSurvey_V1_13June2024_en_US)
-- [022_Protocol_V1_17June2024_US](https://www.ppmi-info.org/sites/default/files/docs/022_Protocol_V1_17June2024_US.pdf)
+> **Note**: The five `022_*` document links published on the [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies) page currently return HTTP 404 upstream on `ppmi-info.org`; they are preserved below for provenance.
+
+- [022_ConcernsForPDSurvey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_ConcernsForPDSurvey_V1_13June2024_en_US.docx) *(upstream 404)*
+- [022_HealthBehaviorSurvey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_HealthBehaviorSurvey_V1_13June2024_en_US.docx) *(upstream 404)*
+- [022_HIQ Survey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_HIQ%20Survey_V1_13June2024_en_US.docx) *(upstream 404)*
+- [022_PerspectivesOnFutureSurvey_V1_13June2024_en_US](https://www.ppmi-info.org/sites/default/files/docs/022_PerspectivesOnFutureSurvey_V1_13June2024_en_US) *(upstream 404)*
+- [022_Protocol_V1_17June2024_US](https://www.ppmi-info.org/sites/default/files/docs/022_Protocol_V1_17June2024_US.pdf) *(upstream 404)*
 
 Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).
