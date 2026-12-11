@@ -31,3 +31,8 @@ PPMI Remote focuses on the remote collection of participant data and assessments
 ## Governing Protocol
 
 - [PPMI Remote Data Collection Protocol](../protocols/ppmi-remote-protocol.md)
+
+## Primary Sources
+
+- [PPMI Research Documents & SOPs (ppmi-info.org)](https://www.ppmi-info.org/study-design/research-documents-and-sops)
+- [PPMI Remote Data Collection Protocol](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Remote%20Data%20Collection%20Protocol%209.30.2025.docx)

@@ -1,8 +1,9 @@
 name: validate
 
 # The same gate as `just check`: validate the bundle against LOKF and
-# schema/baecur.yaml, then build the site. Keep the lokf pin in step with the
-# justfile, pages.yml and scripts/export-graph.mjs.
+# schema/ppmi.yaml, build the site, run unit + integrity tests, and check
+# external primary-source URLs. Keep the lokf pin in step with the justfile,
+# pages.yml and scripts/export-graph.mjs.
 on:
   push:
     branches: [main]
@@ -25,5 +26,7 @@ jobs:
       - run: npm ci
       - name: Build the site
         run: npm run build
-      - name: Run site tests
+      - name: Run site & KB integrity tests
         run: npm test
+      - name: Verify external primary-source URLs
+        run: node scripts/check-external-links.mjs

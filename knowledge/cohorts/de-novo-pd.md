@@ -31,3 +31,9 @@ The **De Novo (Sporadic) Parkinson's Disease Cohort** constitutes the foundation
 ### Continuity into PPMI 2.0 (Protocol 002, AM4 v3.0, Jul 23, 2024 — p. 14)
 - **PD Sporadic** retains the strict **≤2 years since diagnosis**, **not expected to require PD medication within 6 months**, and **untreated** requirements (with a narrow medical-monitor exception for low-dose restless legs syndrome treatment).
 - In contrast, **Genetic PD**, **PD Normosmic**, and **PD Normosmic LRRK2** arms in PPMI 1.0 AM6+ and PPMI 2.0 allow treated PD participants diagnosed **≤7 years** prior to Screening (see [Genetic Cohort](./genetic.md)).
+
+## Primary Sources
+
+- [PPMI Study Cohorts (ppmi-info.org)](https://www.ppmi-info.org/study-design/study-cohorts)
+- [PPMI 1.0 Original Clinical Protocol (Apr 20, 2010)](https://www.ppmi-info.org/sites/default/files/docs/archives/Original-Protocol.pdf)
+- [PPMI 2.0 (Protocol 002) Amendment 4 v3.0 (Jul 23, 2024)](https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf)

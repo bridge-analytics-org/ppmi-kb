@@ -30,3 +30,10 @@ The **Prodromal Cohort** tracks individuals who do not meet clinical criteria fo
 - **Hyposmia (UPSIT)**: Centrally determined University of Pennsylvania Smell Identification Test eligibility, increasingly recruited remotely via [PPMI Remote](../studies/ppmi-remote.md).
 - **REM Sleep Behavior Disorder (RBD)**: Polysomnography-confirmed idiopathic RBD tracked for dopaminergic decline and phenoconversion.
 - **Biologic & Interventional Bridge**: Prodromal participants serve as the primary feeder into specialized PET imaging substudies (e.g., [AV-133 Prodromal Imaging](../substudies/av133-prodromal-imaging.md), [Dual PET AV-133 Prodromal](../substudies/dual-pet-av133-prodromal.md)) and the [Path to Prevention (P2P 013)](../studies/path-to-prevention.md) platform trial.
+
+## Primary Sources
+
+- [PPMI Study Cohorts (ppmi-info.org)](https://www.ppmi-info.org/study-design/study-cohorts)
+- [PPMI 1.0 Protocol Amendment 5 (Nov 27, 2012 — Prodromal Launch)](https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-5.pdf)
+- [PPMI 1.0 Protocol Amendment 6 (May 28, 2013 — Hyposmia/RBD Focus)](https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-6.pdf)
+- [PPMI 2.0 (Protocol 002) Amendment 4 v3.0 (Jul 23, 2024 — UPSIT + SAA)](https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf)

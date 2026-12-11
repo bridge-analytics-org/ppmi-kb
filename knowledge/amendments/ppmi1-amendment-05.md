@@ -34,7 +34,7 @@ tags:
 - November 27, 2012; Version 6.0
 - PPMI Olfactory and RBD Cores added
 - Schedule of Activities
-- Tables for PD, Control and SWEDD updating according to protocol changes, for
+- Tables for PD, Control and SWEDD updating according to protocol changes, for clarification and for consistency in footnotes
 - clarification and for consistency in footnotes
 - Table for Prodromal cohort added
 
