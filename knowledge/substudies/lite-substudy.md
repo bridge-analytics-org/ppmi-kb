@@ -28,6 +28,6 @@ Approximately 1000 participants globally, with a goal of 200 participants in the
 
 ## Source Protocols, CRFs, and Surveys
 
-- [027_LITE Protocol_V2.0_26Aug2025_en_US](https://www.ppmi-info.org/sites/default/files/docs/027_LITE%20Protocol_V2.0_26Aug2025_en_US%20(1).pdf)
+- [027_LITE Protocol_V2.0_26Aug2025_en_US](https://www.ppmi-info.org/sites/default/files/docs/027_LITE%20Protocol_V2.0_26Aug2025_en_US%20%281%29.pdf)
 
 Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).

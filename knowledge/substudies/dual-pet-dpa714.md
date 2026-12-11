@@ -29,7 +29,7 @@ Participants previously enrolled in the PPMI 019 DPA-714 imaging study, includin
 
 ## Source Protocols, CRFs, and Surveys
 
-- [PPMI 034 Dual PET DPA-714 Study Protocol](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20034%20Dual%20PET%20DPA-714%20Study%20Protocol_v1.0_24Nov2025_Signed%20(1).pdf)
+- [PPMI 034 Dual PET DPA-714 Study Protocol](https://www.ppmi-info.org/sites/default/files/docs/PPMI%20034%20Dual%20PET%20DPA-714%20Study%20Protocol_v1.0_24Nov2025_Signed%20%281%29.pdf)
 - [Dual PET DPA 714 CRF Packet](https://www.ppmi-info.org/sites/default/files/docs/DualPETDPA714ImagingSubstudyCRFPacket20260316.pdf)
 
 Source: [PPMI Sub-Studies](https://www.ppmi-info.org/study-design/sub-studies).

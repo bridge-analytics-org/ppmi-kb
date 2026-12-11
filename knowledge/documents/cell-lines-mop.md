@@ -6,7 +6,7 @@ description: "Manual of Procedures for fibroblast/iPSC cell lines and Biospecime
 status: stable
 document_type: "Biospecimen SOP"
 version: "v1.0"
-release_date: "2023-01-01"
+release_date: "2021-10-21"
 appliesToProtocol:
   - https://bridge-analytics-org.github.io/ppmi-kb/protocols/ppmi-clinical-protocol
 appliesToStudy:

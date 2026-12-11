@@ -35,5 +35,5 @@ The **PPMI Cell Line Use Agreement (September 2020)** governs access to fibrobla
 ## Version History & Source Documents
 
 - **Current — September 2020**: [PPMI Cell Line Use Agreement (Current PDF)](https://www.ppmi-info.org/sites/default/files/docs/ppmi-cell-lines-use-agreement.pdf)
-- **Archived (July 20, 2018)**: [PPMI PBMC and Cell Line Use Agreement (Jul 2018)](https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20PBMC%20and%20Cell%20Line%20Use%20Agreement_Final%20(Revised%20July%202018).pdf)
+- **Archived (July 20, 2018)**: [PPMI PBMC and Cell Line Use Agreement (Jul 2018)](https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20PBMC%20and%20Cell%20Line%20Use%20Agreement_Final%20%28Revised%20July%202018%29.pdf)
 - **Archived (March 20, 2016)**: [PPMI Cell Lines Use Agreement (Mar 2016)](https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20Cell%20Lines%20Use%20Agreement_March2016.pdf)
