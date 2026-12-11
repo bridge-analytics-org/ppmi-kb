@@ -15,8 +15,8 @@ Every concept in `knowledge/` is authored as human-readable Markdown with typed,
 
 | Section | What it holds |
 |---|---|
-| `knowledge/studies/` | Top-level initiatives: PPMI Clinical Longitudinal Study (NCT01141023) and PPMI Online Platform |
-| `knowledge/substudies/` | Embedded & companion substudies: Digital Health (Verily StudyWatch), Pathology/Brain Donation, DaTscan SPECT Imaging |
+| `knowledge/studies/` | Top-level initiatives: PPMI Clinical Longitudinal Study (NCT01141023), PPMI Online (026), PPMI Remote, PPMI FOUND, and Path to Prevention (P2P 013) |
+| `knowledge/substudies/` | 25 embedded & companion substudies (PET/SPECT imaging, Digital Health, Gait, Pathology, Syn-One, LITE, Cognitive Activities, etc.) |
 | `knowledge/cohorts/` | Participant cohorts & arms: De Novo PD, Prodromal / At-Risk (RBD, hyposmia), Healthy Controls, SWEDD, Genetic (LRRK2, GBA, SNCA) |
 | `knowledge/protocols/` | Master clinical and remote protocols governing study visits and procedures |
 | `knowledge/amendments/` | Formal protocol amendments tracked chronologically with approval dates, effective dates, summary of changes, and rationale |
@@ -35,8 +35,8 @@ Every concept in `knowledge/` is authored as human-readable Markdown with typed,
 | `Study` | Umbrella clinical research initiative or major phase | PPMI Clinical Longitudinal Study, PPMI Online |
 | `Substudy` | Specialized, companion, or embedded substudy | Digital Health Substudy (Verily StudyWatch), Post-Mortem Pathology, DaTscan SPECT |
 | `Cohort` | Defined participant group or study arm | De Novo PD, Prodromal, Healthy Control, SWEDD, Genetic Cohort |
-| `Protocol` | Master regulatory and operational trial specification | PPMI Master Clinical Protocol (v14.0), PPMI Online Protocol |
-| `ProtocolAmendment` | Formal amendment modifying study criteria or procedures over time | Amendment 1 (Study Optimization), Amendment 5 (Genetic), Amendment 10 (Prodromal), Amendment 13 (PPMI 2.0) |
+| `Protocol` | Master regulatory and operational trial specification | PPMI 1.0 Clinical Protocol, PPMI 2.0 Clinical Protocol (002), PPMI Online Protocol (026), P2P Master Protocol (013) |
+| `ProtocolAmendment` | Formal amendment modifying study criteria or procedures over time | PPMI 1.0 AM1–AM12 (2010–2017); PPMI 2.0 (002) AM1, AM2, AM3.2, AM4 v3.0 & Clarification Letters (2020–2025) |
 | `StudyDocument` | Operational or governance document | Schedule of Activities (SOA), Manual of Operations (MOP) |
 | `AssessmentSchedule` | Protocol-specific assessment visit cadence | PPMI Visit Cadence Matrix |
 
@@ -52,7 +52,7 @@ Every concept in `knowledge/` is authored as human-readable Markdown with typed,
 
 ## Toolstack
 
-This knowledge base uses the exact same toolset as [`bae-curation-kb`](https://github.com/bridge-analytics-org/bae-curation-kb):
+This knowledge base is built with the open LOKF + LinkML + Astro stack:
 
 1. **LOKF Toolkit (`lokf==0.11.0`)**: Parses frontmatter, validates against LinkML & SHACL, projects to RDF/Turtle/JSON-LD, and exports graph artifacts via `uvx`.
 2. **LinkML (`schema/ppmi.yaml` + `schema/lokf.yaml`)**: The single source of truth for all concepts, slots, types, and relations.

@@ -50,26 +50,26 @@ Every concept in `knowledge/` is authored as human-readable Markdown with typed 
 
 ## PPMI 2.0 (Protocol 002) Amendments (2020–2025)
 
-* [PPMI 2.0 (Protocol 002) Amendment 1](./amendments/ppmi2-amendment-01.md) (2020-06-23) — First amendment to the PPMI 2.0 Clinical Protocol (002), refining enrollment workflows, clinical procedures, a
-* [PPMI 2.0 (Protocol 002) Amendment 2 (PA2)](./amendments/ppmi2-amendment-02.md) (2021-02-01) — Protocol Amendment 2 (PA2) to PPMI Clinical Protocol (002), updating cohort eligibility, remote screening inte
-* [PPMI 002 Clinical Protocol Amendment 3.2](./amendments/ppmi2-amendment-03-2.md) (2023-01-30) — Amendment 3.2 to PPMI Clinical Protocol (002), expanding deeply phenotyped cohort assessments and introducing 
-* [PPMI 002 Clinical Protocol Amendment 4 (v3.0)](./amendments/ppmi2-amendment-04.md) (2024-07-23) — Amendment 4 (v3.0) to PPMI Clinical Protocol (002), updating longitudinal visit matrices (Year 0–5, Year 6+, a
-* [PPMI 002 AM4 Protocol Clarification Letters](./amendments/ppmi2-am4-clarifications.md) (2025-12-23) — Official Protocol Clarification Letters issued December 23, 2025 accompanying PPMI Clinical Protocol 002 Versi
+* [PPMI 2.0 (Protocol 002) Amendment 1](./amendments/ppmi2-amendment-01.md) (2020-06-23) — First amendment to PPMI 2.0 Clinical Protocol (002), refining enrollment workflows, clinical procedures, and study assessments.
+* [PPMI 2.0 (Protocol 002) Amendment 2 (PA2)](./amendments/ppmi2-amendment-02.md) (2021-02-01) — Protocol Amendment 2 (PA2) updating cohort eligibility, remote screening integration, and longitudinal visit schedules.
+* [PPMI 002 Clinical Protocol Amendment 3.2](./amendments/ppmi2-amendment-03-2.md) (2023-01-30) — Expanded deeply phenotyped cohort assessments and introduced stratified Year 0–5 and Year 6+ Schedules of Activities.
+* [PPMI 002 Clinical Protocol Amendment 4 (v3.0)](./amendments/ppmi2-amendment-04.md) (2024-07-23) — Updated longitudinal visit matrices (Year 0–5, Year 6+, and Out-of-Clinic SOAs) and Prodromal UPSIT + α-synuclein SAA eligibility.
+* [PPMI 002 AM4 Protocol Clarification Letters](./amendments/ppmi2-am4-clarifications.md) (2025-12-23) — Official Protocol Clarification Letters accompanying PPMI Clinical Protocol 002 Version 3.0 (Amendment 4).
 
 ## PPMI 1.0 Protocol Amendments (2010–2017)
 
-* [PPMI 1.0 Protocol Amendment 1](./amendments/ppmi1-amendment-01.md) (2010-09-30) — Addition of whole blood sample; Certificate of Confidentiality included; PD and HC consents updated (version 9
-* [PPMI 1.0 Protocol Amendment 2](./amendments/ppmi1-amendment-02.md) (2011-05-19) — Changed the criterion for women from 1 item into 2 criteria for clarity.; Added examples of MAO‐B meds; Clarif
-* [PPMI 1.0 Protocol Amendment 3](./amendments/ppmi1-amendment-03.md) (2011-07-15) — Schedule of Activities; Table for SWEDD subjects added; Study Background and Rationale
-* [PPMI 1.0 Protocol Amendment 4](./amendments/ppmi1-amendment-04.md) (2012-03-30) — March 30, 2012; Version 5.1; Schedule of Activities; Tables for PD, Control and SWEDD updating according to pr
-* [PPMI 1.0 Protocol Amendment 5](./amendments/ppmi1-amendment-05.md) (2012-11-27) — November 27, 2012; Version 6.0; PPMI Olfactory and RBD Cores added; Schedule of Activities
-* [PPMI 1.0 Protocol Amendment 6](./amendments/ppmi1-amendment-06.md) (2013-05-29) — May 29, 2013; Version 7.0; PPMI Genetics Coordination Core is added; Schedule of Activities
-* [PPMI 1.0 Protocol Amendment 7](./amendments/ppmi1-amendment-07.md) (2013-10-15) — October 15, 2013; Version 8.0; Protocol Synopsis –corrections and clarifications to subject characteristics an
-* [PPMI 1.0 Protocol Amendment 8](./amendments/ppmi1-amendment-08.md) (2014-05-12) — Administrative, editorial changes; pp 2-3 updated contacts; pp 9-14 Protocol Synopsis – corrections and clarif
-* [PPMI 1.0 Protocol Amendment 9](./amendments/ppmi1-amendment-09.md) (2014-11-01) — Administrative, editorial changes; pp 2-3 updated contacts for Biorepository Core; pp 9-14 Protocol Synopsis –
-* [PPMI 1.0 Protocol Amendment 10](./amendments/ppmi1-amendment-10.md) (2015-10-05) — Extended study period for PD and healthy control (HC) subjects through 8 years; Removed references to addition
-* [PPMI 1.0 Protocol Amendment 11](./amendments/ppmi1-amendment-11.md) (2016-04-01) — Addition of new objectives/procedures; Collection of peripheral blood mononuclear cells (PBMC) from blood samp
-* [PPMI 1.0 Protocol Amendment 12](./amendments/ppmi1-amendment-12.md) (2017-06-01) — Planned Date of Trial extended to Sept. 30, 2020 (page 1); Unaffected Genetic Cohort inclusion criteria‐ age o
+* [PPMI 1.0 Protocol Amendment 1](./amendments/ppmi1-amendment-01.md) (2010-09-30) — Added whole blood sampling, Certificate of Confidentiality, and updated PD/HC consents.
+* [PPMI 1.0 Protocol Amendment 2](./amendments/ppmi1-amendment-02.md) (2011-05-19) — Clarified inclusion/exclusion criteria for women and added examples of MAO-B medications.
+* [PPMI 1.0 Protocol Amendment 3](./amendments/ppmi1-amendment-03.md) (2011-07-15) — Added dedicated Schedule of Activities for SWEDD subjects and updated Study Background and Rationale.
+* [PPMI 1.0 Protocol Amendment 4](./amendments/ppmi1-amendment-04.md) (2012-03-30) — Version 5.1; updated Schedules of Activities for PD, Healthy Control, and SWEDD cohorts.
+* [PPMI 1.0 Protocol Amendment 5](./amendments/ppmi1-amendment-05.md) (2012-11-27) — Version 6.0; added PPMI Olfactory and RBD Cores and launched Prodromal enrollment (hyposmia, RBD, and/or LRRK2).
+* [PPMI 1.0 Protocol Amendment 6](./amendments/ppmi1-amendment-06.md) (2013-05-28) — Version 7.0; added PPMI Genetics Coordination Core and established dedicated Genetic Cohort and Genetic Registry SOAs.
+* [PPMI 1.0 Protocol Amendment 7](./amendments/ppmi1-amendment-07.md) (2013-10-14) — Version 8.0; Protocol Synopsis clarifications and modified Genetic Cohort and Genetic Registry SOAs.
+* [PPMI 1.0 Protocol Amendment 8](./amendments/ppmi1-amendment-08.md) (2014-05-12) — Administrative updates, contact revisions, and Protocol Synopsis clarifications.
+* [PPMI 1.0 Protocol Amendment 9](./amendments/ppmi1-amendment-09.md) (2014-11-01) — Updated Biorepository Core contacts and Protocol Synopsis clarifications.
+* [PPMI 1.0 Protocol Amendment 10](./amendments/ppmi1-amendment-10.md) (2015-10-05) — Extended study follow-up for PD and Healthy Control subjects through 8 years.
+* [PPMI 1.0 Protocol Amendment 11](./amendments/ppmi1-amendment-11.md) (2016-04-01) — Added peripheral blood mononuclear cell (PBMC) collection and updated study objectives/procedures.
+* [PPMI 1.0 Protocol Amendment 12](./amendments/ppmi1-amendment-12.md) (2017-06-01) — Extended planned trial completion to September 30, 2020 and updated Unaffected Genetic Cohort age criteria.
 
 ## Substudies (25)
 
