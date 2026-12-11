@@ -32,3 +32,10 @@ The **Genetic Cohort** is designed to characterize genetic penetrance, preclinic
   - Age **≥18 years** (PPMI 1.0 AM6–AM12); Hoehn & Yahr stage **< 4** (or I–III in PPMI 2.0).
 - **Non-Manifesting Carriers (NMC)**:
   - Confirmed pathogenic variant without clinical PD diagnosis, tracked longitudinally for DaTscan SBR decline, CSF/skin α-synuclein SAA status, and clinical phenoconversion.
+
+## Primary Sources
+
+- [PPMI Study Cohorts (ppmi-info.org)](https://www.ppmi-info.org/study-design/study-cohorts)
+- [PPMI 1.0 Protocol Amendment 6 (May 28, 2013)](https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-6.pdf)
+- [PPMI 1.0 Protocol Amendment 9 (Nov 1, 2014 — GBA Cohort)](https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-9.pdf)
+- [PPMI 2.0 (Protocol 002) Amendment 4 v3.0 (Jul 23, 2024)](https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf)

@@ -23,3 +23,9 @@ The **Healthy Control Cohort** provides normal demographic, neuroimaging, cognit
 - Normal neurological examination (MDS-UPDRS Part III score < 3, excluding slight postural tremor).
 - Normal baseline DaTscan imaging.
 - No first-degree relative with idiopathic Parkinson's disease.
+
+## Primary Sources
+
+- [PPMI Study Cohorts (ppmi-info.org)](https://www.ppmi-info.org/study-design/study-cohorts)
+- [PPMI 1.0 Original Clinical Protocol (Apr 20, 2010)](https://www.ppmi-info.org/sites/default/files/docs/archives/Original-Protocol.pdf)
+- [PPMI 2.0 (Protocol 002) Amendment 4 v3.0 (Jul 23, 2024)](https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf)

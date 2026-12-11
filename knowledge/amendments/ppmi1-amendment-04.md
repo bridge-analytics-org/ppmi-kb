@@ -33,7 +33,7 @@ tags:
 
 - March 30, 2012; Version 5.1
 - Schedule of Activities
-- Tables for PD, Control and SWEDD updating according to protocol changes, for
+- Tables for PD, Control and SWEDD updating according to protocol changes, for clarification and for consistency in footnotes
 - clarification and for consistency in footnotes
 - Revised to include information about VMAT2 PET imaging
 - Secondary objectives and study outcomes revised to include VMAT2 PET imaging

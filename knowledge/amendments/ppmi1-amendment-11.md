@@ -32,7 +32,7 @@ tags:
 ## Summary of Changes
 
 - Addition of new objectives/procedures
-- Collection of peripheral blood mononuclear cells (PBMC) from blood samples at
+- Collection of peripheral blood mononuclear cells (PBMC) from blood samples at interim visits (pp 95 section 6.3.5)
 - interim visits (pp 95 section 6.3.5)
 - Addition of new companion studies/protocols
 - Addition of PPMI Pathology Core/PPMI Brain and Tissue Bank

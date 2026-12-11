@@ -67,3 +67,9 @@ The **Parkinson's Progression Markers Initiative (PPMI) Clinical Study** (`NCT01
 - [PPMI Remote](./ppmi-remote.md)
 - [PPMI FOUND](./ppmi-found.md)
 - [Path to Prevention (P2P 013) Platform Trial](./path-to-prevention.md)
+
+## Primary Sources
+
+- [ClinicalTrials.gov — NCT01141023](https://clinicaltrials.gov/study/NCT01141023)
+- [PPMI Research Documents & SOPs (ppmi-info.org)](https://www.ppmi-info.org/study-design/research-documents-and-sops)
+- [PPMI 2.0 (Protocol 002) Amendment 4 v3.0 (Jul 23, 2024)](https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf)

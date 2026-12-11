@@ -25,3 +25,8 @@ The **Path to Prevention (P2P)** platform trial (`P2P 013`) leverages the PPMI c
 ## Governing Protocol
 
 - [Path to Prevention (P2P 013) Master Protocol](../protocols/p2p-master-protocol.md)
+
+## Primary Sources
+
+- [PPMI Research Documents & SOPs (ppmi-info.org)](https://www.ppmi-info.org/study-design/research-documents-and-sops)
+- [Path to Prevention (P2P 013) Master Protocol](https://www.ppmi-info.org/sites/default/files/docs/P2P-013_MP_V3_Amendment%202_Final_synopsis_2026-03-31.pdf)

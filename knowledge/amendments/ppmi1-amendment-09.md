@@ -36,7 +36,7 @@ tags:
 - pp 9-14 Protocol Synopsis – study objectives, number of subjects, eligibility criteria,
 - and primary and secondary outcomes section updated to include GBA
 - pp 15-27 Schedules of Activities – minor clarifications
-- pp 91-91 Safety/Adverse Events- clarification regarding reporting window for
+- pp 91-91 Safety/Adverse Events: clarification regarding reporting window for adverse events
 
 ## Primary Source Documents
 

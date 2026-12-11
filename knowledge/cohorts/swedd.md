@@ -20,3 +20,8 @@ The **SWEDD Cohort** provides a unique longitudinal comparative population of pa
 
 - Followed longitudinally with identical clinical assessments, biofluid collections, and repeat neuroimaging.
 - Helps elucidate clinical diagnostic mimics (e.g., dystonic tremor, essential tremor, vascular parkinsonism) and identify whether any subset subsequently phenoconverts to neurodegenerative synucleinopathy.
+
+## Primary Sources
+
+- [PPMI Study Cohorts (ppmi-info.org)](https://www.ppmi-info.org/study-design/study-cohorts)
+- [PPMI 1.0 Protocol Amendment 3 (Jul 15, 2011 — SWEDD SOA)](https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-3.pdf)

@@ -32,3 +32,8 @@ Collect longitudinal participant-reported health outcomes (PROs) from people wit
 ## Governing Protocol
 
 - [PPMI Online Protocol (PPMI 026)](../protocols/ppmi-online-protocol.md)
+
+## Primary Sources
+
+- [PPMI Research Documents & SOPs (ppmi-info.org)](https://www.ppmi-info.org/study-design/research-documents-and-sops)
+- [PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)](https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf)

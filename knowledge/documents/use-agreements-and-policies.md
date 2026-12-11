@@ -28,3 +28,7 @@ All researchers accessing PPMI clinical/imaging/genomic datasets, biospecimens, 
 2. **[PPMI Biospecimen Use Agreement](./biospecimen-use-agreement.md)** (*Revised September 2020*) — Non-profit scientific use, prohibition of human/diagnostic use and gamete derivation from PBMC-derived iPSCs, annual reporting, and 1-week DPC review. *(Archives: Apr 2019, Aug 2017, Apr 2010)*
 3. **[PPMI Cell Line Use Agreement](./cell-lines-use-agreement.md)** (*September 2020*) — MJFF/BRC neurodegenerative disease research scope, institutional Cell Lines MTA, lay abstracts, and PPMI IP Policy exception. *(Archives: Jul 2018 PBMC & Cell Line, Mar 2016)*
 4. **[PPMI Publication Policy](./publication-policy.md)** (*September 2024*) — Data Use and Publications Committee (DPC) administrative review, Open Science compliance, LONI/Statistics Core rules for PPMI-Authored papers, and standard citation language. *(Archives: Nov 2019, Apr 2019, Jan 2019, Jul 2017)*
+
+## Primary Sources
+
+- [PPMI Research Documents & SOPs — Data and Biospecimen Use Agreements and Policies (ppmi-info.org)](https://www.ppmi-info.org/study-design/research-documents-and-sops)
