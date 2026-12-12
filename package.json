@@ -19,6 +19,7 @@
     "astro": "^7.2.6",
     "cytoscape": "^3.30.0",
     "cytoscape-fcose": "^2.2.0",
-    "mermaid": "^12.3.0"
+    "mermaid": "^12.3.0",
+    "tinyglobby": "^0.2.17"
   }
 }
