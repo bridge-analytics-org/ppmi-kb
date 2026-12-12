@@ -10,7 +10,7 @@ const output = join(process.cwd(), 'src', 'generated');
 mkdirSync(output, { recursive: true });
 // The `build` extra brings LinkML, which reads a domain vocabulary declared in
 // pyproject.toml (`[tool.lokf] schema`); the core install leaves it out.
-const toolkit = process.env.LOKF_TOOLKIT_SPEC || 'lokf[build]==0.11.0';
+const toolkit = process.env.LOKF_TOOLKIT_SPEC || 'lokf[build]==0.12.0';
 const local = process.env.LOKF_EXPORT_EXECUTABLE;
 const command = local || 'uvx';
 const manifest = 'lokf.views.yaml';

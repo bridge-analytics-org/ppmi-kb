@@ -54,7 +54,7 @@ Every concept in `knowledge/` is authored as human-readable Markdown with typed,
 
 This knowledge base is built with the open LOKF + LinkML + Astro stack:
 
-1. **LOKF Toolkit (`lokf==0.11.0`)**: Parses frontmatter, validates against LinkML & SHACL, projects to RDF/Turtle/JSON-LD, and exports graph artifacts via `uvx`.
+1. **LOKF Toolkit (`lokf==0.12.0`)**: Parses frontmatter, validates against LinkML & SHACL, projects to RDF/Turtle/JSON-LD, and exports graph artifacts via `uvx`.
 2. **LinkML (`schema/ppmi.yaml` + `schema/lokf.yaml`)**: The single source of truth for all concepts, slots, types, and relations.
 3. **Astro 7 (`astro.config.mjs`)**: High-performance static site generator with client-side hydration for graph visualizations, search, and timelines.
 4. **Cytoscape.js (`cytoscape` + `cytoscape-fcose`)**: Interactive graph explorer with dynamic layout, neighborhood scoping, and predicate filtering.

@@ -1,7 +1,7 @@
 # The lokf toolkit, pinned to a specific release for reproducible builds.
 # The bundle declares a domain schema (pyproject.toml -> schema/ppmi.yaml),
 # and reading it needs LinkML (`build` extra); `validate --shacl` needs `shacl`.
-lokf_version := "0.11.0"
+lokf_version := "0.12.0"
 lokf := "lokf[build,shacl]==" + lokf_version
 
 # List recipes
