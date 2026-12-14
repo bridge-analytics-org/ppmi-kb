@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
+import { mkdtempSync, mkdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import rewriteLinks from '../remark-lokf-links.mjs';
 
 const file = { path: path.join(process.cwd(), 'knowledge', 'index.md') };
@@ -52,4 +54,34 @@ test('sends links to the root index.md to the home page', () => {
   const link = { type: 'link', url: 'index.md#about', children: [{ type: 'text', value: 'Home' }] };
   rewriteLinks()({ children: [link] }, file);
   assert.equal(link.url, '/#about');
+});
+
+test('rewrites reference-style link definitions to concept routes', () => {
+  const definition = { type: 'definition', identifier: 'term', url: '/terms/new.md#usage' };
+  rewriteLinks({ base: '/my-kb' })({ children: [definition] }, file);
+  assert.equal(definition.url, '/my-kb/terms/new#usage');
+});
+
+
+test('imports visible bundle images from either path form and keeps missing images readable', t => {
+  const parent = mkdtempSync(path.join(tmpdir(), 'lokf-images-'));
+  t.after(() => rmSync(parent, { recursive: true, force: true }));
+  const root = path.join(parent, 'knowledge');
+  mkdirSync(path.join(root, 'topics'), { recursive: true });
+  writeFileSync(path.join(root, 'diagram one.png'), '');
+  writeFileSync(path.join(parent, 'other.png'), '');
+  symlinkSync(path.join(parent, 'other.png'), path.join(root, 'linked.png'));
+  const image = url => ({ type: 'image', url, alt: 'Diagram' });
+  const rootImage = image('/diagram%20one.png');
+  const relative = image('../diagram%20one.png');
+  const missing = image('missing.png');
+  const definition = { type: 'definition', identifier: 'diagram', url: '/linked.png' };
+  rewriteLinks({ bundleRoot: root })({ children: [
+    rootImage, relative, missing, definition, { type: 'imageReference', identifier: 'diagram' },
+  ] }, { path: path.join(root, 'topics', 'overview.md') });
+  assert.equal(rootImage.url, './../diagram%20one.png');
+  assert.equal(relative.url, rootImage.url);
+  assert.equal(missing.type, 'text');
+  assert.equal(missing.value, 'Diagram');
+  assert.equal(definition.url, undefined);
 });
