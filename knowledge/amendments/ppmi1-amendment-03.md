@@ -2,10 +2,10 @@
 id: https://bridge-analytics-org.github.io/ppmi-kb/amendments/ppmi1-amendment-03
 type: ProtocolAmendment
 title: "PPMI 1.0 Protocol Amendment 3"
-description: "PPMI 1.0 Clinical Protocol Amendment 3 (dated Jul 15, 2011, Version 4.0)."
+description: "PPMI 1.0 Clinical Protocol Amendment 3 (dated Jul 15, 2011, Version 4.1)."
 status: stable
 amendment_number: "PPMI 1.0 AM3"
-version: "4.0"
+version: "4.1"
 approval_date: "2011-07-15"
 effective_date: "2011-07-15"
 amendmentOf:
@@ -26,7 +26,7 @@ tags:
 # PPMI 1.0 Protocol Amendment 3
 
 **Protocol**: [PPMI 1.0 Clinical Protocol (2010–2020)](../protocols/ppmi-1-0-clinical-protocol.md)  
-**Version**: 4.0  
+**Version**: 4.1  
 **Date**: Jul 15, 2011
 
 ## Summary of Changes
