@@ -14,6 +14,21 @@ appliesToStudy:
 tags:
   - document
   - governance
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Cell%20Lines%20MOP_final_IU%20edit.docx"
+    title: "PPMI Cell Lines Manual of Procedures (Current)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Processing%20Maps%20Manual_Version%201.pdf"
+    title: "PPMI Biospecimen Processing Maps Manual v1"
+    author: organization:mjff-ppmi
+    excerpt: "Version 1.0 | 1 of 16 | Parkinson’s Progression Markers Initiative (PPMI) | Biospecimen Processing Maps Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-Cell-Lines-MOP.docx"
+    title: "Archived Cell Lines MOP"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI Cell Lines MOP & Biospecimen Processing Maps

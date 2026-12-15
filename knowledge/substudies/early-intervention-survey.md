@@ -11,6 +11,22 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/028_EarlyInterventionSurvey_US_V1.2_13Nov2025_final.pdf"
+    title: "Early Intervention Survey"
+    author: organization:mjff-ppmi
+    excerpt: "028_EarlyIntervenƟonSurvey_us_v1.2_13Nov2025 | SecƟon 0 Header: Preferences and PerspecƟves on Early IntervenƟon Trials in Parkinson’s | SecƟon 0 DirecƟons: Thank you for your interest in compleƟng this survey. This surv"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/028_SurveyProtocol_%20US_v2.0_22July2025_en_US.pdf"
+    title: "Survey Protocol"
+    author: organization:mjff-ppmi
+    excerpt: "VERSION 2.0 | 028_SurveyProtocol_US_V2.0_22Jul2025_en_US | PROTOCOL | Study Title: | Preferences and Perspectives on Early Intervention Trials | Sponsor:"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 028 Early Intervention Survey Substudy

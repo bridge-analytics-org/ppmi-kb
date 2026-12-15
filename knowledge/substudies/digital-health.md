@@ -11,6 +11,18 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI006%20Digital_Protocol_V2_02Oct2024_en_US.pdf"
+    title: "DPPMI006 Digital Protocol V2"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI006 Digital_Protocol_V2_02 Oct2024_en_US | PROTOCOL | Title: | Assessing Motor and Non-Motor Features of Parkinson’s | Disease Using the Roche PD Mobile Application (PPMI"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 006 Digital Health Substudy

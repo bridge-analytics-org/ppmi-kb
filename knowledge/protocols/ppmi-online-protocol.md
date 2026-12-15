@@ -15,6 +15,29 @@ tags:
   - protocol
   - online
   - ppmi-026
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf"
+    title: "PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Title: | Parkinson’s Progression Markers Initiative Online Study (PPMI Online | Study) | Sponsor: | The Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_SOA_V1_07Feb2025_en_US.xlsx"
+    title: "PPMI Online Schedule of Activities v1 (Feb 7, 2025)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/v6.0_IMPLEMENTED_PPMI%20Online%20PROs_14Apr2023.pdf"
+    title: "PPMI Online Participant Reported Outcomes (PROs) v6.0 (Apr 14, 2023)"
+    author: organization:mjff-ppmi
+    excerpt: "Last update 04/14/2023 | V6.0 PROs | PPMI Online Study | PPMI Questionnaire Contents | Updated: 4/14/2023 | 1. Screener Questions"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/026_PPMI_Online_Assessments_V3_final_06Jun2025_en_US%20%281%29.docx"
+    title: "PPMI Online Assessments v3 Final (Jun 6, 2025)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_Online_Protocol_5Apr2021_FE.pdf"
+    title: "PPMI Online Protocol (Apr 5, 2021)"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Title: | Parkinson’s Progression Markers Initiative Online Study (PPMI Online) | Sponsor: | The Michael J. Fox Foundation for Parkinson’s Research (MJFF) | Principal Investigators:"
 ---
 
 # PPMI Online Protocol (PPMI 026)

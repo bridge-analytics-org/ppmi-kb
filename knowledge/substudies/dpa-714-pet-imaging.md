@@ -11,6 +11,22 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20019%20DPA-714%20PET%20Imaging%20Study%20Protocol%20v1.1_27_Sep2023.pdf"
+    title: "DPA-714 PET Imaging Protocol v1.1."
+    author: organization:mjff-ppmi
+    excerpt: "Version Date 27Sep2023 | PROTOCOL | Title: | Longitudinal TSPO PET imaging with [18F]DPA-714 in PPMI | (PPMI DPA-714 PET Imaging) | Sponsor:"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20DPA-714%20CRF%20Packet%202024-07-25.pdf"
+    title: "DPA-714 PET Imaging CRF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (DPA-714 PET Imaging Substudy) Adverse Event In-Clinic Assessment v1.0 2023-09-26 | PPMI DPA-714 PET Imaging Substudy | Adverse Event In-Clinic Assessment | Complete this form at a visit that includes a DPA-714 PE"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 019 DPA-714 TSPO PET Imaging Substudy

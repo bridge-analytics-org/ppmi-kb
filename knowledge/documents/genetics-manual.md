@@ -14,6 +14,18 @@ appliesToStudy:
 tags:
   - document
   - governance
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Operations%20Manual_2022_03_18.docx"
+    title: "PPMI Genetics Operations Manual (Mar 18, 2022)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-GCC-Operations-Manual-03-25-2015.pdf"
+    title: "Archived GCC Operations Manual (Mar 25, 2015)"
+    author: organization:mjff-ppmi
+    excerpt: "Operations Manual | PPMI Genetics Study | March 10, 2015 | PPMI Genetic Coordination Core (GCC) Staff | Site Recruitment | Cheryl A. Halter"
 ---
 
 # PPMI Genetics Operations Manual

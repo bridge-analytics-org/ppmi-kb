@@ -10,6 +10,18 @@ appliesToStudy:
   - https://bridge-analytics-org.github.io/ppmi-kb/studies/ppmi-clinical
 target_enrollment: 75
 status: stable
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/study-design/study-cohorts"
+    title: "PPMI Study Cohorts (ppmi-info.org)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-3.pdf"
+    title: "PPMI 1.0 Protocol Amendment 3 (Jul 15, 2011 — SWEDD SOA)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
 ---
 
 # SWEDD Cohort (Scans Without Evidence of Dopaminergic Deficit)

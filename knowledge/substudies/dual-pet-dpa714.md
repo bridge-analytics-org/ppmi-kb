@@ -11,6 +11,22 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20034%20Dual%20PET%20DPA-714%20Study%20Protocol_v1.0_24Nov2025_Signed%20%281%29.pdf"
+    title: "PPMI 034 Dual PET DPA-714 Study Protocol"
+    author: organization:mjff-ppmi
+    excerpt: "Version Date 24 Nov 2025 | PROTOCOL | Title: | A Comparative Performance Study between High and Standard | Resolution Positron Emission Tomography Camera using | [18F]DPA-714 in Prodromal and Manifest Parkinson’s Disease"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/DualPETDPA714ImagingSubstudyCRFPacket20260316.pdf"
+    title: "Dual PET DPA 714 CRF Packet"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (Dual PET DPA-714 Imaging Substudy) Documentation of Informed Consent v0.1 2025-12-04 | PPMI Dual PET DPA-714 Imaging Substudy | Documentation of Informed Consent"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 034 Dual PET DPA-714 Imaging Substudy

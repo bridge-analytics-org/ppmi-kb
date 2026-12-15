@@ -20,6 +20,31 @@ tags:
   - spect
   - datscan
   - operations-manual
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_004_SPECT_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"
+    title: "PPMI 002/004 SPECT Imaging Manual Final v1.0"
+    author: organization:mjff-ppmi
+    excerpt: "SPECT Imaging Procedure Manual | Document Version: | Final v1.0, 22-Jan-2025 | Sponsor: | Michael J. Fox Foundation (MJFF) | Main Study"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI2.0_SPECT_TOM_Final_v6.0_20221201_FE.pdf"
+    title: "v6.0 (Dec 1, 2022)"
+    author: organization:mjff-ppmi
+    excerpt: "The information provided in this document is strictly confidential and is intended solely for the guidance of | the clinical investigation. Reproduction or disclosure of this document – whether in part or in full – to pa"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI2.0_SPECT_TOM_Final_v5.0_20211207_PE.pdf"
+    title: "v5.0 (Dec 7, 2021)"
+    author: organization:mjff-ppmi
+    excerpt: "The information provided in this document is strictly confidential and is intended solely for the guidance of | the clinical investigation. Reproduction or disclosure of this document – whether in part or in full – to pa"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI2.0_SPECT_TOM_Final_v4.0_20210727.pdf"
+    title: "v4.0 (Jul 27, 2021)"
+    author: organization:mjff-ppmi
+    excerpt: "The information provided in this document is strictly confidential and is intended solely for the guidance of | the clinical investigation. Reproduction or disclosure of this document – whether in part or in full – to pa"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI2.0_SPECT_TOM_Final_FullyExecuted_v3.0_20201021.pdf"
+    title: "v3.0 (Oct 21, 2020)"
+    author: organization:mjff-ppmi
+    excerpt: "The information provided in this document is strictly confidential and is intended solely for the guidance of | the clinical investigation. Reproduction or disclosure of this document – whether in part or in full – to pa"
 ---
 
 # PPMI 002/004 SPECT Imaging Procedure Manual

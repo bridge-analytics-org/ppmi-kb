@@ -15,6 +15,23 @@ tags:
   - study
   - found
   - follow-up
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/Enrollment%20questionnaire_FOUND_current.pdf"
+    title: "Enrollment Questionnaire (Current)"
+    author: organization:mjff-ppmi
+    excerpt: "FOUND in PPMI Questionnaire: Getting started - First Survey | (This questionnaire is completed once at the enrollment) | Dear PPMI participant, | Thank you very much for agreeing to participate in the FOUND Project and s"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/Follow-up%20questionnaire_FOUND_current.pdf"
+    title: "Follow-up Questionnaire (Current)"
+    author: organization:mjff-ppmi
+    excerpt: "FOUND in PPMI Questionnaire: Follow up Survey | (This questionnaire is completed every six months after enrollment) | Dear Mr/Ms ______, | Thank you very much for participating in the FOUND in PPMI project. It is time fo"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/RFQ_English_14%20survey%20for%20PPMI_once%2030day%20after%20enrollment.pdf"
+    title: "RFQ English 14 Survey (30 days post-enrollment)"
+    author: organization:mjff-ppmi
+    excerpt: "RFQ-U Smoking_Oct2017.Doc | Subject ID: ________________ [ID], Yr of Birth: YYYY [SMyob] | Date Form Completed: [SMDate] MM / DD / YYYY | PD RFQ-U- SMOKING and TOBACCO | The following questions ask about your use of toba"
 ---
 
 # PPMI FOUND

@@ -19,6 +19,23 @@ tags:
   - governance
   - policy
   - cell-lines
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/ppmi-cell-lines-use-agreement.pdf"
+    title: "PPMI Cell Line Use Agreement (Current PDF)"
+    author: organization:mjff-ppmi
+    excerpt: "September, 2020 | PPMI Cell Line Use Agreement | I (“Recipient”) request access to fibroblasts and/or induced pluripotent stem cell (iPSC) lines | (fibroblasts and/or iPSC lines collectively referred to as “cell lines”)"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20PBMC%20and%20Cell%20Line%20Use%20Agreement_Final%20%28Revised%20July%202018%29.pdf"
+    title: "PPMI PBMC and Cell Line Use Agreement (Jul 2018)"
+    author: organization:mjff-ppmi
+    excerpt: "July 2018 | PPMI PBMC and Cell Line Use Agreement | I (“Recipient”) request access to peripheral mononuclear blood cells (PBMCs), fibroblasts, and/or induced | pluripotent stem cell (iPSC) lines (fibroblasts and/or iPSC"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20Cell%20Lines%20Use%20Agreement_March2016.pdf"
+    title: "PPMI Cell Lines Use Agreement (Mar 2016)"
+    author: organization:mjff-ppmi
+    excerpt: "March 2016 | PPMI Cell Lines Use Agreement | I request access to cell lines collected by The Parkinson’s Progression Markers Initiative (PPMI) | for the purpose of scientific investigation and agree to the following term"
 ---
 
 # PPMI Cell Line Use Agreement

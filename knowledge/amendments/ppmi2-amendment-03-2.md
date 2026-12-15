@@ -21,6 +21,27 @@ tags:
   - amendment
   - ppmi-2.0
   - protocol-002
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Clinical%20Protocol_AM3.2_30Jan2023_Final.pdf"
+    title: "PPMI 002 Clinical Protocol AM3.2 (30 Jan 2023)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Clinical Protocol (002) | Version Date: 30Jan2023_AM3.2 | PROTOCOL | Title: | The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Establishing a Deeply Phenotyped PD Cohort"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD%20SOA_Yr0to5_AM3.2_admin%20updates_17Jul2023_Final.pdf"
+    title: "PD SOA Year 0–5 (AM3.2)"
+    author: organization:mjff-ppmi
+    excerpt: "Screening | Baseline (BL) | V02 | V04 | V05 | V06"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Prodromal%20SOA_Yr0to5_AM3.2_admin%20updates_17Jul2023_Final.pdf"
+    title: "Prodromal SOA Year 0–5 (AM3.2)"
+    author: organization:mjff-ppmi
+    excerpt: "SC (SPECT) | BL (Clinic) | R01 | V04 | R04 | V06"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_HC%20SOA_Yr0to5_AM3.2_admin%20updates_17Jul2023_Final.pdf"
+    title: "HC SOA Year 0–5 (AM3.2)"
+    author: organization:mjff-ppmi
+    excerpt: "Screening | Baseline (BL) | V02 | V04 | V05 | V06"
 ---
 
 # PPMI 002 Clinical Protocol Amendment 3.2
