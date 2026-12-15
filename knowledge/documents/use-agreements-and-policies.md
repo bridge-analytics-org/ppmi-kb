@@ -22,6 +22,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/study-design/research-documents-and-sops"
     title: "PPMI Research Documents & SOPs — Data and Biospecimen Use Agreements and Policies (ppmi-info.org)"

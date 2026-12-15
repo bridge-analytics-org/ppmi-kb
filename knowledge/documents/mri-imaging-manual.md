@@ -23,6 +23,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_MRI_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"
     title: "PPMI 002 MRI Imaging Manual Final v1.0"

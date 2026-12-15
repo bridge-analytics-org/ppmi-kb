@@ -19,6 +19,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P-013_MP_V3_Amendment%202_Final_synopsis_2026-03-31.pdf"
     title: "P2P-013 Master Protocol V3 Amendment 2 Synopsis (Mar 31, 2026)"

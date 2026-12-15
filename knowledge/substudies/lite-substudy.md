@@ -15,6 +15,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/027_LITE%20Protocol_V2.0_26Aug2025_en_US%20%281%29.pdf"
     title: "027_LITE Protocol_V2.0_26Aug2025_en_US"

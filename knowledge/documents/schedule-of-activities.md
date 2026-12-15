@@ -18,6 +18,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "PD SOA Year 0–5 (AM4, Sep 30, 2024)"

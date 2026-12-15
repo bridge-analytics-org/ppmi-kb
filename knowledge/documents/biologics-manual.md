@@ -22,6 +22,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Biologics%20Manual_Aug2026.pdf"
     title: "PPMI Biologics Manual (Aug 2026)"

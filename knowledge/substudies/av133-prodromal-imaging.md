@@ -15,6 +15,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_015_AV-133_Prodromal_Imaging_Protocol_v2.0_20Aug2025_US_Version_Signed.pdf"
     title: "PPMI_015_AV-133 Prodromal Imaging Protocol v2.0_20 US Version"
