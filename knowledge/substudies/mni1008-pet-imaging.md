@@ -11,6 +11,18 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/MNI1008PETImagingSubstudyCRFPacket20260504.pdf"
+    title: "MNI1008 PET Imaging Substudy CRF Packet"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (MNI1008 PET Imaging Substudy) MNI1008 Imaging v0.2 2026-04-22 | PPMI MNI1008 PET Imaging Substudy | MNI1008 PET Imaging | Note: Women of childbearing potential must have a negative urine pregnancy test result"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 037 [18F]MNI1008 PET Imaging Substudy

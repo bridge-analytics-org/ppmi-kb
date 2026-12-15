@@ -11,6 +11,22 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Tau%20PET%20Imaging%20Protocol_26Apr2021_Final.pdf"
+    title: "PPMI Tau PET Imaging Protocol"
+    author: organization:mjff-ppmi
+    excerpt: "Version Date: 026Apr2021 | PROTOCOL | Title: | Assessment of Brain Tau Burden in Participants with Parkinson’s | Disease in the PPMI Study (PPMI Tau PET Imaging) | Sponsor:"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/Tau%20Imaging%20Substudy%20CRF%20Packet%202023-11-10.pdf"
+    title: "Tau Imaging CRF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (Tau Imaging Substudy) Adverse Event In-Clinic Assessment v1.0 2023-01-05 | PPMI Tau Imaging Substudy | Adverse Event In-Clinic Assessment | Complete this form at a visit that includes a PI-2620 PET imaging proced"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI Tau PET Imaging Substudy

@@ -21,6 +21,27 @@ tags:
   - amendment
   - ppmi-1.0
   - clinical-protocol
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-1.pdf"
+    title: "Protocol PDF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Am-1.pdf"
+    title: "Schedule of Activities (SOA)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Study 001 | Schedule of Activities – Parkinson Disease (PD) Subjects | Visit Number | V01 | V02 | V03"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-1.pdf"
+    title: "Case Report Form (CRF)"
+    author: organization:mjff-ppmi
+    excerpt: "SITE NO | INITIALS | VISIT DATE | YYYY | PPMI | SOCIO-ECONOMICS"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-1.pdf"
+    title: "Summary of Protocol Changes (SOPA/SOC)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Protocol and Consent Summary of Changes | Amendment 1 | Sep 30, 2010 | • Addition of whole blood sample | • Certificate of Confidentiality included | • PD and HC consents updated (version 9/17/10)"
 ---
 
 # PPMI 1.0 Protocol Amendment 1

@@ -19,6 +19,27 @@ tags:
   - governance
   - policy
   - biospecimen
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/ppmi-biospecimen-use-agreement.pdf"
+    title: "PPMI Biospecimen Use Agreement (Current PDF)"
+    author: organization:mjff-ppmi
+    excerpt: "Revised September, 2020 | PPMI Biospecimen Use Agreement | I request access to biospecimens collected by The Parkinson’s Progression Markers Initiative (PPMI) | for the purpose of scientific investigation and agree to th"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-Biospecimen-Use-Agreement_April_2019.pdf"
+    title: "PPMI Biospecimen Use Agreement (Apr 2019)"
+    author: organization:mjff-ppmi
+    excerpt: "Revised April 2019 | PPMI Biospecimen Use Agreement | I request access to biospecimens collected by The Parkinson’s Progression Markers Initiative | (PPMI) for the purpose of scientific investigation and agree to the fol"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-Biospecimen-Use-Agreement_2017Aug9_Clean.pdf"
+    title: "PPMI Biospecimen Use Agreement (Aug 2017)"
+    author: organization:mjff-ppmi
+    excerpt: "Revised August 2017 | PPMI Biospecimen Use Agreement | I request access to biospecimens collected by The Parkinson’s Progression Markers Initiative | (PPMI) for the purpose of scientific investigation and agree to the fo"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-Biospecimen-Use-Agreement-April-26-2010.pdf"
+    title: "PPMI Biospecimen Use Agreement (Apr 2010)"
+    author: organization:mjff-ppmi
+    excerpt: "Rev April 26, 2010 | PPMI Biospecimen Use Agreement | I request access to biospecimens collected by The Parkinson‟s Progression Markers Initiative | (PPMI) for the purpose of scientific investigation and agree to the fol"
 ---
 
 # PPMI Biospecimen Use Agreement

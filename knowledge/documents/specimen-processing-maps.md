@@ -20,6 +20,31 @@ tags:
   - document
   - biospecimen
   - processing-maps
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Processing%20Maps%20Manual_Version%201.pdf"
+    title: "PPMI Biospecimen Processing Maps Manual (Version 1.0)"
+    author: organization:mjff-ppmi
+    excerpt: "Version 1.0 | 1 of 16 | Parkinson’s Progression Markers Initiative (PPMI) | Biospecimen Processing Maps Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20Processing%20Maps%20Manual.pdf"
+    title: "Archived Consolidated Processing Maps Manual"
+    author: organization:mjff-ppmi
+    excerpt: "Parkinson’s Progression Markers Initiative (PPMI) | Biospecimen Processing Maps Manual | Study processing maps outlining the path each sample will take through the acquisition,"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI-CSF-Processing-vs-2.pdf"
+    title: "CSF Processing v2"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI CSF Processing | Modified on January 15, 2015 | Accessioning | Aliquoting | Storage | Shipping"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20CSF%20Processing%20PPMI%201.0%20and%202.0.pdf"
+    title: "CSF Processing PPMI 1.0 & 2.0"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI CSF Processing | Modified on April 30, 2015 | Accessioning | Aliquoting | Storage | Shipping"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI-DNA-Processing.pdf"
+    title: "DNA Processing (PPMI 1.0)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI DNA (Whole Blood and Buffy Coat) Processing | Modified on January 9, 2015 | Accessioning | Aliquoting | Storage | Shipping"
 ---
 
 # PPMI Biospecimen Processing Maps Manual

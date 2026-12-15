@@ -11,6 +11,18 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI010_Whole_Blood_T_cells_Protocol_v1.0_04Nov2021_Final.pdf"
+    title: "Whole Blood T cells Protocol v1.0"
+    author: organization:mjff-ppmi
+    excerpt: "Version: v1.0_04Nov2021 | PROTOCOL | Title: Autoimmunity and The Role of T Cells in Parkinson’s Disease | (PPMI Whole Blood T cells) | Sponsor: | Michael J. Fox Foundation"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 010 Whole Blood T Cells Substudy

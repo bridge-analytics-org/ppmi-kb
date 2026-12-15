@@ -16,6 +16,18 @@ tags:
   - study
   - online
   - ppmi-026
+genre: reference
+generated:
+  by: antigravity/gemini-2.5
+  at: 2026-12-15T19:45:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/study-design/research-documents-and-sops"
+    title: "PPMI Research Documents & SOPs (ppmi-info.org)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf"
+    title: "PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Title: | Parkinson’s Progression Markers Initiative Online Study (PPMI Online | Study) | Sponsor: | The Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
 ---
 
 # PPMI Online Study (PPMI 026)
