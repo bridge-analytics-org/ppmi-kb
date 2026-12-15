@@ -28,7 +28,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/Protocol_PPMI018_Cognitive%20Activities_v1.0_08March2024_Final%20%285%29.pdf"
     title: "Protocol_PPMI018_Cognitive Activities_v1.0_08March2024_Final"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Cognitive Activities Protocol (018) | Version Date: 08Mar2024_v1.0 | PROTOCOL | Title: | Parkinson’s Progression Markers Initiative Cognitive Activities (PPMI | Cognitive Activities)"
+    excerpt: "PPMI Cognitive Activities Protocol (018) | Date of Protocol: 08March2024 | Final Version: 1.0"
   - resource: "https://www.ppmi-info.org/study-design/sub-studies"
     title: "PPMI Sub-Studies"
     author: organization:mjff-ppmi

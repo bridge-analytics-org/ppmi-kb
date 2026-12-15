@@ -19,7 +19,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/027_LITE%20Protocol_V2.0_26Aug2025_en_US%20%281%29.pdf"
     title: "027_LITE Protocol_V2.0_26Aug2025_en_US"
     author: organization:mjff-ppmi
-    excerpt: "027_LITE Protocol_V2_26Aug2025_en_US Page 1 of 31 | THE MJFF LITE STUDY | PROTOCOL | Title: | The MJFF LRRK2 Investigative Therapeutics Exchange (LITE) Study | The LITE Study"
+    excerpt: "027_LITE Protocol_V2_26Aug2025_en_US Page 1 of 31 | THE MJFF LITE STUDY | PROTOCOL | Title:"
   - resource: "https://www.ppmi-info.org/study-design/sub-studies"
     title: "PPMI Sub-Studies"
     author: organization:mjff-ppmi

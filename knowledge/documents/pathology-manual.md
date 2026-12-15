@@ -22,11 +22,11 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20PathCore%20Operations%20Manual_12.12.22.pdf"
     title: "PPMI PathCore Operations Manual (Dec 12, 2022)"
     author: organization:mjff-ppmi
-    excerpt: "version 12Dec2022 | Operations Manual | PPMI Pathology Core | Tel: 844-280-0036 | Fax: 317-278-1100 | Email: ppmipath@iu.edu"
+    excerpt: "version 12Dec2022 | Operations Manual | PPMI Pathology Core | Tel: 844-280-0036"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20PathCore%20Operations%20Manual_09.20.21.pdf"
     title: "Prior Version (Sep 20, 2021)"
     author: organization:mjff-ppmi
-    excerpt: "version 20Sep2021 | Operations Manual | PPMI Pathology Core | Tel: 844-280-0036 | Fax: 317-278-1100 | Email: ppmipath@iu.edu"
+    excerpt: "version 20Sep2021 | Operations Manual | PPMI Pathology Core | Tel: 844-280-0036"
 ---
 
 # PPMI PathCore Operations Manual

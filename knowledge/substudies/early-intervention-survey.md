@@ -23,7 +23,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/028_SurveyProtocol_%20US_v2.0_22July2025_en_US.pdf"
     title: "Survey Protocol"
     author: organization:mjff-ppmi
-    excerpt: "VERSION 2.0 | 028_SurveyProtocol_US_V2.0_22Jul2025_en_US | PROTOCOL | Study Title: | Preferences and Perspectives on Early Intervention Trials | Sponsor:"
+    excerpt: "028_SurveyProtocol_US_V2.0_22Jul2025_en_US | Date of Protocol: 22 July 2025 | Final Version: 2.0"
   - resource: "https://www.ppmi-info.org/study-design/sub-studies"
     title: "PPMI Sub-Studies"
     author: organization:mjff-ppmi

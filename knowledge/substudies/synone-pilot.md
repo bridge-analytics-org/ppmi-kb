@@ -19,11 +19,11 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/023_SynOne_Protocol_US_final_07OCT2024_en_US.pdf"
     title: "023_SynOne_Protocol_US_final_07OCT2024_en_US"
     author: organization:mjff-ppmi
-    excerpt: "Version Date: 07OCT2024 | PROTOCOL | Title: | SynOne Pilot Project | Sponsor: | Michael J. Fox Foundation for Parkinson’s Research"
+    excerpt: "PROTOCOL | Date of Protocol: October 7, 2024 | Final Version: 1.0"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMISynOneCRF_v09Sep2025pdf.pdf"
     title: "PPMISynOneCRF_v09Sep2025"
     author: organization:mjff-ppmi
-    excerpt: "09/09/2025 1:54pm | projectredcap.org | Specimen Collection and Processing Form | PPMI Syn One: Case Report Form | Site No: | 018 - University of Pennsylvania"
+    excerpt: "09/09/2025 1:54pm | projectredcap.org | Specimen Collection and Processing Form | PPMI Syn One: Case Report Form"
   - resource: "https://www.ppmi-info.org/study-design/sub-studies"
     title: "PPMI Sub-Studies"
     author: organization:mjff-ppmi

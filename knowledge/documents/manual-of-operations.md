@@ -30,7 +30,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Operations%20Manual%20Summary%20of%20Changes_v10.0.pdf"
     title: "Summary of Changes v10.0"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Operations Manual-Summary of Changes | Version 10.0_24Feb2026 | Section # | Section Title | Description of Change | Throughout"
+    excerpt: "PPMI Operations Manual-Summary of Changes | Version 10.0_24Feb2026 | Section # | Section Title"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v9.0_30Jul2025_Final.pdf"
     title: "Operations Manual v9.0"
     author: organization:mjff-ppmi

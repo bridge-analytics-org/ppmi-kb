@@ -40,15 +40,14 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Original-Protocol.pdf"
     title: "Original Protocol PDF (Apr 20, 2010)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
+    excerpt: "PPMI | Date of Protocol: April 20, 2010 | Final Version: 1.2"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Original-Protocol.pdf"
     title: "Original Schedule of Activities"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Study 001 | Schedule of Activities – Parkinson Disease (PD) Subjects | Visit Number | V01 | V02 | V03"
+    excerpt: "PPMI Study 001 | Schedule of Activities – Parkinson Disease (PD) Subjects"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-Original.pdf"
     title: "Original CRF"
     author: organization:mjff-ppmi
-    excerpt: "SITE NO | INITIALS | VISIT DATE | YYYY | PPMI | SOCIO-ECONOMICS"
 ---
 
 # PPMI 1.0 Clinical Protocol (2010–2020)

@@ -34,11 +34,11 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-2.0-Original-Protocol.pdf"
     title: "Original PDF"
     author: organization:mjff-ppmi
-    excerpt: "PPMI 2.0 | Version Date: 08 Apr 2020 | PROTOCOL | Title: | The Parkinson’s Progression Markers Initiative (PPMI) 2.0 Clinical - | Establishing a Deeply Phenotyped PD Cohort"
+    excerpt: "PPMI 2.0 | Date of Protocol: April 08, 2020 | Final Version: 1.0"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf"
     title: "Current Combined PDF"
     author: organization:mjff-ppmi
-    excerpt: "Study Title: The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Establishing a Deeply Phenotyped PD Cohort | Protocol Number: PPMI 002 | Version: 3, dated July 23, 2024"
+    excerpt: "Study Title: The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Final Version: 3, dated July 23, 2024"
 ---
 
 # PPMI 2.0 Clinical Protocol (Protocol 002)

@@ -29,19 +29,18 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-2.pdf"
     title: "Protocol PDF"
     author: organization:mjff-ppmi
-    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
+    excerpt: "PPMI | Date of Protocol: May 19, 2011 | Final Version: 3.0"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Am-2.pdf"
     title: "Schedule of Activities (SOA)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Study 001 | Schedule of Activities – Parkinson Disease (PD) Subjects | Visit Number | V01 | V02 | V03"
+    excerpt: "PPMI Study 001 | Schedule of Activities – Parkinson Disease (PD) Subjects"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-2.pdf"
     title: "Case Report Form (CRF)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI | SCREENING/DEMOGRAPHICS | SUBJECT ID | SITE NO | Copyright © 2007 University of Rochester. All Rights Reserved. | (11/1/10)"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-2.pdf"
     title: "Summary of Protocol Changes (SOPA/SOC)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Protocol and Consent Summary of Changes | Amendment 2 | May 19, 2011 | PD Inclusion | o Changed the criterion for women from 1 item into 2 criteria for clarity. | PD Exclusion"
+    excerpt: "PPMI Protocol and Consent Summary of Changes | Amendment 2 | May 19, 2011 | PD Inclusion"
 ---
 
 # PPMI 1.0 Protocol Amendment 2

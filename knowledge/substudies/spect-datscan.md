@@ -19,11 +19,11 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Original-Protocol.pdf"
     title: "PPMI 1.0 Original Clinical Protocol (Apr 20, 2010)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
+    excerpt: "PPMI | Date of Protocol: April 20, 2010 | Final Version: 1.2"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_004_SPECT_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"
     title: "PPMI 002/004 SPECT Imaging Procedure Manual (Final v1.0, Jan 22, 2025)"
     author: organization:mjff-ppmi
-    excerpt: "SPECT Imaging Procedure Manual | Document Version: | Final v1.0, 22-Jan-2025 | Sponsor: | Michael J. Fox Foundation (MJFF) | Main Study"
+    excerpt: "Protocol Identifier | Final Version: Final v1.0, 22-Jan-2025"
 ---
 
 # PPMI DaTscan SPECT Imaging Substudy

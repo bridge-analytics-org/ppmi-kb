@@ -29,23 +29,23 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/002_Protocol_AM4_v3.0_23July2024_Final.pdf"
     title: "PPMI 002 Protocol AM4 v3.0 (23 Jul 2024)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Clinical Protocol (002) | V3.0_23July2024_AM4 | PROTOCOL | Title: | The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Establishing a Deeply Phenotyped PD Cohort"
+    excerpt: "PPMI Clinical Protocol (002) | Date of Protocol: July 23, 2024 | Final Version: 3.0"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "PD SOA Year 0–5 (AM4)"
     author: organization:mjff-ppmi
-    excerpt: "Screening | Baseline (BL) | V02 | V04 | V05 | V06"
+    excerpt: "Screening | Baseline (BL)"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Prodromal_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "Prodromal SOA Year 0–5 (AM4)"
     author: organization:mjff-ppmi
-    excerpt: "Screening | Baseline (BL) | R01 | V04 | R04 | V06"
+    excerpt: "Screening | Baseline (BL) | R01"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_HC_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "HC SOA Year 0–5 (AM4)"
     author: organization:mjff-ppmi
-    excerpt: "Screening | Baseline (BL) | V02 | V04 | V05 | V06"
+    excerpt: "Screening | Baseline (BL)"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_SOA_OOC_AM4_30Sep2024.pdf"
     title: "Out-of-Clinic (OOC) SOA (AM4)"
     author: organization:mjff-ppmi
-    excerpt: "OOC Annual visit | Consent Activities | As Needed | As Needed | As Needed | General Activities"
+    excerpt: "OOC Annual visit | Consent Activities | As Needed | As Needed"
 ---
 
 # PPMI 002 Clinical Protocol Amendment 4 (v3.0)

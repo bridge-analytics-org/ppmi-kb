@@ -28,15 +28,15 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/ppmi-data-use-agreement.pdf"
     title: "PPMI Data Use Agreement (Current PDF)"
     author: organization:mjff-ppmi
-    excerpt: "Version 5.0 | April 2026 | PPMI Data Use Agreement | I request access to data collected by the Parkinson’s Precision Medicine Initiative (PPMI) for the purpose of | scientific investigation, teaching, or the planning of"
+    excerpt: "Version 5.0 | April 2026 | PPMI Data Use Agreement | I request access to data collected by the Parkinson’s Precision Medicine Initiative (PPMI) for the purpose of"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20Data%20Use%20Agreement_Rev_9Mar2018_Final.pdf"
     title: "PPMI Data Use Agreement Rev 9 Mar 2018"
     author: organization:mjff-ppmi
-    excerpt: "Version 3.0 | February 2018 | PPMI Data Use Agreement | I request access to data collected by the Parkinson’s Progression Markers Initiative (PPMI) for the | purpose of scientific investigation, teaching, or the planning"
+    excerpt: "Version 3.0 | February 2018 | PPMI Data Use Agreement | I request access to data collected by the Parkinson’s Progression Markers Initiative (PPMI) for the"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20Data%20Use%20Agreement_Rev_30Jan2013_clean.pdf"
     title: "PPMI Data Use Agreement Rev 30 Jan 2013"
     author: organization:mjff-ppmi
-    excerpt: "Version 2.0 | January 30, 2013 | PPMI Data Use Agreement | I request access to data collected by The Parkinson’s Progression Markers Initiative (PPMI) for the | purpose of scientific investigation, teaching or the planni"
+    excerpt: "Version 2.0 | January 30, 2013 | PPMI Data Use Agreement | I request access to data collected by The Parkinson’s Progression Markers Initiative (PPMI) for the"
 ---
 
 # PPMI Data Use Agreement

@@ -22,7 +22,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/FOUND_in_PPMI_Protocol_3Sept2025.pdf"
     title: "FOUND in PPMI Protocol (Sep 3, 2025)"
     author: organization:mjff-ppmi
-    excerpt: "FOLLOWUP OF PERSONS WITH NEURODEGENERATIVE DISEASES | (FOUND) in the PARKINSON’S PROGRESSION | MARKERS INITIATIVE (PPMI) | FOUND in PPMI | Caroline M. Tanner, M.D., Ph.D. | University of California - San Francisco"
+    excerpt: "FOLLOWUP OF PERSONS WITH NEURODEGENERATIVE DISEASES | (FOUND) in the PARKINSON’S PROGRESSION | MARKERS INITIATIVE (PPMI) | FOUND in PPMI"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/Enrollment%20questionnaire_FOUND_current.pdf"
     title: "Enrollment Questionnaire"
     author: organization:mjff-ppmi
@@ -34,7 +34,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/RFQ_English_14%20survey%20for%20PPMI_once%2030day%20after%20enrollment.pdf"
     title: "RFQ English 14 Survey"
     author: organization:mjff-ppmi
-    excerpt: "RFQ-U Smoking_Oct2017.Doc | Subject ID: ________________ [ID], Yr of Birth: YYYY [SMyob] | Date Form Completed: [SMDate] MM / DD / YYYY | PD RFQ-U- SMOKING and TOBACCO | The following questions ask about your use of toba"
+    excerpt: "RFQ-U Smoking_Oct2017.Doc | Subject ID: ________________ [ID], Yr of Birth: YYYY [SMyob] | Date Form Completed: [SMDate] MM / DD / YYYY | PD RFQ-U- SMOKING and TOBACCO"
 ---
 
 # FOUND in PPMI Protocol

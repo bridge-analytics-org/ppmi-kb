@@ -27,7 +27,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/ppmi-biospecimen-use-agreement.pdf"
     title: "PPMI Biospecimen Use Agreement (Current PDF)"
     author: organization:mjff-ppmi
-    excerpt: "Revised September, 2020 | PPMI Biospecimen Use Agreement | I request access to biospecimens collected by The Parkinson’s Progression Markers Initiative (PPMI) | for the purpose of scientific investigation and agree to th"
+    excerpt: "Revised September, 2020 | PPMI Biospecimen Use Agreement | I request access to biospecimens collected by The Parkinson’s Progression Markers Initiative (PPMI)"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-Biospecimen-Use-Agreement_April_2019.pdf"
     title: "PPMI Biospecimen Use Agreement (Apr 2019)"
     author: organization:mjff-ppmi

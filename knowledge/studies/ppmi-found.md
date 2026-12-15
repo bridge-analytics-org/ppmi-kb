@@ -31,7 +31,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/RFQ_English_14%20survey%20for%20PPMI_once%2030day%20after%20enrollment.pdf"
     title: "RFQ English 14 Survey (30 days post-enrollment)"
     author: organization:mjff-ppmi
-    excerpt: "RFQ-U Smoking_Oct2017.Doc | Subject ID: ________________ [ID], Yr of Birth: YYYY [SMyob] | Date Form Completed: [SMDate] MM / DD / YYYY | PD RFQ-U- SMOKING and TOBACCO | The following questions ask about your use of toba"
+    excerpt: "RFQ-U Smoking_Oct2017.Doc | Subject ID: ________________ [ID], Yr of Birth: YYYY [SMyob] | Date Form Completed: [SMDate] MM / DD / YYYY | PD RFQ-U- SMOKING and TOBACCO"
 ---
 
 # PPMI FOUND

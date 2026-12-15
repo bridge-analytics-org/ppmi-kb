@@ -19,7 +19,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI006%20Digital_Protocol_V2_02Oct2024_en_US.pdf"
     title: "DPPMI006 Digital Protocol V2"
     author: organization:mjff-ppmi
-    excerpt: "PPMI006 Digital_Protocol_V2_02 Oct2024_en_US | PROTOCOL | Title: | Assessing Motor and Non-Motor Features of Parkinson’s | Disease Using the Roche PD Mobile Application (PPMI"
+    excerpt: "PPMI006 Digital_Protocol_V2_02 Oct2024_en_US | Date of Protocol: October 02, 2024 | Final Version: 2.0"
   - resource: "https://www.ppmi-info.org/study-design/sub-studies"
     title: "PPMI Sub-Studies"
     author: organization:mjff-ppmi

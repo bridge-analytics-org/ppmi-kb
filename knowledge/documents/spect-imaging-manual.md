@@ -28,7 +28,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_004_SPECT_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"
     title: "PPMI 002/004 SPECT Imaging Manual Final v1.0"
     author: organization:mjff-ppmi
-    excerpt: "SPECT Imaging Procedure Manual | Document Version: | Final v1.0, 22-Jan-2025 | Sponsor: | Michael J. Fox Foundation (MJFF) | Main Study"
+    excerpt: "Protocol Identifier | Final Version: Final v1.0, 22-Jan-2025"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI2.0_SPECT_TOM_Final_v6.0_20221201_FE.pdf"
     title: "v6.0 (Dec 1, 2022)"
     author: organization:mjff-ppmi

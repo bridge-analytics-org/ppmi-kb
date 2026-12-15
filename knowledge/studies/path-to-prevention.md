@@ -27,7 +27,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P-013_MP_V3_Amendment%202_Final_synopsis_2026-03-31.pdf"
     title: "Path to Prevention (P2P 013) Master Protocol"
     author: organization:mjff-ppmi
-    excerpt: "P2P-013 Master Protocol V3.0 | Version Date: 27Mar2026 AM2.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: The Michael J. Fox Foundation for Parkinson’s Research | Title and Phase of Master Protocol: Path to Preventi"
+    excerpt: "P2P-013 Master Protocol V3.0 | Version Date: 27Mar2026 AM2.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: The Michael J. Fox Foundation for Parkinson’s Research"
 ---
 
 # Path to Prevention (P2P 013) Platform Trial

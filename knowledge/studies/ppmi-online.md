@@ -27,7 +27,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf"
     title: "PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "PROTOCOL | Title: | Parkinson’s Progression Markers Initiative Online Study (PPMI Online | Study) | Sponsor: | The Michael J. Fox Foundation for Parkinson’s Research (MJFF)"
+    excerpt: "PROTOCOL | Date of Protocol: October 25, 2024 | Final Version: 1.0"
 ---
 
 # PPMI Online Study (PPMI 026)
