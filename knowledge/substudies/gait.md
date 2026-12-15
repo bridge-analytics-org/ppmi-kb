@@ -15,6 +15,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_009_Gait%20Protocol_Final%20V.1.3%2024Nov2025.pdf"
     title: "Gait Protocol v1.3"

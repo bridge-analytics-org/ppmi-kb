@@ -23,6 +23,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf"
     title: "002 Protocol Clarification Letters plus Protocol AM4 v3.0 (Current)"

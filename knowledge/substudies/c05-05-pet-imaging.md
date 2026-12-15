@@ -15,6 +15,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20021%20C05-05%20PET%20Imaging%20Protocol%20V1.1%2022Jan2024.pdf"
     title: "C05-05 PET Imaging Protocol v1.1"

@@ -15,6 +15,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/023_SynOne_Protocol_US_final_07OCT2024_en_US.pdf"
     title: "023_SynOne_Protocol_US_final_07OCT2024_en_US"

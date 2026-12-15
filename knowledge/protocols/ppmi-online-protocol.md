@@ -19,6 +19,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf"
     title: "PPMI 026 Online Protocol Final v1.0 (Oct 25, 2024)"

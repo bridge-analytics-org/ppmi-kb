@@ -1,9 +1,9 @@
 name: validate
 
 # The same gate as `just check`: validate the bundle against LOKF and
-# schema/ppmi.yaml, build the site, run unit + integrity tests, and check
-# external primary-source URLs. Keep the lokf pin in step with the justfile,
-# pages.yml and scripts/export-graph.mjs.
+# schema/ppmi.yaml, build the site, run offline unit + KB integrity tests, and
+# verify that changed concept pages have current OKF v0.3 `verified` entries.
+# Keep the lokf pin in step with the justfile, pages.yml and scripts/export-graph.mjs.
 on:
   push:
     branches: [main]
@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: astral-sh/setup-uv@v7
       - name: Validate the bundle
         run: uvx --from 'lokf[build,shacl]==0.12.0' lokf validate knowledge --check-refs --check-ids --shacl
@@ -28,5 +30,10 @@ jobs:
         run: npm run build
       - name: Run site & KB integrity tests
         run: npm test
-      - name: Verify external primary-source URLs
-        run: node scripts/check-external-links.mjs
+      - name: Verify OKF provenance & verification freshness (offline)
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            node scripts/check-verification-freshness.mjs --changed-against "origin/${{ github.base_ref }}"
+          else
+            node scripts/check-verification-freshness.mjs --all
+          fi

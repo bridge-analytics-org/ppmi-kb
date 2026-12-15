@@ -25,6 +25,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-2.0-AM-1-Protocol.pdf"
     title: "PPMI 2.0 Amendment 1 Protocol PDF"

@@ -15,6 +15,9 @@ genre: reference
 generated:
   by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-11.pdf"
     title: "PPMI 1.0 Protocol Amendment 11 SOC (Apr 1, 2016 — Addition of PPMI Pathology Core / Brain and Tissue Bank)"
