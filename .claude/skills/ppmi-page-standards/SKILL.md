@@ -91,7 +91,7 @@ supersededBy:
 
 # --- OKF v0.3 Provenance & Verification (populates Provenance & review table) ---
 generated:
-  by: antigravity/gemini-2.5   # OKF §7 actor: <tool>/<version> or human:<id>
+  by: antigravity/gemini-4-neon   # OKF §7 actor: <tool>/<version> or human:<id>
   at: 2026-12-15T00:00:00Z     # UTC ISO-8601 timestamp of latest meaningful edit
 revised:                       # optional: record subsequent edits
   by: human:erinrainaldi
@@ -111,7 +111,7 @@ sources:                       # REQUIRED: primary source(s) backing this page
 ### Provenance & Trust-Tier Rules (LOKF 0.12.0)
 
 - **Actor syntax (OKF §7)**: Use `<producer>/<version>` for tools (e.g.,
-  `claude-code/claude-opus-4-5`, `antigravity/gemini-2.5`) and `<scheme>:<id>`
+  `claude-code/claude-opus-4-5`, `antigravity/gemini-4-neon`) and `<scheme>:<id>`
   for people/groups (`human:<github-handle>`, `team:<name>`, `organization:<id>`,
   `process:<id>`). Never use an IRI as an actor string.
 - **Trust tier calculation**:

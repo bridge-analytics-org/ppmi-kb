@@ -21,7 +21,7 @@ tags:
   - protocol-002
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf"
