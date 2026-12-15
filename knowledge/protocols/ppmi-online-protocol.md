@@ -17,7 +17,7 @@ tags:
   - ppmi-026
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/4Expansion_PPMI026%20Online%20Protocol_Finalv1.0_25OCT2024_en_US%20%284%29.pdf"

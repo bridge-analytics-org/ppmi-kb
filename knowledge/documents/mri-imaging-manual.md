@@ -21,7 +21,7 @@ tags:
   - operations-manual
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_MRI_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"

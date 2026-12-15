@@ -13,7 +13,7 @@ tags:
   - ppmi
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final%20%284%29.docx"

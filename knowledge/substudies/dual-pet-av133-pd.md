@@ -13,7 +13,7 @@ tags:
   - ppmi
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_033_Dual_PET_AV-133_in_PD_Protocol_v1.0_25Aug2025_Signed.pdf"

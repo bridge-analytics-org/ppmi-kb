@@ -13,7 +13,7 @@ tags:
   - ppmi
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/028_EarlyInterventionSurvey_US_V1.2_13Nov2025_final.pdf"

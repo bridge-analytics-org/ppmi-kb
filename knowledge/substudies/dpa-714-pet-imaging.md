@@ -13,7 +13,7 @@ tags:
   - ppmi
 genre: reference
 generated:
-  by: antigravity/gemini-2.5
+  by: antigravity/gemini-4-neon
   at: 2026-12-15T19:45:00Z
 sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20019%20DPA-714%20PET%20Imaging%20Study%20Protocol%20v1.1_27_Sep2023.pdf"
