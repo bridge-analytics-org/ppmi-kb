@@ -19,7 +19,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_033_Dual_PET_AV-133_in_PD_Protocol_v1.0_25Aug2025_Signed.pdf"
     title: "Dual PET AV-133 PD rotocol"
     author: organization:mjff-ppmi
-    excerpt: "Version Date: v1.0_25Aug2025 | PROTOCOL | Title: A Comparative Performance Study between High and Standard | Resolution Positron Emission Tomography Camera using [18F]AV-"
+    excerpt: "PROTOCOL | Date of Protocol: 25Aug2025 | Final Version: 1.0"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/Dual%20PET%20AV-133%20in%20PD%20Imaging%20Substudy%20CRF%20Packet%202025-09-17.pdf"
     title: "Dual PET AV-133 PD Imaging Substudy CRF"
     author: organization:mjff-ppmi

@@ -29,15 +29,14 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-12.pdf"
     title: "Protocol PDF"
     author: organization:mjff-ppmi
-    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
+    excerpt: "PPMI | Date of Protocol: June 1, 2017 | Final Version: 13.1"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Am-12.pdf"
     title: "Schedule of Activities (SOA)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI Study 001 | June 1, 2017/Amendment 12 | Schedule of Activities- Parkinson’s Disease (PD) Subjects | Visit Number | V01 | V02"
+    excerpt: "PPMI Study 001 | June 1, 2017/Amendment 12 | Schedule of Activities- Parkinson’s Disease (PD) Subjects"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-12.pdf"
     title: "Case Report Form (CRF)"
     author: organization:mjff-ppmi
-    excerpt: "PHYSICAL ACTIVITY SCALE | FOR THE ELDERLY | ( P A S E ) | 1991 New England Research Institutes, Inc. | 12/20/2012"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-12.pdf"
     title: "Summary of Protocol Changes (SOPA/SOC)"
     author: organization:mjff-ppmi

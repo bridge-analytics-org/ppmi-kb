@@ -64,7 +64,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf"
     title: "PPMI 2.0 (Protocol 002) Amendment 4 v3.0 (Jul 23, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "Study Title: The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Establishing a Deeply Phenotyped PD Cohort | Protocol Number: PPMI 002 | Version: 3, dated July 23, 2024"
+    excerpt: "Study Title: The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Final Version: 3, dated July 23, 2024"
 ---
 
 # PPMI Clinical Longitudinal Study

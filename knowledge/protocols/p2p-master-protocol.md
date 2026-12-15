@@ -23,7 +23,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P-013_MP_V3_Amendment%202_Final_synopsis_2026-03-31.pdf"
     title: "P2P-013 Master Protocol V3 Amendment 2 Synopsis (Mar 31, 2026)"
     author: organization:mjff-ppmi
-    excerpt: "P2P-013 Master Protocol V3.0 | Version Date: 27Mar2026 AM2.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: The Michael J. Fox Foundation for Parkinson’s Research | Title and Phase of Master Protocol: Path to Preventi"
+    excerpt: "P2P-013 Master Protocol V3.0 | Version Date: 27Mar2026 AM2.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: The Michael J. Fox Foundation for Parkinson’s Research"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P-013_MP_V3_Amendment%202_Final_SOA_2026-03-31.pdf"
     title: "P2P-013 Master Protocol V3 Amendment 2 SOA (Mar 31, 2026)"
     author: organization:mjff-ppmi
@@ -34,7 +34,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P%20013_Master%20Protocol_AM1_Synopsis.pdf"
     title: "P2P 013 Master Protocol AM1 Synopsis"
     author: organization:mjff-ppmi
-    excerpt: "P2P-013 Master Protocol V2.0 | Version Date: 29Oct2024_AM1.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: Michael J. Fox Foundation for Parkinson’s Research | Title and Phase of Master Protocol: Path to Prevention ("
+    excerpt: "P2P-013 Master Protocol V2.0 | Version Date: 29Oct2024_AM1.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: Michael J. Fox Foundation for Parkinson’s Research"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P%20013_Master%20Protocol_AM1_SOA.pdf"
     title: "P2P 013 Master Protocol AM1 SOA"
     author: organization:mjff-ppmi

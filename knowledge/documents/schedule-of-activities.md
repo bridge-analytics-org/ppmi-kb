@@ -22,23 +22,23 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "PD SOA Year 0–5 (AM4, Sep 30, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "Screening | Baseline (BL) | V02 | V04 | V05 | V06"
+    excerpt: "Screening | Baseline (BL)"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_PD_SOA_Yr6+_AM4_18Nov2024.pdf"
     title: "PD SOA Year 6+ (AM4, Nov 18, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "R12 | V13 | R13 | V14 | R14 | V15"
+    excerpt: "R12 | V13 | R13 | V14"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Prodromal_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "Prodromal SOA Year 0–5 (AM4, Sep 30, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "Screening | Baseline (BL) | R01 | V04 | R04 | V06"
+    excerpt: "Screening | Baseline (BL) | R01"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_Prodromal_SOA_Yr6+_AM4_18Nov2024.pdf"
     title: "Prodromal SOA Year 6+ (AM4, Nov 18, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "R12 | V13 | R13 | V14 | R14 | V15"
+    excerpt: "R12 | V13 | R13 | V14"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI002_HC_SOA_Yr0to5_AM4_30Sep2024.pdf"
     title: "Healthy Control SOA Year 0–5 (AM4, Sep 30, 2024)"
     author: organization:mjff-ppmi
-    excerpt: "Screening | Baseline (BL) | V02 | V04 | V05 | V06"
+    excerpt: "Screening | Baseline (BL)"
 ---
 
 # PPMI 002 Schedules of Activities (SOA)

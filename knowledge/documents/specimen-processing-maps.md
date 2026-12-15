@@ -36,15 +36,15 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI-CSF-Processing-vs-2.pdf"
     title: "CSF Processing v2"
     author: organization:mjff-ppmi
-    excerpt: "PPMI CSF Processing | Modified on January 15, 2015 | Accessioning | Aliquoting | Storage | Shipping"
+    excerpt: "PPMI CSF Processing | Modified on January 15, 2015 | Accessioning | Aliquoting"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20CSF%20Processing%20PPMI%201.0%20and%202.0.pdf"
     title: "CSF Processing PPMI 1.0 & 2.0"
     author: organization:mjff-ppmi
-    excerpt: "PPMI CSF Processing | Modified on April 30, 2015 | Accessioning | Aliquoting | Storage | Shipping"
+    excerpt: "PPMI CSF Processing | Modified on April 30, 2015 | Accessioning | Aliquoting"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI-DNA-Processing.pdf"
     title: "DNA Processing (PPMI 1.0)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI DNA (Whole Blood and Buffy Coat) Processing | Modified on January 9, 2015 | Accessioning | Aliquoting | Storage | Shipping"
+    excerpt: "PPMI DNA (Whole Blood and Buffy Coat) Processing | Modified on January 9, 2015 | Accessioning | Aliquoting"
 ---
 
 # PPMI Biospecimen Processing Maps Manual

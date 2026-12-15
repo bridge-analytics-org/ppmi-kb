@@ -21,7 +21,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-3.pdf"
     title: "PPMI 1.0 Protocol Amendment 3 (Jul 15, 2011 — SWEDD SOA)"
     author: organization:mjff-ppmi
-    excerpt: "PPMI | Study 001 | Trial No.: | 001 | Title: | The Parkinson’s Progression Markers Initiative (PPMI)"
+    excerpt: "PPMI | Date of Protocol: July 15, 2011 | Final Version: 4.1"
 ---
 
 # SWEDD Cohort (Scans Without Evidence of Dopaminergic Deficit)

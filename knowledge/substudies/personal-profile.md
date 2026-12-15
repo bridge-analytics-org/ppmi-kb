@@ -23,11 +23,11 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/039_Personal%20profile_Survey_v1.0_18Feb2026_en_US.pdf"
     title: "039 Personal profile Survey v1.0"
     author: organization:mjff-ppmi
-    excerpt: "036b_Personal Profile_Survey_v1.0_18Feb2026_en_US | Personal Profile Survey | General Survey Details | Desired display type | 3 Surveys across 3 pages | Full Survey Citation"
+    excerpt: "036b_Personal Profile_Survey_v1.0_18Feb2026_en_US | Personal Profile Survey | General Survey Details | Desired display type"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_039_Protocol_v1.0_19March2026_en_US.pdf"
     title: "PPMI 039 Protocol v1.0"
     author: organization:mjff-ppmi
-    excerpt: "Version: v1.0_19Mar2026 | PROTOCOL | Title: Parkinson’s Progression Markers Initiative (PPMI) Personal | Profile | Sponsor: | Michael J. Fox Foundation for Parkinson’s Research"
+    excerpt: "PROTOCOL | Date of Protocol: March 19, 2026 | Final Version: v1.0_19Mar2026"
   - resource: "https://www.ppmi-info.org/study-design/sub-studies"
     title: "PPMI Sub-Studies"
     author: organization:mjff-ppmi

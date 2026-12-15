@@ -100,12 +100,11 @@ verified:                      # append-only history; only entries >= generated.
   - by: human:erinrainaldi
     at: 2026-12-15T00:00:00Z
 sources:                       # REQUIRED: primary source(s) backing this page
-  - id: amendment-3-pdf        # relative id scoped per concept (LOKF 0.12.0)
-    resource: https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-3.pdf
+  - resource: https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-3.pdf
     title: "PPMI 1.0 Protocol Amendment 3 (Version 4.1, Jul 15, 2011)"
     author: organization:mjff-ppmi
     last_modified: "2011-07-15"
-    excerpt: "Date of Protocol: July 15, 2011; Final Version: 4.1"
+    excerpt: "The Parkinson’s Progression Markers Initiative (PPMI) | Date of Protocol: July 15, 2011 | Final Version: 4.1"
 ---
 ```
 

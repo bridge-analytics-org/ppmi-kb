@@ -25,7 +25,7 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-GCC-Operations-Manual-03-25-2015.pdf"
     title: "Archived GCC Operations Manual (Mar 25, 2015)"
     author: organization:mjff-ppmi
-    excerpt: "Operations Manual | PPMI Genetics Study | March 10, 2015 | PPMI Genetic Coordination Core (GCC) Staff | Site Recruitment | Cheryl A. Halter"
+    excerpt: "Operations Manual | PPMI Genetics Study | March 10, 2015 | PPMI Genetic Coordination Core (GCC) Staff"
 ---
 
 # PPMI Genetics Operations Manual

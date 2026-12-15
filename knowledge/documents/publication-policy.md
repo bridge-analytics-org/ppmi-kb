@@ -32,19 +32,19 @@ sources:
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/ppmi-publication-policy-Nov-2019.pdf"
     title: "PPMI Publication Policy (Nov 2019)"
     author: organization:mjff-ppmi
-    excerpt: "Revised November 2019 | PPMI Publications Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of | the PPMI Steering Committee (SC), the Industry Scientific Advis"
+    excerpt: "Revised November 2019 | PPMI Publications Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/ppmi-publication-policy-April-2019.pdf"
     title: "PPMI Publication Policy (Apr 2019)"
     author: organization:mjff-ppmi
-    excerpt: "Revised April 2019 | PPMI Publication Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of the | PPMI Steering Committee (SC), the Industry Scientific Advisory"
+    excerpt: "Revised April 2019 | PPMI Publication Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of the"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI_Publication_Policy_2019January.pdf"
     title: "PPMI Publication Policy (Jan 2019)"
     author: organization:mjff-ppmi
-    excerpt: "Revised January 2019 | PPMI Publications Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of the | PPMI Steering Committee (SC), the Industry Scientific Adviso"
+    excerpt: "Revised January 2019 | PPMI Publications Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of the"
   - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI_Publication_Policy_2017July_Clean.pdf"
     title: "PPMI Publication Policy (Jul 2017)"
     author: organization:mjff-ppmi
-    excerpt: "Revised July 2017 | PPMI Publications Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of the | PPMI Steering Committee (SC), the Industry Scientific Advisory"
+    excerpt: "Revised July 2017 | PPMI Publications Policy | Introduction | Publication of Parkinson’s Progression Markers Initiative (PPMI) data is a major goal of the"
 ---
 
 # PPMI Publication Policy
