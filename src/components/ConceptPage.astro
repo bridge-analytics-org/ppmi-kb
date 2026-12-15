@@ -68,7 +68,7 @@ const fields = fieldsOf(vocabulary, d.type)
   .filter((field: Record<string, any>) => field.values.length > 0);
 const searchLink = (key: string, value: string) => `${href('/search')}?${new URLSearchParams({ [key]: value })}`;
 const permalink = new URL(Astro.url.pathname, Astro.site).href;
-const citation = `${titleOf(entry)}. BAE Curation Knowledge Base. ${permalink}`;
+const citation = `${titleOf(entry)}. PPMI Study Knowledge Base. ${permalink}`;
 const repositoryUrl = String(siteConfig.repositoryUrl ?? '').replace(/\/$/, '');
 const webUrl = (value: unknown) => /^https?:\/\//i.test(String(value ?? '')) ? String(value) : '';
 const resourceUrl = webUrl(d.resource);
