@@ -161,7 +161,7 @@ test('protocols, amendments, and study documents have valid ISO dates and symmet
 });
 
 test('no internal links, other org repo URLs, or local workstation paths leak into public content', () => {
-  const leakRe = /fibery\.io|bridge-analytics-org\/(?!ppmi-kb\b)[a-z0-9._-]+|\/(?:Users|home)\/[a-z0-9._-]+\//i;
+  const leakRe = /fibery\.io|bridge-analytics-org\/(?!ppmi-kb(?![a-z0-9._-]))[a-z0-9._-]+|\/(?:Users|home)\/[a-z0-9._-]+\//i;
   const leaks = [];
   const files = [
     ...ALL_KB_MD,
