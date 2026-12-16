@@ -26,6 +26,22 @@ tags:
   - protocol
   - ppmi-2.0
   - protocol-002
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-2.0-Original-Protocol.pdf"
+    title: "Original PDF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI 2.0 | Date of Protocol: April 08, 2020 | Final Version: 1.0"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/002%20Protocol%20Clarification%20Letters%20plus%20Protocol%20AM4_v3.0.pdf"
+    title: "Current Combined PDF"
+    author: organization:mjff-ppmi
+    excerpt: "Study Title: The Parkinson’s Progression Markers Initiative (PPMI) Clinical - | Final Version: 3, dated July 23, 2024"
 ---
 
 # PPMI 2.0 Clinical Protocol (Protocol 002)

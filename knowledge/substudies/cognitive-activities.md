@@ -11,6 +11,30 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final%20%284%29.docx"
+    title: "018_PDMedicationsQuestionnaire_US_v2.0_29Aug2024_en_US_final"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/018_Questionnaire1_US_v1.0_11July2024_en_US%20%286%29.docx"
+    title: "018_Questionnaire1_US_v1.0_11July2024_en_US"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/018_Session%20Follow-up%20Survey_US_v4.0_en_US_12-Dec-2024_Final%20clean%20%285%29.docx"
+    title: "018_Session Follow-up Survey_US_v4.0_en_US_12-Dec-2024_Final clean"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/Protocol_PPMI018_Cognitive%20Activities_v1.0_08March2024_Final%20%285%29.pdf"
+    title: "Protocol_PPMI018_Cognitive Activities_v1.0_08March2024_Final"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Cognitive Activities Protocol (018) | Date of Protocol: 08March2024 | Final Version: 1.0"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 018 Cognitive Activities Substudy

@@ -11,6 +11,21 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/027_LITE%20Protocol_V2.0_26Aug2025_en_US%20%281%29.pdf"
+    title: "027_LITE Protocol_V2.0_26Aug2025_en_US"
+    author: organization:mjff-ppmi
+    excerpt: "027_LITE Protocol_V2_26Aug2025_en_US Page 1 of 31 | THE MJFF LITE STUDY | PROTOCOL | Title:"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 027 LITE Substudy

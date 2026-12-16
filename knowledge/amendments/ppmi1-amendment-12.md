@@ -21,6 +21,29 @@ tags:
   - amendment
   - ppmi-1.0
   - clinical-protocol
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-12.pdf"
+    title: "Protocol PDF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Date of Protocol: June 1, 2017 | Final Version: 13.1"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Am-12.pdf"
+    title: "Schedule of Activities (SOA)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Study 001 | June 1, 2017/Amendment 12 | Schedule of Activities- Parkinson’s Disease (PD) Subjects"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-12.pdf"
+    title: "Case Report Form (CRF)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-12.pdf"
+    title: "Summary of Protocol Changes (SOPA/SOC)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Amendment 12: Summary of Changes | Protocol | 1. Planned Date of Trial extended to Sept. 30, 2020 (page 1) | 2. Unaffected Genetic Cohort inclusion criteria‐ age of eligibility changed to 45 for LRRK2"
 ---
 
 # PPMI 1.0 Protocol Amendment 12

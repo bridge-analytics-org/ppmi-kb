@@ -11,6 +11,25 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_030_Dual_PET_AV133_in_Prodromal_PD_Protocol_v1.0_16July2025_Signed.pdf"
+    title: "PPMI 030 Dual PET AV133 in Prodromal PD Protocol v1.0_16"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Date of Protocol: 16July2025 | Final Version: 1.0"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/Dual%20PET%20AV-133%20in%20Prodromal%20Imaging%20Substudy%20CRF%20Packet%202025-09-17.pdf"
+    title: "Dual PET AV-133 Prodromal CRF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (Dual PET AV-133 in Prodromal Imaging Substudy) Adverse Event In-Clinic Assessment v0.3 2025-08-12 | PPMI Dual PET AV-133 in Prodromal Imaging Substudy"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 030 Dual PET AV-133 in Prodromal PD Substudy

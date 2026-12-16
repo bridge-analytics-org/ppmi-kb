@@ -11,6 +11,28 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/020_Symptom%20Map_example.pdf"
+    title: "020_Symptom Map_example"
+    author: organization:mjff-ppmi
+    excerpt: "ANY CHANGES | FROM NORMAL | IN PAST 5 YEARS | P34_1274"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI020_Mapping%20Symptoms_survey.docx"
+    title: "PPMI020_Mapping Symptoms_survey"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI020_PPMI%20Mapping%20Symptoms%20Protocol%20v1.0_22Mar2024%20%281%29.pdf"
+    title: "PPMI020_PPMI Mapping Symptoms Protocol v1.0_22Mar2024"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Date of Protocol: March 22, 2024 | Final Version: 1.0"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 020 Mapping Meaningful Symptoms Substudy

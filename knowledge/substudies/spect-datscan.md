@@ -11,6 +11,22 @@ substudyOf:
 study_status: Active
 start_date: "2010-04-20"
 status: stable
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Original-Protocol.pdf"
+    title: "PPMI 1.0 Original Clinical Protocol (Apr 20, 2010)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Date of Protocol: April 20, 2010 | Final Version: 1.2"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_004_SPECT_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"
+    title: "PPMI 002/004 SPECT Imaging Procedure Manual (Final v1.0, Jan 22, 2025)"
+    author: organization:mjff-ppmi
+    excerpt: "Protocol Identifier | Final Version: Final v1.0, 22-Jan-2025"
 ---
 
 # PPMI DaTscan SPECT Imaging Substudy
