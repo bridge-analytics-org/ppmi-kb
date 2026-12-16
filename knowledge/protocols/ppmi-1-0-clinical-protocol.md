@@ -32,6 +32,25 @@ tags:
   - protocol
   - ppmi-1.0
   - archived
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Original-Protocol.pdf"
+    title: "Original Protocol PDF (Apr 20, 2010)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Date of Protocol: April 20, 2010 | Final Version: 1.2"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Original-Protocol.pdf"
+    title: "Original Schedule of Activities"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Study 001 | Schedule of Activities – Parkinson Disease (PD) Subjects"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-Original.pdf"
+    title: "Original CRF"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 1.0 Clinical Protocol (2010–2020)

@@ -19,6 +19,34 @@ tags:
   - imaging
   - mri
   - operations-manual
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_002_MRI_Imaging_Manual_Final_v1.0_20250122_Executed-1.pdf"
+    title: "PPMI 002 MRI Imaging Manual Final v1.0"
+    author: organization:mjff-ppmi
+    excerpt: "Protocol Identifier | Final Version: Final v1.0, 22-Jan-2025"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI2.0_002_MRI_TOM_Final_v4.0_20221118_FE.pdf"
+    title: "v4.0 (Nov 18, 2022)"
+    author: organization:mjff-ppmi
+    excerpt: "Protocol Identifier | Final Version: Version 1.1; 11-Nov-2021"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI2.0_002_MRI_TOM_Final_v3.0_20210727.pdf"
+    title: "v3.0 (Jul 27, 2021)"
+    author: organization:mjff-ppmi
+    excerpt: "MRI Technical Operations Manual | Document Version | Final v3.0; 27-Jul-2021 | Sponsor"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI2.0_MRI_TOM_Final_FullyExecuted_v2.0_20200807.pdf"
+    title: "v2.0 (Aug 7, 2020)"
+    author: organization:mjff-ppmi
+    excerpt: "MRI Technical Operations Manual | Document Version | Final v2.0; 07-Aug-2020 | Sponsor"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI-MRI-Operations-Manual-V7.pdf"
+    title: "PPMI 1.0 MRI Operations Manual V7"
+    author: organization:mjff-ppmi
+    excerpt: "MRI | Technical Operations Manual | Final Version 7.0 | 20.January.2015"
 ---
 
 # PPMI 002 MRI Imaging Procedure Manual

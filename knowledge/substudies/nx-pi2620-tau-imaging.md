@@ -11,6 +11,34 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/029Protocol_NXPI2620PD_12June2025_Final.pdf"
+    title: "029Protocol_NXPI2620PD_12June2025_Final"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Date of Protocol: 12June2025 | Final Version: 2.0"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20%28NX%20PI-2620%20Tau%20Imaging%20Substudy%29%20Adverse%20Event%20In-Clinic%20Assessment%20v0.91%202025-04-17.pdf"
+    title: "PPMI (NX PI-2620 Tau Imaging Substudy) Adverse Event In-Clinic Assessment v0.91 2025-04-17"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (NX PI-2620 Tau Imaging Substudy) Adverse Event In-Clinic Assessment v0.91 2025-04-17 | PPMI NX PI-2620 Tau Imaging Substudy | Adverse Event In-Clinic Assessment"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20%28NX%20PI-2620%20Tau%20Imaging%20Substudy%29%20Adverse%20Event%20Telephone%20Assessment%20v0.9%202025-04-01.pdf"
+    title: "PPMI (NX PI-2620 Tau Imaging Substudy) Adverse Event Telephone Assessment v0.9 2025-04-01"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (NX PI-2620 Tau Imaging Substudy) Adverse Event Telephone Assessment v0.9 2025-04-01 | PPMI NX PI-2620 Tau Imaging Substudy | Adverse Event Telephone Assessment"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20%28NX%20PI-2620%20Tau%20Imaging%20Substudy%29%20Conclusion%20of%20Study%20Participation%20v0.91%202025-04-23.pdf"
+    title: "PPMI (NX PI-2620 Tau Imaging Substudy) Conclusion of Study Participation v0.91 2025-04-23"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (NX PI-2620 Tau Imaging Substudy) Conclusion of Study Participation v0.91 2025-04-23 | PPMI NX PI-2620 Tau Imaging Substudy | Conclusion of Study Participation"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20%28NX%20PI-2620%20Tau%20Imaging%20Substudy%29%20Documentation%20of%20Informed%20Consent%20v0.9%202025-04-01.pdf"
+    title: "PPMI (NX PI-2620 Tau Imaging Substudy) Documentation of Informed Consent v0.9 2025-04-01"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (NX PI-2620 Tau Imaging Substudy) Documentation of Informed Consent v0.9 2025-04-01 | PPMI NX PI-2620 Tau Imaging Substudy | Documentation of Informed Consent"
 ---
 
 # PPMI 029 NX PI-2620 Tau Imaging Substudy

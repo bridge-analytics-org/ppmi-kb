@@ -11,6 +11,21 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI006%20Digital_Protocol_V2_02Oct2024_en_US.pdf"
+    title: "DPPMI006 Digital Protocol V2"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI006 Digital_Protocol_V2_02 Oct2024_en_US | Date of Protocol: October 02, 2024 | Final Version: 2.0"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 006 Digital Health Substudy

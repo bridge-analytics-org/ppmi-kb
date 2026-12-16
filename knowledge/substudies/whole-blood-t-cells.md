@@ -11,6 +11,21 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI010_Whole_Blood_T_cells_Protocol_v1.0_04Nov2021_Final.pdf"
+    title: "Whole Blood T cells Protocol v1.0"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Date of Protocol: November 4, 2021 | Final Version: v1.0_04Nov2021"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 010 Whole Blood T Cells Substudy

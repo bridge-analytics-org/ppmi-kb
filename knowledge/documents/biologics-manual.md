@@ -18,6 +18,34 @@ tags:
   - document
   - biospecimen
   - operations-manual
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Biologics%20Manual_Aug2026.pdf"
+    title: "PPMI Biologics Manual (Aug 2026)"
+    author: organization:mjff-ppmi
+    excerpt: "Parkinson’s Precision Medicine Initiative (PPMI) | Final Version: August 2026"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_Biologics_Manual_Feb2026.pdf"
+    title: "PPMI Biologics Manual (Feb 2026)"
+    author: organization:mjff-ppmi
+    excerpt: "Parkinson’s Progression Markers Initiative (PPMI) | Final Version: Feb 2026"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Biologics%20Manual%20of%20Procedures%20V12.pdf"
+    title: "Biologics MOP V12"
+    author: organization:mjff-ppmi
+    excerpt: "Version 12.0 | Parkinson’s Progression Markers | Initiative (PPMI) | Biospecimen Collection, Processing, and Shipment Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Biologics%20Manual%20V11FEB2025.pdf"
+    title: "Biologics Manual V11 (Feb 2025)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Biospecimen Collection, Processing, and Shipment Manual | Parkinson’s Progression Markers | Initiative (PPMI) | Biospecimen Collection, Processing, and Shipment Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/PPMI%20Biologics%20Manual_Version%207.0.pdf"
+    title: "Version 7.0"
+    author: organization:mjff-ppmi
+    excerpt: "Parkinson’s Progression Markers | Initiative (PPMI) | Biospecimen Collection, Processing, and Shipment Manual | of Procedures"
 ---
 
 # PPMI Biologics Manual

@@ -16,6 +16,21 @@ tags:
   - study
   - p2p
   - platform-trial
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/study-design/research-documents-and-sops"
+    title: "PPMI Research Documents & SOPs (ppmi-info.org)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/P2P-013_MP_V3_Amendment%202_Final_synopsis_2026-03-31.pdf"
+    title: "Path to Prevention (P2P 013) Master Protocol"
+    author: organization:mjff-ppmi
+    excerpt: "P2P-013 Master Protocol V3.0 | Version Date: 27Mar2026 AM2.0 | 4. PROTOCOL SYNOPSIS | Name of Sponsor/Company: The Michael J. Fox Foundation for Parkinson’s Research"
 ---
 
 # Path to Prevention (P2P 013) Platform Trial

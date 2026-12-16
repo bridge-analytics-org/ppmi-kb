@@ -18,6 +18,34 @@ tags:
   - document
   - governance
   - operations-manual
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v10.0_24.pdf"
+    title: "Clinical Study Operations Manual v10.0"
+    author: organization:mjff-ppmi
+    excerpt: "v10.0_24Feb2026 | PPMI | Operations | Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Operations%20Manual%20Summary%20of%20Changes_v10.0.pdf"
+    title: "Summary of Changes v10.0"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Operations Manual-Summary of Changes | Version 10.0_24Feb2026 | Section # | Section Title"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v9.0_30Jul2025_Final.pdf"
+    title: "Operations Manual v9.0"
+    author: organization:mjff-ppmi
+    excerpt: "v9.0_30Jul2025 | PPMI | Operations | Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v8.2_28Jan2025.pdf"
+    title: "Operations Manual v8.2"
+    author: organization:mjff-ppmi
+    excerpt: "v8.2_28Jan2025 | PPMI | Operations | Manual"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI%20Clinical%20Study%20Operations%20Manual_v7._13Sep2023_final.pdf"
+    title: "v7.0 Sep 2023"
+    author: organization:mjff-ppmi
+    excerpt: "Version 7.1_13Sep2023 | PPMI | Operations | Manual"
 ---
 
 # PPMI Clinical Study Operations Manual

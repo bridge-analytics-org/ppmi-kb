@@ -11,6 +11,25 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/PPMI_Early%20Imaging%20Protocol_AM2_v3.1_08Feb2023_Final.pdf"
+    title: "PPMI Early Imaging Protocol v3.1"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Date of Protocol: 08Feb2023 | Final Version: 3.1"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/Early%20Imaging%20Substudy%20CRF%20Packet%202023-11-10.pdf"
+    title: "Early Imaging CRF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (Early Imaging Substudy) Adverse Event In-Clinic Assessment v1.0 2023-01-05 | PPMI Early Imaging Substudy | Adverse Event In-Clinic Assessment"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI Early Imaging Substudy ([18F] AV-133 and DaTscan)

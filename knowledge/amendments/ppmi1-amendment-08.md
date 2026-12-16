@@ -21,6 +21,29 @@ tags:
   - amendment
   - ppmi-1.0
   - clinical-protocol
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-8.pdf"
+    title: "Protocol PDF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Date of Protocol: May 12, 2014 | Final Version: 9.0"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Am-8.pdf"
+    title: "Schedule of Activities (SOA)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Study 001 | May 12, 2014/Amendment 8 | Schedule of Activities – Parkinson Disease (PD) Subjects"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-8.pdf"
+    title: "Case Report Form (CRF)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-8.pdf"
+    title: "Summary of Protocol Changes (SOPA/SOC)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Protocol and Consent Summary of Changes | Amendment 8 | Date May 12, 2014; Version 9.0 | PROTOCOL:"
 ---
 
 # PPMI 1.0 Protocol Amendment 8

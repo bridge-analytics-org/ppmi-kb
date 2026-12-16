@@ -21,6 +21,28 @@ tags:
   - amendment
   - ppmi-1.0
   - clinical-protocol
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/Amendment-10.pdf"
+    title: "Protocol PDF"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | Date of Protocol: October 5, 2015 | Final Version: 11.0"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOA-Am-10.pdf"
+    title: "Schedule of Activities (SOA)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/CRF-10.pdf"
+    title: "Case Report Form (CRF)"
+    author: organization:mjff-ppmi
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/archives/SOC-Am-10.pdf"
+    title: "Summary of Protocol Changes (SOPA/SOC)"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI Protocol and Consent Summary of Changes | Amendment 10 | Date October 5, 2015; Version 11.0 | PROTOCOL:"
 ---
 
 # PPMI 1.0 Protocol Amendment 10

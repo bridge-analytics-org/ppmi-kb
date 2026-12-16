@@ -27,6 +27,14 @@ validate:
 # What CI runs: validate the bundle, then build the site
 check: validate site
 
+# Check live external primary-source URLs on demand (local authoring tool)
+check-links:
+    node scripts/check-external-links.mjs
+
+# Offline check that all concepts have structured sources and current verified[] timestamps
+check-verified:
+    node scripts/check-verification-freshness.mjs --all
+
 # Refresh schema/lokf.yaml from the pinned toolkit (run after changing the pin above)
 sync-schema:
     uvx --from '{{lokf}}' python -c "from importlib.resources import files; import shutil; shutil.copyfile(str(files('lokf') / 'data' / 'lokf.yaml'), 'schema/lokf.yaml')"

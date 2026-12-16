@@ -11,6 +11,25 @@ substudyOf:
 tags:
   - substudy
   - ppmi
+genre: reference
+generated:
+  by: antigravity/gemini-4-neon
+  at: 2026-12-15T19:45:00Z
+verified:
+  - by: antigravity/gemini-4-neon
+    at: 2026-12-15T23:40:00Z
+sources:
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/032_FD4%20Tracer%20Protocol_V2.0_24April2026-FINAL_signed.pdf"
+    title: "032 FD4 Tracer Protocol"
+    author: organization:mjff-ppmi
+    excerpt: "PROTOCOL | Date of Protocol: 24 April 2026 | Final Version: 2.0"
+  - resource: "https://www.ppmi-info.org/sites/default/files/docs/FD4TracerSubstudyCRFPacket20260402.pdf"
+    title: "FD4 Tracer Substudy CRF Packet"
+    author: organization:mjff-ppmi
+    excerpt: "PPMI | (FD4 Tracer Substudy) Adverse Event In-Clinic Assessment v0.1 2025-08-20 | PPMI FD4 Tracer Substudy | Adverse Event In-Clinic Assessment"
+  - resource: "https://www.ppmi-info.org/study-design/sub-studies"
+    title: "PPMI Sub-Studies"
+    author: organization:mjff-ppmi
 ---
 
 # PPMI 032 [18F]FD4 Alpha-Synuclein PET Substudy
