@@ -160,8 +160,8 @@ test('protocols, amendments, and study documents have valid ISO dates and symmet
   assert.deepEqual(errors, [], errors.join('\n'));
 });
 
-test('no private-repo references or local workstation paths leak into public content', () => {
-  const leakRe = /bae-curation-kb|ppmi-kb-tier-1|\/Users\/[a-z0-9._-]+\//i;
+test('no internal links, other org repo URLs, or local workstation paths leak into public content', () => {
+  const leakRe = /fibery\.io|bridge-analytics-org\/(?!ppmi-kb\b)[a-z0-9._-]+|\/(?:Users|home)\/[a-z0-9._-]+\//i;
   const leaks = [];
   const files = [
     ...ALL_KB_MD,
