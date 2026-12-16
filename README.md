@@ -146,6 +146,14 @@ The site deploys automatically via `.github/workflows/pages.yml` on every push t
 
 ---
 
+## Source Attribution
+
+Study-level summaries and structured metadata in this knowledge base are derived from publicly available study documentation published by the **Parkinson's Progression Markers Initiative (PPMI)**, sponsored by **The Michael J. Fox Foundation for Parkinson's Research (MJFF)**, at [ppmi-info.org](https://www.ppmi-info.org/study-design/research-documents-and-sops).
+
+This repository does **not** redistribute source protocols, SOPs, CRFs, or scraped tables from `ppmi-info.org`. All linked source documents remain the property of PPMI / MJFF, are hosted at `ppmi-info.org`, and are outside the scope of this repository's license. Maintainers refreshing local reference copies can run `scripts/fetch-ppmi-docs.py` locally (output is gitignored under `sources/ppmi-info/`).
+
+---
+
 ## License
 
 Content CC-BY-4.0. Built on open standards with [LOKF](https://lokf.nolan-nichols.com).
