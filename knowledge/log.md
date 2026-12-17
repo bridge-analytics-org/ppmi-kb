@@ -2,7 +2,7 @@
 
 ## 2026-12-15
 
-- **Full Baseline Verification Completed** (tracked in [Fibery Story #837](https://bridgeanalytics.fibery.io/Platform_Management/Story/837)):
+- **Full Baseline Verification Completed**:
   - Added repo authoring skill [`.claude/skills/ppmi-page-standards/SKILL.md`](../.claude/skills/ppmi-page-standards/SKILL.md) defining LOKF 0.12.0 / OKF v0.3 metadata & provenance standards.
   - Backfilled all **72/72 concept pages** with `genre`, `generated` (`by: antigravity/gemini-4-neon`), structured `sources:` (**237** live sources with **178** high-signal verbatim PDF cover excerpts), and baseline `verified:` attestations (`2026-12-15T23:40:00Z`, yielding LOKF `machine-confirmed` trust tier until human review).
   - Baseline check results: `lokf validate --strict --shacl` (**72/72 OK**, 0 warnings), `npm run build` (**273 pages**, 0 broken internal links/assets), `npm test` (**46/46 tests green**), `just check-links` (**215/215 live external URLs HTTP < 400**; 5 documented upstream-404 `022_*` RaD-PD links skipped).
