@@ -3,14 +3,20 @@ name: validate
 # The same gate as `just check`: validate the bundle against LOKF and
 # schema/ppmi.yaml, build the site, run offline unit + KB integrity tests, and
 # verify that changed concept pages have current OKF v0.3 `verified` entries.
+# On a pull request it also checks that every new `human:<handle>` attestation
+# names the pull request's author or a reviewer who approved its latest commit;
+# it runs again when a review is submitted or dismissed, so an approval counts.
 # Keep the lokf pin in step with the justfile, pages.yml and scripts/export-graph.mjs.
 on:
   push:
     branches: [main]
   pull_request:
+  pull_request_review:
+    types: [submitted, dismissed]
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   check:
@@ -32,8 +38,24 @@ jobs:
         run: npm test
       - name: Verify OKF provenance & verification freshness (offline)
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            node scripts/check-verification-freshness.mjs --changed-against "origin/${{ github.base_ref }}"
+          if [ "${{ github.event_name }}" != "push" ]; then
+            node scripts/check-verification-freshness.mjs --changed-against "origin/${{ github.event.pull_request.base.ref }}"
           else
             node scripts/check-verification-freshness.mjs --all
           fi
+      - name: Verify human attestations are by the PR author or an approving reviewer
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: |
+          approvers=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER/reviews" --paginate \
+            | jq -s -r --arg sha "$HEAD_SHA" '
+                add
+                | map(select(.state == "APPROVED" or .state == "CHANGES_REQUESTED" or .state == "DISMISSED"))
+                | group_by(.user.login) | map(last)
+                | map(select(.state == "APPROVED" and .commit_id == $sha) | .user.login) | join(" ")')
+          ATTESTERS="$PR_AUTHOR $approvers" node scripts/check-human-attestations.mjs --changed-against "origin/$BASE_REF"
