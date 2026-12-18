@@ -5,7 +5,7 @@ message: >-
 title: PPMI Study Knowledge Base
 type: dataset
 authors:
-  - name: Bridge Analytics
+  - name: Bridge Analytics Data and Scientific Services, Inc.
 repository-code: https://github.com/bridge-analytics-org/ppmi-kb
 url: https://bridge-analytics-org.github.io/ppmi-kb/
 license:
