@@ -83,18 +83,20 @@ function main() {
   const base = git(['merge-base', args[idx + 1], 'HEAD']).trim();
   const attesters = (process.env.ATTESTERS ?? '').split(/[\s,]+/).filter(Boolean);
 
-  const pages = git(['diff', '--name-only', '--diff-filter=AMR', base, 'HEAD', '--', 'knowledge/'])
+  // -M pairs a renamed page with its old path, so its existing attestations
+  // are not counted as newly added.
+  const pages = git(['diff', '--name-status', '-M', '--diff-filter=AMR', base, 'HEAD', '--', 'knowledge/'])
     .split(/\r?\n/)
-    .filter((f) => f.endsWith('.md') && existsSync(path.join(ROOT, f)))
-    .map((file) => {
-      let baseText = null;
-      try {
-        baseText = git(['show', `${base}:${file}`]);
-      } catch {
-        // New or renamed page: every human attestation on it counts as added.
-      }
-      return { file, baseText, headText: readFileSync(path.join(ROOT, file), 'utf8') };
-    });
+    .filter(Boolean)
+    .map((line) => line.split('\t'))
+    .map(([status, oldPath, newPath]) => ({ file: newPath ?? oldPath, basePath: status.startsWith('A') ? null : oldPath }))
+    .filter(({ file }) => file.endsWith('.md') && existsSync(path.join(ROOT, file)))
+    .map(({ file, basePath }) => ({
+      file,
+      // A new page has no base copy: every human attestation on it counts as added.
+      baseText: basePath ? git(['show', `${base}:${basePath}`]) : null,
+      headText: readFileSync(path.join(ROOT, file), 'utf8'),
+    }));
 
   const added = pages.flatMap((p) => addedHumanAttestations(p.baseText, p.headText));
   const violations = findViolations(pages, attesters);
