@@ -1,0 +1,41 @@
+PPMI Study Knowledge Base (ppmi-kb)
+Copyright 2026 Bridge Analytics
+
+This repository is dual-licensed by kind of material.
+
+Software: Apache License, Version 2.0 (see LICENSE). This covers the site
+(src/, astro.config.mjs, site.config.mjs, the remark-*.mjs plugins), the
+scripts (scripts/), the tests (tests/), the build and CI configuration
+(justfile, package.json, pyproject.toml, lokf.views.yaml, .github/) and the
+agent skills (.claude/skills/).
+
+Content: Creative Commons Attribution 4.0 International (see
+LICENSE-CC-BY-4.0). This covers the knowledge bundle (knowledge/), the domain
+schema (schema/ppmi.yaml), the documentation (README.md and the other
+top-level Markdown files) and the artifacts generated from the bundle and
+schema (the published site pages, graph.jsonld, RDF and table exports).
+Suggested attribution: "PPMI Study Knowledge Base, Bridge Analytics,
+https://github.com/bridge-analytics-org/ppmi-kb, CC-BY-4.0".
+
+Third-party material
+
+schema/lokf.yaml is the LOKF (Linked Open Knowledge Format) core schema,
+Copyright 2026 Nolan Nichols, licensed under CC-BY-4.0. The site, scripts and
+agent skills derive from the LOKF toolkit's scaffold, Copyright 2026 Nolan
+Nichols, licensed under the Apache License, Version 2.0.
+See https://github.com/nicholsn/lokf.
+
+Source documents are not part of this repository and are not covered by
+either license. The protocols, amendments, manuals, SOPs, case report forms
+and policies that the knowledge base cites and links to are published by the
+Parkinson's Progression Markers Initiative (PPMI) at ppmi-info.org and remain
+the property of their owners. Short verbatim excerpts quoted in `sources:`
+frontmatter identify the cited document and are attributed to it.
+
+This project is independent. It is not affiliated with, sponsored by, or
+endorsed by PPMI or The Michael J. Fox Foundation for Parkinson's Research.
+"PPMI" and "The Michael J. Fox Foundation" are names of their respective
+owners, used here only to identify the study being described.
+
+The knowledge base describes a research study. It is not medical advice and
+is not a substitute for the source documents, which are authoritative.

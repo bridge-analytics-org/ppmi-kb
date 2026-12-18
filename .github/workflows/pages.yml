@@ -6,9 +6,10 @@ name: pages
 # validation is never published. Keep the lokf pin in step with the justfile,
 # validate.yml and scripts/export-graph.mjs.
 #
-# Settings -> Pages uses "GitHub Actions" as its source, and the site is
-# private: only people who can read this repository can open it, at the root
-# of its *.pages.github.io host (hence base "/" in astro.config.mjs).
+# Settings -> Pages uses "GitHub Actions" as its source. The build reads the
+# repository's Pages URL and passes it to astro.config.mjs as SITE_URL, so the
+# site and base are right both for a public project page (/ppmi-kb) and for a
+# private Pages site (the root of a generated *.pages.github.io host).
 on:
   push:
     branches: [main]
@@ -37,6 +38,10 @@ jobs:
       - name: Validate the bundle
         run: uvx --from 'lokf[build,shacl]==0.12.0' lokf validate knowledge --check-refs --check-ids --shacl
       - run: npm ci
+      - name: Read the Pages URL
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "SITE_URL=$(gh api "repos/$GITHUB_REPOSITORY/pages" -q .html_url)" >> "$GITHUB_ENV"
       - run: npm run build
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:

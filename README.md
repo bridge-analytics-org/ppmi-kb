@@ -136,13 +136,25 @@ To add a new protocol version or amendment:
 
 ---
 
+## Trust tiers
+
+Every concept page ends with a **Provenance and review** section that shows who generated the page, its sources, and a **Trust tier** derived from the page's `verified:` entries:
+
+- **`human-reviewed`**: a named person (`human:<github-handle>`) has read the page against its cited source documents and attested that it matches.
+- **`machine-confirmed`**: an automated agent checked the page's dates, versions and criteria against the excerpts in `sources:`, and no person has yet reviewed it. Treat it as a careful draft.
+- **`unverified`**: nothing has attested the page since it was generated or last revised.
+
+The source documents are always authoritative. To report an error, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+---
+
 ## Publishing to GitHub Pages
 
 The site deploys automatically via `.github/workflows/pages.yml` on every push to `main`.
 
 1. Go to repository **Settings → Pages**.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
-3. If deployed under private GitHub Pages, copy the generated host URL (`gh api repos/bridge-analytics-org/ppmi-kb/pages -q .html_url`) into `site` in `astro.config.mjs`.
+3. Nothing else to set: the workflow reads the repository's Pages URL and builds for it, so the site works at `https://bridge-analytics-org.github.io/ppmi-kb/` when the repository is public and at the generated `*.pages.github.io` host while it is private.
 
 ---
 
@@ -150,10 +162,16 @@ The site deploys automatically via `.github/workflows/pages.yml` on every push t
 
 Study-level summaries and structured metadata in this knowledge base are derived from publicly available study documentation published by the **Parkinson's Progression Markers Initiative (PPMI)**, sponsored by **The Michael J. Fox Foundation for Parkinson's Research (MJFF)**, at [ppmi-info.org](https://www.ppmi-info.org/study-design/research-documents-and-sops).
 
-This repository does **not** redistribute source protocols, SOPs, CRFs, or scraped tables from `ppmi-info.org`. All linked source documents remain the property of PPMI / MJFF, are hosted at `ppmi-info.org`, and are outside the scope of this repository's license. Maintainers refreshing local reference copies can run `scripts/fetch-ppmi-docs.py` locally (output is gitignored under `sources/ppmi-info/`).
+This repository does **not** redistribute source protocols, SOPs, CRFs, or scraped tables from `ppmi-info.org`. All linked source documents remain the property of PPMI / MJFF, are hosted at `ppmi-info.org`, and are outside the scope of this repository's license.
 
 ---
 
 ## License
 
-Content CC-BY-4.0. Built on open standards with [LOKF](https://lokf.nolan-nichols.com).
+The **content** — the knowledge bundle in `knowledge/`, the domain schema `schema/ppmi.yaml`, this documentation, and the site pages and graph exports generated from them — is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See [`LICENSE-CC-BY-4.0`](./LICENSE-CC-BY-4.0).
+
+The **software** — the site in `src/`, the scripts, the tests, and the build and CI configuration — is licensed under the Apache License 2.0. See [`LICENSE`](./LICENSE).
+
+[`NOTICE`](./NOTICE) gives the exact split, third-party attributions, and a suggested attribution line; [`CITATION.cff`](./CITATION.cff) gives a citation. The PPMI source documents this knowledge base links to are not covered by either license (see [Source Attribution](#source-attribution)). This project is independent of, and not endorsed by, PPMI or The Michael J. Fox Foundation.
+
+Built on open standards with [LOKF](https://lokf.nolan-nichols.com).
