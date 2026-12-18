@@ -14,5 +14,5 @@ __pycache__/
 .venv/
 .DS_Store
 
-# downloaded/scraped PPMI source documents & metadata (optional local refresh via scripts/fetch-ppmi-docs.py)
+# local reference copies of PPMI source documents (never committed)
 sources/ppmi-info/

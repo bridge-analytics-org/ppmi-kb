@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: >-
+  If you use this knowledge base, please cite it as below, and cite the PPMI
+  source documents it summarizes where you rely on them.
+title: PPMI Study Knowledge Base
+type: dataset
+authors:
+  - name: Bridge Analytics Data and Science Services, Inc.
+repository-code: https://github.com/bridge-analytics-org/ppmi-kb
+url: https://bridge-analytics-org.github.io/ppmi-kb/
+license:
+  - CC-BY-4.0
+  - Apache-2.0
