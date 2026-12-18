@@ -120,6 +120,9 @@ sources:                       # REQUIRED: primary source(s) backing this page
   - Current non-human entries only yield `machine-confirmed`.
   - No current entries yields `unverified`.
   - Always keep earlier `verified` entries for audit history; append new ones.
+  - Never write a `human:<handle>` entry as part of authoring. A person adds
+    one only through `.claude/skills/attest-human-review`, and CI rejects it
+    unless that person authored or approved the pull request.
 - **Structured `sources` with `excerpt`**:
   - Every `sources[]` item requires `resource` (a live `https://` URL to
     `ppmi-info.org`, `clinicaltrials.gov`, or `doi.org`).
