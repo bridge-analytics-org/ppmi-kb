@@ -38,8 +38,8 @@ jobs:
         run: npm test
       - name: Verify OKF provenance & verification freshness (offline)
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            node scripts/check-verification-freshness.mjs --changed-against "origin/${{ github.base_ref }}"
+          if [ "${{ github.event_name }}" != "push" ]; then
+            node scripts/check-verification-freshness.mjs --changed-against "origin/${{ github.event.pull_request.base.ref }}"
           else
             node scripts/check-verification-freshness.mjs --all
           fi
