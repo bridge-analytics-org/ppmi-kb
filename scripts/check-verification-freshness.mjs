@@ -8,6 +8,12 @@
  *   3. At least one `verified:` entry `{ by, at }` whose timestamp is
  *      >= `generated.at` (and >= `revised.at` if present).
  *
+ * With --changed-against it also catches a page that was edited without being
+ * re-verified, even when `revised.at` was not bumped: a page whose content
+ * differs from its copy on the base ref must carry a `verified:` entry newer
+ * than every one that copy has. The comparison is between the two copies of
+ * the page, not against any commit or merge time.
+ *
  * Usage:
  *   node scripts/check-verification-freshness.mjs --all
  *   node scripts/check-verification-freshness.mjs --changed-against origin/main
@@ -48,6 +54,33 @@ function getChangedConcepts(baseRef) {
     .filter((p) => existsSync(p));
 }
 
+/**
+ * For each concept page changed since the merge base with `baseRef` (keyed by
+ * its absolute path), the text it had there. Pages added since are absent;
+ * renamed pages map to the text under their old path.
+ */
+function getBaseTexts(baseRef) {
+  const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+  const base = git(['merge-base', baseRef, 'HEAD']).trim();
+  const out = new Map();
+  const status = git(['diff', '--name-status', '-M', '--diff-filter=MR', base, 'HEAD', '--', 'knowledge/']);
+  for (const line of status.split(/\r?\n/).filter(Boolean)) {
+    const [, oldPath, newPath = oldPath] = line.split('\t');
+    try {
+      out.set(path.join(ROOT, newPath), git(['show', `${base}:${oldPath}`]));
+    } catch {
+      // No readable base copy: treat the page as new.
+    }
+  }
+  return out;
+}
+
+function latestVerifiedMs(text) {
+  const fm = text.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+  const times = parseVerifiedTimestamps(fm).map((e) => parseTimeMs(e.at)).filter((ms) => ms !== null);
+  return times.length ? Math.max(...times) : null;
+}
+
 function parseBlockTimestamp(fm, key) {
   const m = fm.match(new RegExp(`^${key}:\\n((?:  .+\\n?)+)`, 'm'));
   if (!m) return null;
@@ -81,6 +114,7 @@ function parseTimeMs(iso) {
 
 const args = process.argv.slice(2);
 let targets = [];
+let baseTexts = new Map();
 if (args.includes('--all') || args.length === 0) {
   targets = walkConcepts(KB_DIR);
 } else {
@@ -90,6 +124,7 @@ if (args.includes('--all') || args.length === 0) {
     process.exit(2);
   }
   targets = getChangedConcepts(args[idx + 1]);
+  baseTexts = getBaseTexts(args[idx + 1]);
   if (targets.length === 0) {
     console.log(`OK — no concept pages changed relative to ${args[idx + 1]}.`);
     process.exit(0);
@@ -126,6 +161,17 @@ for (const file of targets) {
     const ms = parseTimeMs(e.at);
     return ms !== null && ms >= latestEditMs;
   });
+  const baseText = baseTexts.get(file);
+  if (baseText !== undefined && baseText !== txt) {
+    const before = latestVerifiedMs(baseText);
+    const after = latestVerifiedMs(txt);
+    if (before !== null && (after === null || after <= before)) {
+      failures.push(
+        `${rel}: edited since it was last verified (newest verified[] entry is still ${new Date(before).toISOString()}). ` +
+        'Re-check the page against its sources and append a newer verified entry.'
+      );
+    }
+  }
   if (currentVer.length === 0) {
     failures.push(
       `${rel}: no current verified[] entry with at >= latest edit (${revAt || genAt}). ` +
