@@ -1,5 +1,5 @@
 PPMI Study Knowledge Base (ppmi-kb)
-Copyright 2026 Bridge Analytics Data and Scientific Services, Inc.
+Copyright 2026 Bridge Analytics Data and Science Services, Inc.
 
 This repository is dual-licensed by kind of material.
 
@@ -15,7 +15,7 @@ schema (schema/ppmi.yaml), the documentation (README.md and the other
 top-level Markdown files) and the artifacts generated from the bundle and
 schema (the published site pages, graph.jsonld, RDF and table exports).
 Suggested attribution: "PPMI Study Knowledge Base, Bridge Analytics Data and
-Scientific Services, Inc., https://github.com/bridge-analytics-org/ppmi-kb,
+Science Services, Inc., https://github.com/bridge-analytics-org/ppmi-kb,
 CC-BY-4.0".
 
 Third-party material

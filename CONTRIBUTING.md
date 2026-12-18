@@ -33,6 +33,12 @@ any participant-level data. Link to the source instead.
 Changes land on `main` through a pull request with a passing `check` run and
 one approving review.
 
+## Responsible AI use
+
+This knowledge base is built with AI assistance. Please read the
+[AI Covenant](AI_COVENANT.md): you own everything you submit, and an AI tool is
+never credited as a commit author or co-author.
+
 ## Licensing (inbound = outbound)
 
 Contributions to the software (`src/`, `scripts/`, `tests/`, build and CI
