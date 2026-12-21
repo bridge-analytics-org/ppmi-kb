@@ -22,5 +22,8 @@
     "cytoscape-fcose": "^2.2.0",
     "mermaid": "^12.3.0",
     "tinyglobby": "^0.2.17"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
