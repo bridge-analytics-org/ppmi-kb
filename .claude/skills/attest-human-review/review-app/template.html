@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page review</title>
+<!--
+  Review app for .claude/skills/attest-human-review.
+  build.mjs copies this file and replaces the JSON in <script id="packet">
+  with one page's review packet. The page is self-contained: no network
+  access, no dependencies. Decisions stay in the reviewer's browser; the
+  reviewer passes them back with "Copy decisions".
+-->
+<style>
+/* Layout: one reading column. Each proposed change is a ledger card with
+   the page's text on the left, source quotes on the right, the edit below
+   and the decision bar at the bottom. */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --ink: #16212b; --muted: #586773; --line: #d4dbe2;
+  --accent: #0a6468; --accent-ink: #ffffff;
+  --differ: #a84a08; --differ-bg: #fdf0e1; --ok: #1c7248; --ok-bg: #e4f3ea;
+  --info: #44548a; --info-bg: #ebeefa; --del-bg: #fbe2df; --ins-bg: #dcf1e2; --quote-bg: #f6f8fa;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #11181e; --surface: #18222a; --ink: #e6ecf1; --muted: #9aa8b4; --line: #2c3a45;
+    --accent: #4fc3c1; --accent-ink: #082a2b;
+    --differ: #f0a561; --differ-bg: #3a2713; --ok: #6fcf9a; --ok-bg: #153224;
+    --info: #a9b6ea; --info-bg: #222a45; --del-bg: #4a2422; --ins-bg: #173a26; --quote-bg: #131c23;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #11181e; --surface: #18222a; --ink: #e6ecf1; --muted: #9aa8b4; --line: #2c3a45;
+  --accent: #4fc3c1; --accent-ink: #082a2b;
+  --differ: #f0a561; --differ-bg: #3a2713; --ok: #6fcf9a; --ok-bg: #153224;
+  --info: #a9b6ea; --info-bg: #222a45; --del-bg: #4a2422; --ins-bg: #173a26; --quote-bg: #131c23;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.5 var(--font-body); }
+main { max-width: 980px; margin: 0 auto; padding: 28px 20px 96px; display: flex; flex-direction: column; gap: 28px; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1 { font-size: 30px; line-height: 1.2; font-weight: 600; margin: 0; text-wrap: balance; }
+h2 { font-size: 20px; font-weight: 600; margin: 0; text-wrap: balance; }
+h3 { font-size: 17px; font-weight: 600; margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 68ch; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+header.top { display: flex; flex-direction: column; gap: 10px; }
+.tally { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tally div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
+.tally b { font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.tally span { font-size: 14px; color: var(--muted); }
+.tally .t-differ b { color: var(--differ); }
+.tally .t-ok b { color: var(--ok); }
+.tally .t-info b { color: var(--info); }
+.tally .t-done b { color: var(--accent); }
+section { display: flex; flex-direction: column; gap: 14px; }
+section[hidden] { display: none; }
+.sec-head { display: flex; flex-direction: column; gap: 4px; }
+#cards { display: flex; flex-direction: column; gap: 18px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.card.differs { border-left: 4px solid var(--differ); }
+.card.conflict { border-left: 4px solid var(--info); }
+.card.sources { border-left: 4px solid var(--ok); }
+.card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; padding: 16px 18px 6px; }
+.num { font: 500 14px var(--font-mono); color: var(--muted); }
+.pill { font-size: 12.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+.pill.differs { background: var(--differ-bg); color: var(--differ); }
+.pill.conflict { background: var(--info-bg); color: var(--info); }
+.pill.sources, .pill.supports { background: var(--ok-bg); color: var(--ok); }
+.why { padding: 0 18px 12px; }
+.ledger { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); border-top: 1px solid var(--line); }
+.ledger > div { padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.ledger > div + div { border-left: 1px solid var(--line); }
+.label { font-size: 12.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+blockquote { margin: 0; padding: 9px 12px; background: var(--quote-bg); border-left: 3px solid var(--line); border-radius: 0 6px 6px 0; font: 400 13.5px/1.55 var(--font-mono); overflow-wrap: anywhere; }
+.ev { display: flex; flex-direction: column; gap: 5px; }
+.ev.differs blockquote { border-left-color: var(--differ); }
+.ev.supports blockquote { border-left-color: var(--ok); }
+.ev .src, .ev .note, .where { font-size: 14px; }
+.ev .note, .where { color: var(--muted); }
+.edit { border-top: 1px solid var(--line); padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; }
+.diff { display: flex; flex-direction: column; gap: 4px; }
+.diff .field { font: 500 13px var(--font-mono); color: var(--muted); }
+.diff .line { font: 400 13.5px/1.55 var(--font-mono); padding: 6px 10px; border-radius: 6px; overflow-wrap: anywhere; }
+.diff .before { background: var(--del-bg); }
+.diff .after { background: var(--ins-bg); }
+.diff .line::before { display: inline-block; width: 1.4em; font-weight: 500; }
+.diff .before::before { content: "−"; }
+.diff .after::before { content: "+"; }
+.decide { border-top: 1px solid var(--line); padding: 14px 18px 16px; display: flex; flex-direction: column; gap: 10px; background: var(--quote-bg); }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choices button { font: 500 15px var(--font-body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; cursor: pointer; text-align: left; }
+.choices button:hover { border-color: var(--accent); }
+.choices button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.choices .rec { font-weight: 400; opacity: .8; }
+textarea { width: 100%; min-height: 44px; resize: vertical; font: 400 15px/1.4 var(--font-body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.status { font-size: 14px; color: var(--muted); min-height: 1.4em; white-space: pre-wrap; }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+th { font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+td.q { font: 400 13.5px/1.5 var(--font-mono); }
+.bar { position: sticky; bottom: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; box-shadow: 0 -2px 14px rgba(0,0,0,.08); }
+.bar .grow { flex: 1 1 260px; min-width: 0; }
+.bar button { font: 500 15px var(--font-body); background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer; }
+@media (max-width: 720px) {
+  .tally { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ledger { grid-template-columns: minmax(0, 1fr); }
+  .ledger > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  h1 { font-size: 25px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <p class="small muted" id="kicker"></p>
+    <h1 id="title"></h1>
+    <p id="intro"></p>
+    <div class="tally" id="tally"></div>
+  </header>
+
+  <section id="changes">
+    <div class="sec-head">
+      <h2>Proposed changes</h2>
+      <p class="muted">The page's text is on the left, source quotes on the right. Open each link and check the quote yourself.</p>
+    </div>
+    <div id="cards"></div>
+  </section>
+
+  <section id="confirmed">
+    <div class="sec-head">
+      <h2>Claims the sources support</h2>
+      <p class="muted">No change proposed. Check these against the documents before you attest the page.</p>
+    </div>
+    <div class="table-wrap"><table id="okTable"><thead><tr><th>Page says</th><th>Source text</th><th>Where</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="uncited">
+    <div class="sec-head">
+      <h2>Claims this page cites no source for</h2>
+      <p class="muted">An attestation does not cover these unless you check them yourself.</p>
+    </div>
+    <div class="table-wrap"><table id="unTable"><thead><tr><th>Page says</th><th>What was found</th><th>Where</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <div class="bar">
+    <div class="grow"><b id="progress"></b><div class="status" id="saveState">Decisions stay in this browser. Use Copy decisions to hand them back.</div></div>
+    <button type="button" id="copyBtn">Copy decisions</button>
+  </div>
+</main>
+
+<script type="application/json" id="packet">{"placeholder":true}</script>
+<script>
+const P = JSON.parse(document.getElementById('packet').textContent);
+const CHANGES = P.changes || [], CONFIRMED = P.confirmed || [], UNCITED = P.uncited || [], SOURCES = P.sources || {};
+const PILL = { differs: 'Differs from source', conflict: 'Sources disagree', sources: 'Sources missing' };
+const $ = (id) => document.getElementById(id);
+
+function el(tag, attrs, kids) {
+  const n = document.createElement(tag);
+  for (const k in (attrs || {})) { if (k === 'text') n.textContent = attrs[k]; else if (k === 'class') n.className = attrs[k]; else n.setAttribute(k, attrs[k]); }
+  for (const c of [].concat(kids || [])) if (c) n.append(c);
+  return n;
+}
+// Packet text comes from source documents: it is only ever set as text, and
+// links are followed only when they are https.
+function srcLink(key) {
+  const s = SOURCES[key] || { title: key };
+  if (typeof s.url === 'string' && s.url.startsWith('https://')) return el('a', { href: s.url, target: '_blank', rel: 'noopener', text: s.title });
+  return el('span', { text: s.title });
+}
+function srcList(keys, loc) {
+  const td = el('td');
+  (keys || []).forEach((k, i) => { if (i) td.append(' · '); td.append(srcLink(k)); });
+  if (loc) td.append(((keys || []).length ? ' · ' : '') + loc);
+  return td;
+}
+
+const LS = 'attest-review:' + ((P.page && P.page.path) || 'page');
+let state = {};   // change id -> { choice, note }
+const labelFor = (c, value) => { const o = c.options.find((o) => o.value === value); return o ? o.label : ''; };
+
+function renderHeader() {
+  const page = P.page || {};
+  document.title = 'Review: ' + (page.title || 'page');
+  $('kicker').textContent = [P.context, P.checked_at ? 'sources read on ' + P.checked_at : ''].filter(Boolean).join(' · ');
+  $('title').textContent = (page.title || 'Page') + ': page against its sources';
+  const intro = $('intro');
+  const n = CHANGES.length;
+  intro.append(n ? n + (n === 1 ? ' change is' : ' changes are') + ' proposed for ' : 'No changes are proposed for ');
+  intro.append(typeof page.url === 'string' && page.url.startsWith('https://') ? el('a', { href: page.url, target: '_blank', rel: 'noopener', text: page.path || 'the page' }) : (page.path || 'the page'));
+  intro.append(n ? '. Decide each one below. Nothing is edited or attested until you decide, and you review the corrected page again before any sign-off under your name.'
+                 : '. Check each claim below against its source, then tell the agent whether the page matches.');
+  $('changes').hidden = !n; $('confirmed').hidden = !CONFIRMED.length; $('uncited').hidden = !UNCITED.length;
+  $('copyBtn').hidden = !n;
+}
+
+function renderCards() {
+  const host = $('cards');
+  CHANGES.forEach((c, i) => {
+    const card = el('article', { class: 'card ' + c.kind, id: 'c-' + c.id });
+    card.append(el('div', { class: 'card-head' }, [el('span', { class: 'num', text: String(i + 1).padStart(2, '0') }), el('h3', { text: c.title }), el('span', { class: 'pill ' + c.kind, text: c.pill || PILL[c.kind] })]));
+    if (c.why) card.append(el('p', { class: 'why', text: c.why }));
+    const left = el('div', {}, [el('div', { class: 'label', text: 'The page says' })]);
+    (c.page || []).forEach((q) => left.append(el('blockquote', { text: q })));
+    if (c.where) left.append(el('div', { class: 'where', text: 'Where: ' + c.where }));
+    const right = el('div', {}, [el('div', { class: 'label', text: 'The sources say' })]);
+    (c.evidence || []).forEach((e) => {
+      const src = el('div', { class: 'src' }, [srcLink(e.source), e.loc ? ' · ' + e.loc + ' · ' : ' · ', el('span', { class: 'pill ' + e.tone, text: e.tone === 'supports' ? 'Supports the page' : 'Differs from the page' })]);
+      right.append(el('div', { class: 'ev ' + e.tone }, [src, el('blockquote', { text: e.quote }), e.note ? el('div', { class: 'note', text: e.note }) : null]));
+    });
+    card.append(el('div', { class: 'ledger' }, [left, right]));
+    if ((c.edits || []).length || c.extra) {
+      const edit = el('div', { class: 'edit' }, [el('div', { class: 'label', text: 'Proposed edit' })]);
+      (c.edits || []).forEach((d) => edit.append(el('div', { class: 'diff' }, [el('div', { class: 'field', text: d.field }), el('div', { class: 'line before', text: d.before }), el('div', { class: 'line after', text: d.after })])));
+      if (c.extra) edit.append(el('p', { class: 'small muted', text: c.extra }));
+      card.append(edit);
+    }
+    const choices = el('div', { class: 'choices', role: 'group', 'aria-label': 'Decision for change ' + (i + 1) });
+    c.options.forEach((o) => {
+      const b = el('button', { type: 'button', 'data-id': c.id, 'data-value': o.value, 'aria-pressed': 'false' }, [o.label, o.recommended ? el('span', { class: 'rec', text: ' · recommended' }) : null]);
+      b.addEventListener('click', () => choose(c.id, o.value));
+      choices.append(b);
+    });
+    const note = el('textarea', { id: 'note-' + c.id, placeholder: 'Optional note, such as different wording you want', 'aria-label': 'Note for change ' + (i + 1) });
+    note.addEventListener('change', () => setNote(c.id, note.value));
+    card.append(el('div', { class: 'decide' }, [el('div', { class: 'label', text: 'Your decision' }), choices, note, el('div', { class: 'status', id: 'st-' + c.id })]));
+    host.append(card);
+  });
+}
+
+function renderTables() {
+  const ok = $('okTable').querySelector('tbody');
+  CONFIRMED.forEach((r) => ok.append(el('tr', {}, [el('td', { text: r.claim }), el('td', { class: 'q', text: r.quote }), srcList([r.source], r.loc)])));
+  const un = $('unTable').querySelector('tbody');
+  UNCITED.forEach((r) => un.append(el('tr', {}, [el('td', { text: r.claim }), el('td', { text: r.finding }), srcList(r.sources, r.loc)])));
+}
+
+function renderTally() {
+  const decided = CHANGES.filter((c) => state[c.id] && state[c.id].choice).length;
+  const differs = CHANGES.filter((c) => c.kind === 'differs').length;
+  const t = $('tally'); t.textContent = '';
+  [['t-differ', String(differs), differs === 1 ? 'claim differs from a source' : 'claims differ from a source'],
+   ['t-ok', String(CONFIRMED.length), CONFIRMED.length === 1 ? 'claim the sources support' : 'claims the sources support'],
+   ['t-info', String(UNCITED.length), UNCITED.length === 1 ? 'claim with no source cited here' : 'claims with no source cited here'],
+   ['t-done', decided + ' of ' + CHANGES.length, 'changes decided']]
+    .forEach((x) => t.append(el('div', { class: x[0] }, [el('b', { text: x[1] }), el('span', { text: x[2] })])));
+  $('progress').textContent = CHANGES.length ? decided + ' of ' + CHANGES.length + ' decided' : 'Nothing to decide on this page';
+}
+
+function paint() {
+  CHANGES.forEach((c) => {
+    const s = state[c.id] || {};
+    document.querySelectorAll('button[data-id="' + c.id + '"]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.value === s.choice)));
+    const n = $('note-' + c.id);
+    if (document.activeElement !== n && n.value !== (s.note || '')) n.value = s.note || '';
+    $('st-' + c.id).textContent = s.choice ? 'Decided: ' + labelFor(c, s.choice) : 'Not decided yet';
+  });
+  renderTally();
+}
+function save() { try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {} }
+function choose(id, value) {
+  const cur = state[id] || {};
+  state[id] = { choice: cur.choice === value ? '' : value, note: cur.note || '' };
+  paint(); save();
+}
+function setNote(id, text) {
+  const cur = state[id] || {};
+  state[id] = { choice: cur.choice || '', note: text };
+  paint(); save();
+}
+
+// The text the reviewer hands back. The agent reads the "id=value" pairs.
+function summary() {
+  const page = P.page || {};
+  const lines = ['Decisions for ' + (page.title || 'the page') + (page.path ? ' (' + page.path + ')' : '') + ':'];
+  CHANGES.forEach((c, i) => {
+    const s = state[c.id] || {};
+    lines.push((i + 1) + '. [' + c.id + '=' + (s.choice || 'undecided') + '] ' + c.title + ': ' + (s.choice ? labelFor(c, s.choice) : 'not decided') + (s.note ? ' (note: ' + s.note + ')' : ''));
+  });
+  lines.push('These decide the edits only. They are not an attestation.');
+  return lines.join('\n');
+}
+$('copyBtn').addEventListener('click', () => {
+  const text = summary();
+  const done = () => { $('saveState').textContent = 'Copied. Paste it into the chat with the agent.'; };
+  const fallback = () => { $('saveState').textContent = 'Copying is blocked here. Select and copy this text:\n' + text; };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+});
+
+try { state = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { state = {}; }
+renderHeader(); renderCards(); renderTables(); paint();
+</script>
+</body>
+</html>
