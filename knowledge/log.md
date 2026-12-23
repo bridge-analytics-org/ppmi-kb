@@ -1,5 +1,10 @@
 # Knowledge Base Changelog
 
+## 2026-12-22
+
+- **First human review**: `nicholsn` reviewed [PPMI Clinical Longitudinal Study](./studies/ppmi-clinical.md) against its cited sources and attested it (`human:nicholsn`), raising it to the human-reviewed trust tier.
+- Corrected that page before the attestation: tied `NCT01141023` to PPMI 1.0 and added `NCT04477785` for PPMI 2.0; changed `start_date` to `2010-06`, the registry's actual study start; dated the three Protocol Clarification Letters (Mar 13, Jul 25 and Aug 21, 2025; consolidated Dec 23, 2025); and cited the PPMI 1.0 original, Amendment 12 and PPMI 2.0 original protocols.
+
 ## 2026-12-15
 
 - **Full Baseline Verification Completed**:
